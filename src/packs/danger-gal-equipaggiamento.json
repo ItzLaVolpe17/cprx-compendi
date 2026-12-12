@@ -1,0 +1,368 @@
+{
+ "label": "Danger Gal Dossier — Nuovo Equipaggiamento",
+ "group": "supplementi",
+ "book": "Danger Gal Dossier",
+ "items": [
+  {
+   "name": "Arasaka WAA Fucile d'Assalto Bullpup",
+   "base": "dlc_the-12-days-of-gunmas/WAA Bullpup Assault Weapon",
+   "page": 144,
+   "price": 1000,
+   "brand": "Arasaka",
+   "folder": "Armi",
+   "desc": "Fucile d'Assalto con caricatore da 35 colpi e Collegamento Smartgun. (Errata Weapon Rebalance, 2026: non è più Insolito, caricatore da 35.)",
+   "system": {
+    "magazine": {
+     "max": 35
+    },
+    "installedItems": {
+     "allowedTypes": [
+      "itemUpgrade",
+      "ammo"
+     ],
+     "slots": 3
+    }
+   }
+  },
+  {
+   "name": "Bomba Molotov",
+   "base": "dlc_black-chrome-plus/Molotov Cocktail",
+   "page": 144,
+   "price": 20,
+   "folder": "Armi",
+   "desc": "Granata Incendiaria da 5d6. Se chi la porta viene colpito e almeno un punto di danno supera l'armatura, ogni Molotov che ha addosso ha il 50% di probabilità di essere Completamente Distrutta: in quel caso non esplode, ma lo avvolge in un Fuoco Letale (CPRED pag. 180) e distrugge tutte le altre Molotov che porta."
+  },
+  {
+   "name": "Cannone Pneumatico dei Nomadi",
+   "base": "dlc_woodchippers-garage/Nomad Air Cannon",
+   "page": 144,
+   "price": 1000,
+   "brand": "Nomadi",
+   "folder": "Armi",
+   "desc": "Shotgun Insolito a un colpo, con le regole delle Cartucce a Pallini, che invece di fare danno ricopre i bersagli col liquido caricato (di solito acqua o vernice).\n\nCon l'acido (10 E$ a carica) l'armatura di tutti i bersagli perde 1 PA. Si può caricare anche Veleno o Biotossina (servono tre fiale): chi viene colpito fa la Prova di Resistere a Tortura/Droghe come contro le munizioni corrispondenti (CPRED pag. 345)."
+  },
+  {
+   "name": "Constitutional Arms Pistola Multiproiettile",
+   "base": "dlc_the-12-days-of-gunmas/Multiple Ammunition Pistol",
+   "page": 144,
+   "price": 500,
+   "brand": "Constitutional Arms",
+   "folder": "Armi",
+   "desc": "Pistola Molto Pesante con tamburo da cinque colpi, ognuno caricabile con un tipo diverso di munizioni per Pistola Molto Pesante: a ogni colpo si sceglie quale sparare. Non compatibile con gli accessori che cambiano la capienza del caricatore. (Errata Weapon Rebalance, 2026: non è più Insolita.)",
+   "system": {
+    "installedItems": {
+     "allowedTypes": [
+      "itemUpgrade",
+      "ammo"
+     ],
+     "slots": 3
+    }
+   }
+  },
+  {
+   "name": "IMI Lama a Catena",
+   "base": "dlc_the-12-days-of-gunmas/Chainknife",
+   "page": 144,
+   "price": 500,
+   "brand": "IMI",
+   "folder": "Armi",
+   "desc": "Da spenta è un'Arma da Mischia Media Insolita a una mano con CF 1. Avviarla costa un'Azione: finché resta accesa (fino a quando viene riposta, lasciata cadere o spenta con un'altra Azione) è un'Arma da Mischia Molto Pesante Insolita a una mano di Alta Qualità. La scheda riporta il profilo da accesa."
+  },
+  {
+   "name": "Kendachi Dragon Lanciafiamme",
+   "base": "dlc_the-12-days-of-gunmas/Dragon Flamethrower",
+   "page": 144,
+   "price": 1000,
+   "brand": "Kendachi",
+   "folder": "Armi",
+   "desc": "Shotgun Insolito a una mano con due colpi, usato con Armi Pesanti. Spara solo Cartucce a Pallini Incendiarie (il carburante costa uguale); le vittime bruciano finché non spendono un'Azione per spegnersi, subendo 4 danni diretti ai PF alla fine di ogni loro Turno (non si somma ad altri fuochi: vale il peggiore). Non causa Ferite Critiche e non permette Colpi Mirati."
+  },
+  {
+   "name": "Magnum Opus Hellbringer",
+   "base": "dlc_the-12-days-of-gunmas/Hellbringer",
+   "page": 144,
+   "price": 1000,
+   "brand": "Magnum Opus",
+   "folder": "Armi",
+   "desc": "Pistola Molto Pesante Insolita da tre colpi che infligge 5d6. Con FIS inferiore a 10 si inceppa dopo ogni attacco; sbloccarla costa un'Azione."
+  },
+  {
+   "name": "Midnight Arms SDF-45",
+   "base": "dlc_woodchippers-garage/SDF-45",
+   "page": 144,
+   "price": 1000,
+   "brand": "Midnight Arms",
+   "folder": "Armi",
+   "desc": "Lanciarazzi Insolito con gittata 400 m e caricatore da quattro Razzi Perforanti. Ogni attacco spara due razzi senza Prova: il GM sceglie due punti d'impatto entro 50 m dal bersaglio, ad almeno 10 m l'uno dall'altro. Si evita l'esplosione solo con una Prova di Elusione VD 15, se si è in grado di schivare i proiettili. Nessun Tecnico può eliminare questo difetto."
+  },
+  {
+   "name": "Militech Crusher",
+   "base": "dlc_the-12-days-of-gunmas/Crusher",
+   "page": 145,
+   "price": 500,
+   "brand": "Militech",
+   "folder": "Armi",
+   "desc": "Pistola Molto Pesante da sei colpi che usa solo Cartucce a Pallini. (Errata Weapon Rebalance, 2026: non è più Insolita.)",
+   "system": {
+    "installedItems": {
+     "allowedTypes": [
+      "itemUpgrade",
+      "ammo"
+     ],
+     "slots": 3
+    }
+   }
+  },
+  {
+   "name": "Nova Modello 757 CityHunter",
+   "base": "dlc_the-12-days-of-gunmas/Nova Model 757 Cityhunter",
+   "page": 145,
+   "price": 1000,
+   "brand": "Nova Arms",
+   "folder": "Armi",
+   "desc": "Pistola Pesante Insolita da diciotto colpi con Collegamento Smartgun. Usa Munizioni Smart brevettate Nova Arms, vendute in confezioni da diciotto al prezzo di dieci normali.\n\nIl manuale la indica come Onerosa nonostante il costo di 1.000 E$."
+  },
+  {
+   "name": "Munizioni Smart Nova 757",
+   "base": "dlc_the-12-days-of-gunmas/Nova Model 757 Rounds",
+   "page": 145,
+   "price": 500,
+   "brand": "Nova Arms",
+   "folder": "Munizioni",
+   "desc": "Munizioni Smart brevettate per la Nova Modello 757 CityHunter, in confezioni da diciotto al prezzo di dieci munizioni Smart normali."
+  },
+  {
+   "name": "Pursuit Security Incorporated Tearjerker",
+   "base": "dlc_woodchippers-garage/TearJerker",
+   "page": 145,
+   "price": 500,
+   "brand": "Pursuit Security Inc.",
+   "folder": "Armi",
+   "desc": "Lanciagranate di Alta Qualità da tre colpi che può sparare solo Granate Fumogene o Lacrimogene. (Errata Weapon Rebalance, 2026: non è più Insolito.)",
+   "system": {
+    "installedItems": {
+     "allowedTypes": [
+      "itemUpgrade",
+      "ammo"
+     ],
+     "slots": 3
+    }
+   }
+  },
+  {
+   "name": "Sanroo Hello Cutie Microcutie",
+   "base": "dlc_micro-chrome/MicroCutie by HelloCutie",
+   "page": 145,
+   "price": 1000,
+   "brand": "Sanroo",
+   "folder": "Armi",
+   "desc": "Pistola Media di Alta Qualità da dieci colpi. Con un'Azione si attiva o disattiva l'Hypurrburst™: CF 1, fa le fusa, infligge 4d6 ma niente Colpi Mirati, e un colpo di grilletto svuota l'intero caricatore. Si disattiva da sola se restano meno di quattro colpi. (Errata Weapon Rebalance, 2026: non è più Insolita.)",
+   "system": {
+    "installedItems": {
+     "allowedTypes": [
+      "itemUpgrade",
+      "ammo"
+     ],
+     "slots": 3
+    }
+   }
+  },
+  {
+   "name": "Sparachiodi dei Nomadi",
+   "base": "dlc_the-12-days-of-gunmas/Nomad Pneumatic Bolt Gun",
+   "page": 145,
+   "price": 500,
+   "brand": "Nomadi",
+   "folder": "Armi",
+   "desc": "Fucile da Cecchino Insolito da otto colpi che infligge 4d6. Spara Frecce al posto dei proiettili e accetta ogni tipo di Freccia non Base."
+  },
+  {
+   "name": "Teen Dreem",
+   "base": "dlc_the-12-days-of-gunmas/Teen Dreem",
+   "page": 145,
+   "price": 20,
+   "folder": "Armi",
+   "desc": "Mitra Insolito di Bassa Qualità che può usare Fuoco Automatico e di Soppressione anche con soli due colpi rimasti; farlo svuota il caricatore e fonde la canna: l'arma è Completamente Distrutta.",
+   "system": {
+    "quality": "poor"
+   }
+  },
+  {
+   "name": "Cyberpiede Perfectfit",
+   "base": "dlc_must-have-cyberware-deals/PerfectFit Cyberfoot",
+   "page": 145,
+   "price": 100,
+   "folder": "Cyberware",
+   "desc": "Opzione Cybergamba. Con un'Azione il piede cambia misura (dal 15 al 78) e rende comoda qualsiasi scarpa. Con una coppia si azzerano le penalità per calzature inadatte. Installabile come unico cyberware in una gamba organica. Perdita d'Umanità 2 (1d6/2 per eccesso).",
+   "system": {
+    "humanityLoss": {
+     "static": 2,
+     "roll": "ceil(1d6/2)"
+    }
+   }
+  },
+  {
+   "name": "Kiroshi Optishield",
+   "base": "dlc_the-12-days-of-cybermas/OptiShield",
+   "page": 146,
+   "price": 500,
+   "brand": "Kiroshi",
+   "folder": "Cyberware",
+   "desc": "Impianto esterno: occhiali antiriflesso nella fronte, estratti o ritratti con un'Azione. In uso rendono immuni all'accecamento e agli altri effetti dei lampi di luce, come quelli delle granate flashbang."
+  },
+  {
+   "name": "Psiberstuff Watch-Man",
+   "base": "dlc_the-12-days-of-cybermas/Watch-Man",
+   "page": 146,
+   "price": 100,
+   "brand": "Psiberstuff",
+   "folder": "Cyberware",
+   "desc": "Opzione Cyberbraccio: un Agent completo (CPRED pag. 352) nel cyberbraccio, con schermo a scomparsa."
+  },
+  {
+   "name": "Raven Microcybernetics MicroSonda",
+   "base": "dlc_the-12-days-of-cybermas/MicroWaldo",
+   "keepEffects": true,
+   "page": 146,
+   "price": 1000,
+   "brand": "Raven Microcybernetics",
+   "folder": "Cyberware",
+   "desc": "Opzione Cyberbraccio: strumenti e sonde chirurgiche nel polso. Un Meditech che la possiede ottiene +1 a Chirurgia."
+  },
+  {
+   "name": "Sycust Fleshweave",
+   "base": "dlc_the-12-days-of-cybermas/FleshWeave",
+   "page": 146,
+   "price": 1000,
+   "brand": "Sycust",
+   "folder": "Cyberware",
+   "desc": "Impianto esterno, Skin Weave: PA 7 a Testa e Corpo. Per ogni locazione vale il PA più alto fra le armature indossate, ma tutte vengono ablate insieme. Dopo dieci minuti di riposo le nanomacchine la riportano al PA pieno."
+  },
+  {
+   "name": "Unghie Turn-On-Show-Off di Lead",
+   "base": "dlc_must-have-cyberware-deals/Lead's Turn-On-Show-Off Nails",
+   "page": 146,
+   "price": 100,
+   "folder": "Cyberware",
+   "desc": "Fashionware: dieci unghie luminose programmabili, con penne ottiche per creare motivi o preset scaricabili via Agent. Contano come Tatuaggio Luminoso per le tre installazioni che danno +2 a Guardaroba e Stile (CPRED pag. 359). Vanno bene su mani organiche e cibernetiche."
+  },
+  {
+   "name": "Armatura di Recupero",
+   "base": "dlc_black-chrome-plus/Scavenged Armor",
+   "page": 146,
+   "price": 50,
+   "folder": "Equipaggiamento",
+   "desc": "Protegge Corpo o Testa con PA 11 ma non si può riparare dopo l'ablazione: a PA 0 va in pezzi."
+  },
+  {
+   "name": "Lente Intelligente",
+   "base": "dlc_micro-chrome/Smart Lens",
+   "page": 147,
+   "price": 500,
+   "folder": "Equipaggiamento",
+   "desc": "Lente a contatto o monocolo con uno slot per un'Opzione da Cyberocchio (pagata a parte, stesso prezzo; non quelle da installare in coppia). Una sola Lente per occhio."
+  },
+  {
+   "name": "Munizioni Spazzatura (Frecce)",
+   "base": "dlc_black-chrome-plus/Arrow (Junk)",
+   "page": 147,
+   "price": 10,
+   "folder": "Munizioni",
+   "desc": "50 colpi per 10 E$. A Colpo Singolo infliggono 1d6 danni in meno (minimo 1d6) a chi ha almeno 1 PA; il Fuoco Automatico scende di 1 (minimo 3). Le può usare ogni arma che accetta munizioni Base."
+  },
+  {
+   "name": "Munizioni Spazzatura (Pistola Media)",
+   "base": "dlc_black-chrome-plus/Medium Pistol (Junk)",
+   "page": 147,
+   "price": 10,
+   "folder": "Munizioni",
+   "desc": "50 colpi per 10 E$. A Colpo Singolo infliggono 1d6 danni in meno (minimo 1d6) a chi ha almeno 1 PA; il Fuoco Automatico scende di 1 (minimo 3). Le può usare ogni arma che accetta munizioni Base."
+  },
+  {
+   "name": "Munizioni Spazzatura (Pistola Pesante)",
+   "base": "dlc_black-chrome-plus/Heavy Pistol (Junk)",
+   "page": 147,
+   "price": 10,
+   "folder": "Munizioni",
+   "desc": "50 colpi per 10 E$. A Colpo Singolo infliggono 1d6 danni in meno (minimo 1d6) a chi ha almeno 1 PA; il Fuoco Automatico scende di 1 (minimo 3). Le può usare ogni arma che accetta munizioni Base."
+  },
+  {
+   "name": "Munizioni Spazzatura (Pistola Molto Pesante)",
+   "base": "dlc_black-chrome-plus/Very Heavy Pistol (Junk)",
+   "page": 147,
+   "price": 10,
+   "folder": "Munizioni",
+   "desc": "50 colpi per 10 E$. A Colpo Singolo infliggono 1d6 danni in meno (minimo 1d6) a chi ha almeno 1 PA; il Fuoco Automatico scende di 1 (minimo 3). Le può usare ogni arma che accetta munizioni Base."
+  },
+  {
+   "name": "Munizioni Spazzatura (Fucile)",
+   "base": "dlc_black-chrome-plus/Rifle (Junk)",
+   "page": 147,
+   "price": 10,
+   "folder": "Munizioni",
+   "desc": "50 colpi per 10 E$. A Colpo Singolo infliggono 1d6 danni in meno (minimo 1d6) a chi ha almeno 1 PA; il Fuoco Automatico scende di 1 (minimo 3). Le può usare ogni arma che accetta munizioni Base."
+  },
+  {
+   "name": "Munizioni Spazzatura (Slug)",
+   "base": "dlc_black-chrome-plus/Shotgun Slug (Junk)",
+   "page": 147,
+   "price": 10,
+   "folder": "Munizioni",
+   "desc": "50 colpi per 10 E$. A Colpo Singolo infliggono 1d6 danni in meno (minimo 1d6) a chi ha almeno 1 PA. Le può usare ogni arma che accetta munizioni Base."
+  },
+  {
+   "name": "Piranha Smash",
+   "base": "dlc_black-chrome-plus/Piranha Smash",
+   "keepEffects": true,
+   "page": 148,
+   "price": 10,
+   "folder": "Equipaggiamento",
+   "desc": "Droga: versione al lime dello Smash, gialla e schiumosa, più difficile da trovare. Prezzo per dose.\n\n<strong>Effetto Primario (4 ore):</strong> euforia; +2 a Contorsionismo, Conversazione, Danza, Persuasione, Recitare e Sensibilità.\n\n<strong>Effetto Secondario (VD 9):</strong> se fallisce diventa dipendente; finché lo resta, -2 a Contorsionismo, Conversazione, Persuasione, Recitare e Sensibilità, e ogni tanto il GM gli ricorda la voglia di Smash."
+  },
+  {
+   "name": "Zetatech Herakles del Team Monster",
+   "base": "black-chrome_vehicles/Zetatech Herakles",
+   "page": 113,
+   "price": 63000,
+   "brand": "Zetatech",
+   "category": "cprx-veicoli:Aeromobili",
+   "system": {
+    "sdp": 120,
+    "seats": 8,
+    "speedCombat": 40,
+    "speedNarrative": "322 km/h"
+   },
+   "desc": "Versione modificata dell'Herakles (Black Chrome pag. 63) usata da una squadra di Edgerunner. AV-4 Aerodyne Multiruolo, Accesso Nomade 10. Upgrade: Mitragliatrice, Telaio Corazzato, Telaio Pesante, Sedili Migliorati, Vetri Antiproiettile, Supporto per Arma Pesante con Lanciagranate Militech Cowboy U-56."
+  },
+  {
+   "name": "SovOil Mi-60 del Trauma Team (Squadra NC4-2)",
+   "base": "core_vehicles/AV-4 Multipurpose Aerodyne",
+   "page": 121,
+   "price": 65000,
+   "brand": "SovOil",
+   "category": "cprx-veicoli:Aeromobili",
+   "system": {
+    "sdp": 120,
+    "seats": 8,
+    "speedCombat": 40,
+    "speedNarrative": "322 km/h"
+   },
+   "desc": "Vecchio AV militare SovOil rimesso a nuovo con modifiche Nomadi. AV-4 Aerodyne Multiruolo, Accesso Nomade 10. Upgrade: Lanciarazzi, Mitragliatrice, NOS, Sedili Migliorati, Telaio Corazzato, Telaio Pesante, Vetri Antiproiettile."
+  },
+  {
+   "name": "Diego Motors Chupacabra di Speed Demon",
+   "base": "black-chrome_vehicles/Diego Motors Chupacabra",
+   "page": 139,
+   "price": 38000,
+   "brand": "Diego Motors",
+   "category": "cprx-veicoli:Veicoli Terrestri",
+   "system": {
+    "sdp": 70,
+    "seats": 6,
+    "speedCombat": 20,
+    "speedNarrative": "161 km/h"
+   },
+   "desc": "Versione modificata del Chupacabra (Black Chrome pag. 66). Utilitaria, Accesso Nomade 5. Upgrade: NOS, Rostro, Sedili Migliorati, Telaio Pesante."
+  }
+ ]
+}

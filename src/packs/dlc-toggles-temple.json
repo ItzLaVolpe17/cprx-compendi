@@ -1,0 +1,870 @@
+{
+  "label": "Armeria di Toggle's Temple",
+  "group": "dlc",
+  "book": "DLC Toggle's Temple",
+  "items": [
+    {
+      "name": ".357 Magnum dei Nomadi",
+      "base": "core_weapons/Medium Pistol",
+      "page": 3,
+      "price": 150,
+      "brand": "Nomadi",
+      "folder": "Pistole Medie",
+      "desc": "Pistola Media di Qualità Standard. 2 slot per Accessori.\n\nRevolver artigianale dei nomadi, spesso tenuto nel cruscotto.\n\nCaricatore Esteso di serie (già incluso nella capienza).",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        },
+        "magazine": {
+          "max": 18
+        }
+      }
+    },
+    {
+      "name": "Faisal's Escape Plan",
+      "base": "core_weapons/Medium Pistol (Poor)",
+      "page": 3,
+      "price": 60,
+      "brand": "Faisal's",
+      "folder": "Pistole Medie",
+      "desc": "Pistola Media di Qualità Bassa. 3 slot per Accessori.\n\nStrappando la linguetta (senza Azione) smette di essere una pistola e diventa una Granata Fumogena, da lanciare entro la fine del Turno. All'esplosione Accessori e munizioni rimaste sono Completamente Distrutti.",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Towa Type-12 Pistola di Ordinanza",
+      "base": "core_weapons/Medium Pistol (Excellent)",
+      "page": 4,
+      "price": 550,
+      "brand": "Towa",
+      "folder": "Pistole Medie",
+      "desc": "Pistola Media di Qualità Alta. 1 slot per Accessori.\n\nRevolver d'ordinanza della polizia di Tokyo, 6 colpi.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).\n\nIncompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 1
+        },
+        "magazine": {
+          "max": 6
+        }
+      }
+    },
+    {
+      "name": "GunMart Midnight Defender",
+      "base": "core_weapons/Heavy Pistol (Poor)",
+      "page": 4,
+      "price": 550,
+      "brand": "GunMart",
+      "folder": "Pistole Pesanti",
+      "desc": "Pistola Pesante di Qualità Bassa. 2 slot per Accessori.\n\nPensata per sparare al buio… quando non si inceppa.\n\nMirino a Infrarossi di serie: permette di vedere nell'oscurità e ignorare le penalità di fumo e buio come da Mirino a Infrarossi/Visore Notturno (CPRED pag. 344).",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Militech Sheriff",
+      "base": "core_weapons/Heavy Pistol (Excellent)",
+      "page": 4,
+      "price": 200,
+      "brand": "Militech",
+      "folder": "Pistole Pesanti",
+      "desc": "Pistola Pesante di Qualità Alta. 3 slot per Accessori.\n\nRevolver a 6 colpi.\n\nIncompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        },
+        "magazine": {
+          "max": 6
+        }
+      }
+    },
+    {
+      "name": "Mustang Arms Mark II",
+      "base": "core_weapons/Heavy Pistol (Excellent)",
+      "page": 4,
+      "price": 600,
+      "brand": "Mustang Arms",
+      "folder": "Pistole Pesanti",
+      "desc": "Pistola Pesante di Qualità Alta. 2 slot per Accessori.\n\nCaricatore Esteso di serie (già incluso nella capienza).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        },
+        "magazine": {
+          "max": 14
+        }
+      }
+    },
+    {
+      "name": "Nova Cityhunter X",
+      "base": "core_weapons/Heavy Pistol (Excellent)",
+      "page": 5,
+      "price": 500,
+      "brand": "Nova Arms",
+      "folder": "Pistole Pesanti",
+      "desc": "Pistola Pesante di Qualità Alta. 3 slot per Accessori.\n\nVersione automatica del celebre Cityhunter, detta anche Nova X.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Big Gulp dei Nomadi",
+      "base": "core_weapons/Very Heavy Pistol (Excellent)",
+      "page": 5,
+      "price": 100,
+      "brand": "Nomadi",
+      "folder": "Pistole Molto Pesanti",
+      "desc": "Pistola Molto Pesante di Qualità Alta. 3 slot per Accessori.\n\nDoppietta artigianale a 2 colpi.\n\nPuò essere caricato con due tipi diversi di munizioni: a ogni colpo il Personaggio sceglie quale sparare. Incompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        },
+        "magazine": {
+          "max": 2
+        }
+      }
+    },
+    {
+      "name": "Faisal's Convenience",
+      "base": "core_weapons/Very Heavy Pistol",
+      "page": 5,
+      "price": 20,
+      "brand": "Faisal's",
+      "folder": "Pistole Molto Pesanti",
+      "desc": "Pistola Molto Pesante di Qualità Standard. 3 slot per Accessori.\n\nPistola usa-e-getta venduta nei vendit: si attiva togliendo una linguetta (senza Azione), arriva già carica con un solo tipo di munizioni (il “gusto”) e non si può ricaricare; tentare di estrarre le munizioni distrugge arma e colpi. Non modificabile da un Tecnico, ma accetta gli Accessori tranne quelli al caricatore.\n\nPrezzo: 20 E$ (Comune) con munizioni Base o di Gomma; 50 E$ (Costosa) con munizioni a Espansione, Incendiarie o Perforanti.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Federated Arms Super Chief Plus",
+      "base": "core_weapons/Very Heavy Pistol (Poor)",
+      "page": 5,
+      "price": 50,
+      "brand": "Federated Arms",
+      "folder": "Pistole Molto Pesanti",
+      "desc": "Pistola Molto Pesante di Qualità Bassa. 3 slot per Accessori.",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Sternmeyer P-35 Covert",
+      "base": "core_weapons/Very Heavy Pistol",
+      "page": 6,
+      "price": 200,
+      "brand": "Sternmeyer",
+      "folder": "Pistole Molto Pesanti",
+      "desc": "Pistola Molto Pesante di Qualità Standard. 2 slot per Accessori.\n\nVersione silenziata della Sternmeyer P-35 del Manuale Base.\n\nSilenziatore di serie (vedi l'accessorio Silenziatore di questo compendio).",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Arasaka Minami 10 P/M/S",
+      "base": "core_weapons/SMG (Excellent)",
+      "page": 6,
+      "price": 600,
+      "brand": "Arasaka",
+      "folder": "Mitra",
+      "desc": "Mitra di Qualità Alta. 2 slot per Accessori.\n\nSilenziatore di serie (vedi l'accessorio Silenziatore di questo compendio).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Dai Lung Cybermag 20",
+      "base": "core_weapons/SMG (Poor)",
+      "page": 6,
+      "price": 550,
+      "brand": "Dai Lung",
+      "folder": "Mitra",
+      "desc": "Mitra di Qualità Bassa. 2 slot per Accessori.\n\nCaricatore a Tamburo di serie (già incluso nella capienza).",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        },
+        "magazine": {
+          "max": 50
+        }
+      }
+    },
+    {
+      "name": "Mustang Arms Rodeo",
+      "base": "core_weapons/SMG (Poor)",
+      "page": 7,
+      "price": 100,
+      "brand": "Mustang Arms",
+      "folder": "Mitra",
+      "desc": "Mitra di Qualità Bassa. 3 slot per Accessori.\n\nInfligge 3d6 a Colpo Singolo. In Fuoco Automatico serve anche una Prova di Pistole VD 15 (senza Azione): se fallisce, il moltiplicatore del danno di quell'attacco scende a ×2.",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        },
+        "damage": "3d6"
+      }
+    },
+    {
+      "name": "IMI UZ 2045 Pro",
+      "base": "core_weapons/Heavy SMG",
+      "page": 7,
+      "price": 600,
+      "brand": "IMI",
+      "folder": "Mitra Pesanti",
+      "desc": "Mitra Pesante di Qualità Standard. 1 slot per Accessori.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Sanroo Hello Cutie Hidden Cougar",
+      "base": "core_weapons/Heavy SMG (Excellent)",
+      "page": 7,
+      "price": 500,
+      "brand": "Sanroo",
+      "folder": "Mitra Pesanti",
+      "desc": "Mitra Pesante di Qualità Alta. 3 slot per Accessori.\n\nMitra pesante compatto da 11 colpi, occultabile.\n\nIncompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        },
+        "magazine": {
+          "max": 11
+        }
+      }
+    },
+    {
+      "name": "Sanroo Hello Cutie Happy Dancer",
+      "base": "core_weapons/Heavy SMG (Excellent)",
+      "page": 7,
+      "price": 500,
+      "brand": "Sanroo",
+      "folder": "Mitra Pesanti",
+      "desc": "Mitra Pesante di Qualità Alta. 3 slot per Accessori.\n\nSuona un motivetto allegro durante il Fuoco Automatico (nessun effetto in gioco).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Faisal's OnlyChance",
+      "base": "core_weapons/Shotgun (Poor)",
+      "page": 8,
+      "price": 20,
+      "brand": "Faisal's",
+      "folder": "Shotgun",
+      "desc": "Shotgun di Qualità Bassa. 3 slot per Accessori.\n\nShotgun usa-e-getta già carico con un solo tipo di munizioni (Slug o Cartucce a Pallini, scelto all'acquisto); tentare di ricaricarlo distrugge arma e colpi. Non modificabile da un Tecnico, ma accetta gli Accessori tranne quelli al caricatore.\n\nPrezzo: 20 E$ (Comune) con munizioni Base o di Gomma; 50 E$ (Costoso) con munizioni a Espansione, Incendiarie o Perforanti.",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Mustang Arms Deathstalker",
+      "base": "core_weapons/Shotgun",
+      "page": 8,
+      "price": 600,
+      "brand": "Mustang Arms",
+      "folder": "Shotgun",
+      "desc": "Shotgun di Qualità Standard. 2 slot per Accessori.\n\nBaionetta Aerodermica di serie (vedi l'accessorio di questo compendio).",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "SlamDance ElectroMag",
+      "base": "core_weapons/Shotgun",
+      "page": 9,
+      "price": 500,
+      "brand": "SlamDance",
+      "folder": "Shotgun",
+      "desc": "Shotgun di Qualità Standard. 2 slot per Accessori.\n\nAccetta solo speciali Cartucce a Pallini magnetiche (Base o Incendiarie, stesso prezzo delle normali). A ogni Prova d'Attacco il Personaggio sceglie se il colpo funziona come Slug o come Cartuccia a Pallini.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Darra Polytechnic Binary",
+      "base": "core_weapons/Assault Rifle",
+      "page": 9,
+      "price": 1000,
+      "brand": "Darra Polytechnic",
+      "folder": "Fucili d'Assalto",
+      "desc": "Fucile d'Assalto di Qualità Standard. 1 slot per Accessori.\n\nLanciagranate sottocanna di serie (CPRED pag. 345).",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Militech Ronin Hyperlight Assault",
+      "base": "core_weapons/Assault Rifle (Excellent)",
+      "page": 9,
+      "price": 600,
+      "brand": "Militech",
+      "folder": "Fucili d'Assalto",
+      "desc": "Fucile d'Assalto di Qualità Alta. 2 slot per Accessori.\n\nInfligge 4d6 a Colpo Singolo.\n\nCaricatore Esteso di serie (già incluso nella capienza).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        },
+        "damage": "4d6",
+        "magazine": {
+          "max": 35
+        }
+      }
+    },
+    {
+      "name": "Sternmeyer M-95A4 Arma d'Assalto",
+      "base": "core_weapons/Assault Rifle (Excellent)",
+      "page": 9,
+      "price": 1600,
+      "brand": "Sternmeyer",
+      "folder": "Fucili d'Assalto",
+      "desc": "Fucile d'Assalto di Qualità Alta. 1 slot per Accessori.\n\nCaricatore a Tamburo di serie (già incluso nella capienza).\n\nMirino di Precisione di serie (CPRED pag. 345).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        },
+        "magazine": {
+          "max": 45
+        }
+      }
+    },
+    {
+      "name": "Arasaka WSS da Cecchino",
+      "base": "core_weapons/Sniper Rifle (Excellent)",
+      "page": 10,
+      "price": 1000,
+      "brand": "Arasaka",
+      "folder": "Fucili da Cecchino",
+      "desc": "Fucile da Cecchino di Qualità Alta. 3 slot per Accessori.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Everest VentureWare Kodiak Hunter",
+      "base": "core_weapons/Sniper Rifle (Excellent)",
+      "page": 10,
+      "price": 100,
+      "brand": "Everest VentureWare",
+      "folder": "Fucili da Cecchino",
+      "desc": "Fucile da Cecchino di Qualità Alta. 3 slot per Accessori.\n\nOtturatore girevole: dopo ogni colpo serve un'Azione per camerare il successivo.\n\nIncompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        },
+        "magazine": {
+          "max": 3
+        }
+      }
+    },
+    {
+      "name": "Fucile Lungo dei Nomadi",
+      "base": "core_weapons/Sniper Rifle",
+      "page": 10,
+      "price": 500,
+      "brand": "Nomadi",
+      "folder": "Fucili da Cecchino",
+      "desc": "Fucile da Cecchino di Qualità Standard. 3 slot per Accessori.\n\nOgni esemplare è unico, costruito dagli armaioli Aldecaldo.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "GunMart Snipe-Starr",
+      "base": "core_weapons/Sniper Rifle (Poor)",
+      "page": 10,
+      "price": 100,
+      "brand": "GunMart",
+      "folder": "Fucili da Cecchino",
+      "desc": "Fucile da Cecchino di Qualità Bassa. 3 slot per Accessori.",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Militech Ninja Sniper",
+      "base": "core_weapons/Sniper Rifle (Excellent)",
+      "page": 10,
+      "price": 600,
+      "brand": "Militech",
+      "folder": "Fucili da Cecchino",
+      "desc": "Fucile da Cecchino di Qualità Alta. 2 slot per Accessori.\n\nSilenziatore di serie (vedi l'accessorio Silenziatore di questo compendio).\n\nIl testo lo indica di Alta Qualità, la tabella riassuntiva Standard: qui è di Alta Qualità.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Towa Type-00-Kai",
+      "base": "core_weapons/Sniper Rifle (Excellent)",
+      "page": 10,
+      "price": 1500,
+      "brand": "Towa",
+      "folder": "Fucili da Cecchino",
+      "desc": "Fucile da Cecchino di Qualità Alta. 1 slot per Accessori.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Arasaka Origami",
+      "base": "core_weapons/Bow",
+      "page": 10,
+      "price": 200,
+      "brand": "Arasaka",
+      "folder": "Archi",
+      "desc": "Arco di Qualità Standard. 3 slot per Accessori.\n\nPieghevole: da chiuso è occultabile; aprirlo o chiuderlo non richiede Azioni.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Eagletech Tigercat",
+      "base": "core_weapons/Bow (Excellent)",
+      "page": 11,
+      "price": 1000,
+      "brand": "Eagletech",
+      "folder": "Archi",
+      "desc": "Arco di Qualità Alta. 1 slot per Accessori.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "GunMart Hawk's Eye",
+      "base": "core_weapons/Bow (Poor)",
+      "page": 11,
+      "price": 100,
+      "brand": "GunMart",
+      "folder": "Archi",
+      "desc": "Arco di Qualità Bassa. 3 slot per Accessori.\n\nPieghevole: da chiuso è occultabile; aprirlo o chiuderlo non richiede Azioni.",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Eagletech Arbelest",
+      "base": "core_weapons/Crossbow (Excellent)",
+      "page": 11,
+      "price": 1000,
+      "brand": "Eagletech",
+      "folder": "Balestre",
+      "desc": "Balestra di Qualità Alta. 1 slot per Accessori.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Eagletech Stryker",
+      "base": "core_weapons/Crossbow",
+      "page": 11,
+      "price": 100,
+      "brand": "Eagletech",
+      "folder": "Balestre",
+      "desc": "Balestra di Qualità Standard. 3 slot per Accessori.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Everest VentureWare Mountaineer",
+      "base": "core_weapons/Crossbow",
+      "page": 11,
+      "price": 200,
+      "brand": "Everest VentureWare",
+      "folder": "Balestre",
+      "desc": "Balestra di Qualità Standard. 2 slot per Accessori.\n\nSpara-rampino di serie: può essere usata come Pistola con Rampino (CPRED pag. 354), ma in quel caso non attacca.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "GunMart Midnight Hunter",
+      "base": "core_weapons/Crossbow (Poor)",
+      "page": 12,
+      "price": 550,
+      "brand": "GunMart",
+      "folder": "Balestre",
+      "desc": "Balestra di Qualità Bassa. 2 slot per Accessori.\n\nMirino a Infrarossi di serie: permette di vedere nell'oscurità e ignorare le penalità di fumo e buio come da Mirino a Infrarossi/Visore Notturno (CPRED pag. 344).",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "GunMart Porta-Morta",
+      "base": "core_weapons/Grenade Launcher (Poor)",
+      "page": 12,
+      "price": 600,
+      "brand": "GunMart",
+      "folder": "Lanciagranate",
+      "desc": "Lanciagranate di Qualità Bassa. 2 slot per Accessori.\n\nArma Esplosiva.\n\nCaricatore a Tamburo di serie (già incluso nella capienza).",
+      "system": {
+        "quality": "poor",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        },
+        "magazine": {
+          "max": 6
+        }
+      }
+    },
+    {
+      "name": "Militech Mini-Granate",
+      "base": "core_weapons/Grenade Launcher",
+      "page": 12,
+      "price": 500,
+      "brand": "Militech",
+      "folder": "Lanciagranate",
+      "desc": "Lanciagranate di Qualità Standard. 3 slot per Accessori.\n\nArma Esplosiva.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Towa Manufacturing Type-G*2",
+      "base": "core_weapons/Grenade Launcher",
+      "page": 12,
+      "price": 500,
+      "brand": "Towa",
+      "folder": "Lanciagranate",
+      "desc": "Lanciagranate di Qualità Standard. 3 slot per Accessori.\n\nArma Esplosiva.\n\nPuò essere caricato con due tipi diversi di munizioni: a ogni colpo il Personaggio sceglie quale sparare. Incompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Tsunami Arms Type-18-S",
+      "base": "core_weapons/Grenade Launcher (Excellent)",
+      "page": 13,
+      "price": 1500,
+      "brand": "Tsunami Arms",
+      "folder": "Lanciagranate",
+      "desc": "Lanciagranate di Qualità Alta. 1 slot per Accessori.\n\nArma Esplosiva.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "MetaCorp Hela Smart Launcher",
+      "base": "core_weapons/Rocket Launcher",
+      "page": 13,
+      "price": 1000,
+      "brand": "MetaCorp",
+      "folder": "Lanciarazzi",
+      "desc": "Lanciarazzi di Qualità Standard. 1 slot per Accessori.\n\nArma Esplosiva.\n\nCollegamento Smartgun di serie: con un'interfaccia neurale e un Sottodermico/cyberware di collegamento dà +1 alle Prove d'Attacco (non è conteggiato automaticamente nella scheda).",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Militech Hotshot L-ATGM",
+      "base": "core_weapons/Rocket Launcher (Excellent)",
+      "page": 13,
+      "price": 1000,
+      "brand": "Militech",
+      "folder": "Lanciarazzi",
+      "desc": "Lanciarazzi di Qualità Alta. 3 slot per Accessori.\n\nArma Esplosiva.",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Militech Starshot L-ATGM-N",
+      "base": "core_weapons/Rocket Launcher (Excellent)",
+      "page": 13,
+      "price": 1500,
+      "brand": "Militech",
+      "folder": "Lanciarazzi",
+      "desc": "Lanciarazzi di Qualità Alta. 2 slot per Accessori.\n\nArma Esplosiva.\n\nMirino a Infrarossi di serie: permette di vedere nell'oscurità e ignorare le penalità di fumo e buio come da Mirino a Infrarossi/Visore Notturno (CPRED pag. 344).",
+      "system": {
+        "quality": "excellent",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Towa Manufacturing Type-R*2",
+      "base": "core_weapons/Rocket Launcher",
+      "page": 15,
+      "price": 500,
+      "brand": "Towa",
+      "folder": "Lanciarazzi",
+      "desc": "Lanciarazzi di Qualità Standard. 3 slot per Accessori.\n\nArma Esplosiva.\n\nRicaricare richiede 2 Azioni in 2 Turni diversi.\n\nPuò essere caricato con due tipi diversi di munizioni: a ogni colpo il Personaggio sceglie quale sparare. Incompatibile con gli Accessori che modificano il caricatore.",
+      "system": {
+        "quality": "standard",
+        "concealable": {
+          "concealable": false
+        },
+        "installedItems": {
+          "slots": 3
+        },
+        "magazine": {
+          "max": 2
+        }
+      }
+    },
+    {
+      "name": "Baionetta Aerodermica",
+      "base": "core_upgrades/Infrared Nightvision Scope",
+      "page": 15,
+      "price": 100,
+      "folder": "Accessori",
+      "desc": "Applicabile alle armi a distanza non Insolite che usano Armi a Spalla. Se l'attacco in mischia colpisce non fa danno, ma inietta con aria compressa la dose caricata nel serbatoio (una sola dose; ricaricarla richiede un'Azione). Con un attacco fallito la dose non va persa.",
+      "system": {
+        "size": 1
+      }
+    },
+    {
+      "name": "Silenziatore",
+      "base": "core_upgrades/Infrared Nightvision Scope",
+      "page": 15,
+      "price": 100,
+      "folder": "Accessori",
+      "desc": "Applicabile alle armi a distanza non Insolite e non Esplosive, esclusi archi e balestre. Per sentire lo sparo serve una Prova di Percezione con VD stabilita dal GM in base a calibro, distanza e rumore di fondo. Non nasconde gli effetti dell'impatto, solo il suono.",
+      "system": {
+        "size": 1
+      }
+    },
+    {
+      "name": "Spara-rampino",
+      "base": "core_upgrades/Infrared Nightvision Scope",
+      "page": 15,
+      "price": 100,
+      "folder": "Accessori",
+      "desc": "Applicabile alle balestre non Insolite e alle armi a distanza non Insolite che usano Armi a Spalla. L'arma può essere usata come una Pistola con Rampino (CPRED pag. 354), ma intanto non può attaccare.",
+      "system": {
+        "size": 1
+      }
+    }
+  ]
+}

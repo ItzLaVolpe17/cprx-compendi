@@ -1,0 +1,286 @@
+{
+  "label": "Black Chrome — Veicoli",
+  "group": "black-chrome",
+  "book": "Black Chrome",
+  "items": [
+    {
+      "name": "Dayton SH-45 Patroller",
+      "base": "black-chrome_vehicles/SH-45 Patroller",
+      "page": 58,
+      "price": 16000,
+      "brand": "Dayton Aeronautics",
+      "folder": "Aeromobili",
+      "desc": "Girocottero. PS 35, 1 posto, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 2.\n\nDotazione e note: Vetri Antiproiettile. Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Dayton SH-45 Patroller Law",
+      "base": "black-chrome_vehicles/SH-45 Patroller Law",
+      "page": 58,
+      "price": 21000,
+      "brand": "Dayton Aeronautics",
+      "folder": "Aeromobili",
+      "desc": "Girocottero. PS 35, 1 posto, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Mitragliatrice, Vetri Antiproiettile ×2. Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Dayton TDT 004",
+      "base": "black-chrome_vehicles/Dayton TDT 004",
+      "page": 59,
+      "price": 43000,
+      "brand": "Dayton Aeronautics",
+      "folder": "Aeromobili",
+      "desc": "Elicottero. PS 80, 8 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 7.\n\nDotazione e note: Sedili Migliorati ×2, Telaio Pesante."
+    },
+    {
+      "name": "Tanson Bellhop",
+      "base": "black-chrome_vehicles/Tanson Bellhop",
+      "page": 60,
+      "price": 16000,
+      "brand": "Tanson Group",
+      "folder": "Aeromobili",
+      "desc": "Girocottero. PS 35, 1 posto, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 1.\n\nDotazione e note: Si ripiega in una valigia. Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Zetatech AeroCop",
+      "base": "black-chrome_vehicles/Zetatech AeroCop",
+      "page": 61,
+      "price": 58000,
+      "brand": "Zetatech",
+      "folder": "Aeromobili",
+      "desc": "AV-4. PS 120, 6 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 10.\n\nDotazione e note: Mitragliatrice, Telaio Corazzato, Telaio Pesante, Vetri Antiproiettile ×2."
+    },
+    {
+      "name": "Zetatech AeroVox",
+      "base": "black-chrome_vehicles/Zetatech AeroVox",
+      "page": 61,
+      "price": 51000,
+      "brand": "Zetatech",
+      "folder": "Aeromobili",
+      "desc": "AV-4. PS 120, 6 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 8.\n\nDotazione e note: Telaio Pesante."
+    },
+    {
+      "name": "Zetatech Destination",
+      "base": "black-chrome_vehicles/Zetatech Destination",
+      "page": 62,
+      "price": 40000,
+      "brand": "Zetatech",
+      "folder": "Aeromobili",
+      "desc": "AV-4. PS 100, 4 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 6.\n\nDotazione e note: Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Zetatech Herakles",
+      "base": "black-chrome_vehicles/Zetatech Herakles",
+      "page": 63,
+      "price": 63000,
+      "brand": "Zetatech",
+      "folder": "Aeromobili",
+      "desc": "AV-4. PS 120, 8 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 10.\n\nDotazione e note: Mitragliatrice, Telaio Corazzato, Telaio Pesante, Sedili Migliorati, Supporto per Arma Pesante, Vetri Antiproiettile."
+    },
+    {
+      "name": "AmeriCar EconoCompact",
+      "base": "black-chrome_vehicles/AmeriCar EconoCompact",
+      "page": 64,
+      "price": 20000,
+      "brand": "AmeriCar",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 50, 3 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 1.\n\nDotazione e note: Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "AmeriCar Family Star Van",
+      "base": "black-chrome_vehicles/AmeriCar Family Star Van",
+      "page": 65,
+      "price": 31000,
+      "brand": "AmeriCar",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 50, 6 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 2.\n\nDotazione e note: Sedili Migliorati."
+    },
+    {
+      "name": "Bus Corporativo TetraCorp America Badger",
+      "base": "black-chrome_vehicles/TetraCorp America Badger Corporate Bus",
+      "page": 80,
+      "price": 50000,
+      "brand": "TetraCorp America",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 70, 12 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 6.\n\nDotazione e note: Sedili Migliorati ×4, Sicurezza Migliorata, Telaio Corazzato (PA 13), Telaio Pesante, Vetri Antiproiettile ×2, equipaggiamento bonus."
+    },
+    {
+      "name": "Diego Motors Chupacabra",
+      "base": "black-chrome_vehicles/Diego Motors Chupacabra",
+      "page": 66,
+      "price": 37000,
+      "brand": "Diego Motors",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 70, 6 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: NOS, Sedili Migliorati, Telaio Pesante."
+    },
+    {
+      "name": "Diego Motors Range Trike",
+      "base": "black-chrome_vehicles/Diego Motors Range Trike",
+      "page": 67,
+      "price": 31000,
+      "brand": "Diego Motors",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 55, 3 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Telaio Corazzato (PA 13), Telaio Pesante. Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Furgone Blindato Militech Gorgon",
+      "base": "black-chrome_vehicles/Militech Gorgon Security Van",
+      "page": 73,
+      "price": 37000,
+      "brand": "Militech",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 50, 6 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Sedili Migliorati, Telaio Corazzato (PA 13), Vetri Antiproiettile."
+    },
+    {
+      "name": "Grundy",
+      "base": "black-chrome_vehicles/Grundy",
+      "page": 68,
+      "price": 41000,
+      "brand": "Grundy Salvage International",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 70, 4 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Rostro, Telaio Corazzato (PA 13), Telaio Pesante."
+    },
+    {
+      "name": "Harriet 100",
+      "base": "black-chrome_vehicles/Harriet 100",
+      "page": 69,
+      "price": 21000,
+      "brand": "AmeriCar",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 35, 2 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 2.\n\nDotazione e note: Upgrade da Contrabbandiere."
+    },
+    {
+      "name": "Harvey 100",
+      "base": "black-chrome_vehicles/Harvey 100",
+      "page": 69,
+      "price": 20000,
+      "brand": "AmeriCar",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 35, 2 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 1."
+    },
+    {
+      "name": "Harvey Merc",
+      "base": "black-chrome_vehicles/Harvey Merc",
+      "page": 69,
+      "price": 30000,
+      "brand": "AmeriCar",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 35, 2 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Lanciarazzi, Mitragliatrice."
+    },
+    {
+      "name": "Highway Master Artemis",
+      "base": "black-chrome_vehicles/Highway Master Artemis",
+      "page": 70,
+      "price": 60000,
+      "brand": "Brennan Cycles",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 35, 2 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 5.\n\nDotazione e note: Telaio Corazzato (PA 13), Vetri Antiproiettile ×2, modalità Supermoto."
+    },
+    {
+      "name": "Hoverboard Tanson JetBoy",
+      "base": "black-chrome_vehicles/Tanson JetBoy Hoverboard",
+      "page": 78,
+      "price": 1000,
+      "brand": "Tanson Group",
+      "folder": "Veicoli Terrestri",
+      "desc": "Hoverboard. PS 10, 1 posto, Velocità di Combattimento VEL 15, Velocità Narrativa 48 km/h.\n\nDotazione e note: Si manovra con Atletica. Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Kaukaz Volkhov",
+      "base": "black-chrome_vehicles/Kaukaz Volkhov",
+      "page": 71,
+      "price": 41000,
+      "brand": "Kaukaz",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 55, 4 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 7.\n\nDotazione e note: Supporto per Arma Pesante, Telaio Corazzato (PA 13), Telaio Pesante."
+    },
+    {
+      "name": "Makigai Ebi",
+      "base": "black-chrome_vehicles/Makigai Ebi",
+      "page": 72,
+      "price": 23000,
+      "brand": "Makigai",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 35, 4 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 1.\n\nDotazione e note: Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Motorisciò Yang's Wheels",
+      "base": "black-chrome_vehicles/Yang's Wheels Rickshaw",
+      "page": 81,
+      "price": 21000,
+      "brand": "Yang's Wheels LTD",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 35, 4 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h.\n\nDotazione e note: Risciò staccabile, Sedili Migliorati."
+    },
+    {
+      "name": "Paladin 500",
+      "base": "black-chrome_vehicles/Paladin 500",
+      "page": 75,
+      "price": 59000,
+      "brand": "Turbo Neon Motors",
+      "folder": "Veicoli Terrestri",
+      "desc": "Auto Sportiva. PS 50, 4 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 8.\n\nDotazione e note: Mitragliatrice ×2, NOS ×2, Telaio Corazzato (PA 13)."
+    },
+    {
+      "name": "Pickup Zacatzontli",
+      "base": "black-chrome_vehicles/Zacatzontli Pickup Truck",
+      "page": 74,
+      "price": 27000,
+      "brand": "Ortiz Automotives",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 70, 4 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Alloggio, Telaio Pesante, equipaggiamento bonus."
+    },
+    {
+      "name": "Quadra Thunder-X",
+      "base": "black-chrome_vehicles/Quadra Thunder-X",
+      "page": 76,
+      "price": 57000,
+      "brand": "Quadra",
+      "folder": "Veicoli Terrestri",
+      "desc": "Auto Sportiva. PS 50, 4 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 8.\n\nDotazione e note: Telaio Corazzato (PA 13), NOS, Vetri Antiproiettile."
+    },
+    {
+      "name": "TetraCorp America MegaHauler",
+      "base": "black-chrome_vehicles/TetraCorp America MegaHauler",
+      "page": 79,
+      "price": 143000,
+      "brand": "TetraCorp America",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 200, 4 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 10.\n\nDotazione e note: Alloggio, Centro Comunicazioni, Rostro, Sicurezza Limitata, Telaio Corazzato (PA 13), Telaio Pesante, Upgrade da Contrabbandiere ×3, Vetri Antiproiettile ×2."
+    },
+    {
+      "name": "Veicolo da Combattimento Street King",
+      "base": "black-chrome_vehicles/Street King Combat Vehicle",
+      "page": 77,
+      "price": 63000,
+      "brand": "Turbo Neon Motors",
+      "folder": "Veicoli Terrestri",
+      "desc": "Auto Sportiva. PS 70, 6 posti, Velocità di Combattimento VEL 40, Velocità Narrativa 322 km/h. Accesso Nomade 10.\n\nDotazione e note: NOS, Sedili Migliorati, Telaio Corazzato (PA 13), Telaio Pesante, Vetri Antiproiettile ×2. Sedili un po' scomodi."
+    },
+    {
+      "name": "Zonda Molly 1K",
+      "base": "black-chrome_vehicles/Zonda Molly 1K",
+      "page": 82,
+      "price": 15000,
+      "brand": "Zonda",
+      "folder": "Veicoli Terrestri",
+      "desc": "Utilitaria. PS 50, 2 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 97 km/h. Accesso Nomade 1.\n\nDotazione e note: Non si guida con il Connettore d'Interfaccia. Incompatibile con alcuni upgrade."
+    },
+    {
+      "name": "Zonda Parallax Cybercycle™",
+      "base": "black-chrome_vehicles/Zonda Parallax Cybercycle",
+      "page": 83,
+      "price": 110000,
+      "brand": "Zonda",
+      "folder": "Veicoli Terrestri",
+      "desc": "Supermoto. PS 35, 2 posti, Velocità di Combattimento VEL 60, Velocità Narrativa 483 km/h. Accesso Nomade 8.\n\nDotazione e note: Interfaccia per Connettori Migliorata, NOS, Telaio Corazzato (PA 13)."
+    },
+    {
+      "name": "Zonda Sliver",
+      "base": "black-chrome_vehicles/Zonda Sliver",
+      "page": 84,
+      "price": 27000,
+      "brand": "Zonda",
+      "folder": "Veicoli Terrestri",
+      "desc": "Motocicletta. PS 35, 2 posti, Velocità di Combattimento VEL 20, Velocità Narrativa 161 km/h. Accesso Nomade 4.\n\nDotazione e note: Centro Comunicazioni, Sicurezza Migliorata, Vetri Antiproiettile."
+    }
+  ]
+}

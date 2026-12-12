@@ -1,0 +1,33 @@
+{
+  "label": "DLC — I 12 Giorni di Attrezzatale",
+  "group": "dlc",
+  "book": "DLC I 12 Giorni di Attrezzatale",
+  "items": [
+    { "name": "Raven Microcybernetics Cybercam EX-1", "base": "dlc_the-12-days-of-gearmas/Cybercam EX-1", "page": 2, "price": 1000, "brand": "Raven Microcybernetics", "folder": "Equipaggiamento",
+      "desc": "Videocamera professionale da testa che monta da sola grafiche ed effetti prima di caricare il girato nel Data Pool.\n\nQuando un Media usa la Capacità di Ruolo (CPRED pag. 151) per pubblicare una storia basata su una diretta girata con la EX-1, l'Attendibilità sale di 1 (massimo 10), cumulabile con i bonus per informazioni verificabili." },
+    { "name": "Cyberscanner", "base": "dlc_the-12-days-of-gearmas/Cyberscanner", "page": 2, "price": 1000, "folder": "Equipaggiamento",
+      "desc": "Bacchetta a due punte che elenca tutto il cyberware di un bersaglio entro 2 m. La scansione dura un minuto e il bersaglio deve restare fermo. Se trova anche un solo pezzo schermato, modificato da un Tecnico, unico o sconosciuto, restituisce un errore." },
+    { "name": "Cyberscanner Integrato", "base": "dlc_the-12-days-of-gearmas/Integrated Cyberscanner", "page": 2, "price": 500, "folder": "Cyberware",
+      "desc": "Opzione per Cyberbraccio da 2 Slot: un Cyberscanner nel braccio, con risultati su un display LED, sul Chyron o su un Agent collegato. Installazione: Clinica. Perdita di Umanità 7 (2d6)." },
+    { "name": "DPI Bacchette Smart", "base": "dlc_the-12-days-of-gearmas/Smartsticks", "page": 2, "price": 500, "brand": "DPI", "folder": "Equipaggiamento", "keepEffects": true,
+      "desc": "Bacchette elettroniche che trasformano qualsiasi superficie in una batteria. +1 alle Prove di Musica (Percussioni); non si somma ai bonus di altri strumenti." },
+    { "name": "Dynalar Guanto Smart Xtra-Dex", "base": "dlc_the-12-days-of-gearmas/Xtra-Dex Smart Glove", "page": 3, "price": 1000, "brand": "Dynalar", "folder": "Cyberware",
+      "desc": "Guanto con 2 Slot per opzioni da Cyberbraccio o Cyberarto; conta come Cybermano Modulare e può ospitare cinque Cyberdita (vedi Black Chrome) senza aggiungere dita alla mano.\n\nFunziona indossato e collegato a un Connettore d'Interfaccia; metterlo o toglierlo è un'Azione. Mentre lo si indossa, il cyberware del braccio sottostante è inutilizzabile. Non occultabile." },
+    { "name": "Hammered Industries Naso Elettronico \"Luce Verde\"", "base": "dlc_the-12-days-of-gearmas/Green Light Go Sniffer", "page": 3, "price": 100, "brand": "Hammered Industries", "folder": "Equipaggiamento",
+      "desc": "Con un'Azione analizza una dose di una sostanza chimica (farmaci, droghe): luce verde se è pura secondo il database interno, rossa se contiene agenti estranei. Non dice altro." },
+    { "name": "Optitech InfraVisore", "base": "dlc_the-12-days-of-gearmas/MagViewer", "page": 3, "price": 500, "brand": "Optitech", "folder": "Equipaggiamento",
+      "desc": "Binocolo che distingue dettagli fino a 800 m. Usato in una Prova Complementare per un Colpo Singolo o Mirato contro un bersaglio a 51 m o più dà +1 all'attacco oltre al normale bonus complementare. Non si somma a Mirino di Precisione o TeleOttica." },
+    { "name": "Kit Attrezzi Master Mechanic", "base": "dlc_the-12-days-of-gearmas/Master Mechanic's Tool Kit", "page": 3, "price": 20000, "folder": "Equipaggiamento", "keepEffects": true,
+      "desc": "La cassetta degli attrezzi definitiva: +4 alle Prove di Cybertecnologia, Elettronica e Sicurezza, Tecnologia delle Armi, degli Aeromobili, delle Imbarcazioni, dei Veicoli Terrestri e Tecnologia di Base richieste dalle specializzazioni di Creatore (CPRED pag. 147).\n\nConta come Copertura in Acciaio Spesso; chi ha FIS inferiore a 10 non può spostarla senza attrezzatura speciale." },
+    { "name": "Manette Ioniche", "base": "dlc_the-12-days-of-gearmas/Ion Cuffs", "page": 3, "price": 500, "folder": "Equipaggiamento",
+      "desc": "Finché sono chiuse disattivano tutte le opzioni non schermate dei cyberarti (o installate in un cyberarto non schermato); non disattivano le cyberbraccia stesse. Chi ha FIS 13 o più le rompe facilmente." },
+    { "name": "SkidRow PackShield", "base": "dlc_the-12-days-of-gearmas/PackShield", "page": 4, "price": 100, "brand": "SkidRow Limited", "folder": "Equipaggiamento",
+      "desc": "Zaino alla moda che si apre in uno Scudo Balistico (10 PF) dall'aspetto Business. Sulle spalle funziona come un borsone; protegge solo se impugnato. Non si può installare come Scudo Popup." },
+    { "name": "Telectronics Altoparlanti MiniMag", "base": "dlc_the-12-days-of-gearmas/MiniMag Speakers", "page": 4, "price": 50, "brand": "Telectronics", "folder": "Equipaggiamento",
+      "desc": "Altoparlanti magnetici di 2,5 cm di diametro che si collegano a un Agent entro 100 m. In tanti colori." },
+    { "name": "Tuta Ambientale Esporma", "base": "dlc_the-12-days-of-gearmas/Esporma Environment Suit", "page": 4, "price": 5000, "brand": "Esporma", "folder": "Equipaggiamento",
+      "desc": "Tuta ermetica corazzata in un pezzo unico che copre Testa e Corpo con PA 8; le due parti si riparano insieme. Protegge dalle radiazioni e ha una riserva d'aria di 30 minuti che si ricarica in un'ora.\n\nPer ogni ora senza subire ablazione i nanobot ripristinano 1 PA perso." },
+    { "name": "Zonda Metrocar", "base": "dlc_the-12-days-of-gearmas/Metrocar", "page": 4, "price": 1000, "brand": "Zonda / Yang Wheels", "folder": "Veicoli",
+      "desc": "Utilitaria biposto economica. PS 25, Velocità di Combattimento 10, Velocità Narrativa 48 km/h. Accesso Nomade 1.\n\nNon accetta Sedili Migliorati né Telaio Pesante e un Tecnico non può aumentarne le velocità. Con il Motore AV-4 vola, ma le velocità restano invariate." }
+  ]
+}

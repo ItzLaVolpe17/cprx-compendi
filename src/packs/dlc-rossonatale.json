@@ -1,0 +1,274 @@
+{
+  "label": "I 12 Giorni di Rossonatale",
+  "group": "dlc",
+  "book": "DLC I 12 Giorni di Rossonatale",
+  "items": [
+    {
+      "name": "Baionetta Stordente",
+      "base": "core_upgrades/Bayonet",
+      "page": 2,
+      "price": 100,
+      "folder": "Accessori",
+      "desc": "Accessorio per Arma, montabile su qualsiasi Arma a Distanza non Insolita che usa l'Abilità Armi a Spalla.\n\nL'arma può essere usata in mischia come uno Storditore (CPRED pag. 349): Arma da Mischia Media, 2d6. Chi scenderebbe sotto 1 PF perde invece i sensi; non causa Ferite Critiche e non ablata l'armatura.",
+      "system": {
+        "type": "weapon",
+        "weaponType": "medMelee",
+        "weaponSkill": "Melee Weapon",
+        "damage": "2d6",
+        "rof": 2,
+        "modifiers": {
+          "secondaryWeapon": {
+            "configured": true
+          }
+        }
+      }
+    },
+    {
+      "name": "Centurion Essentials Coltello Termico",
+      "base": "core_weapons/Medium Melee (Excellent)",
+      "page": 2,
+      "price": 1000,
+      "brand": "Centurion Essentials",
+      "folder": "Armi",
+      "desc": "Arma da Mischia Media Insolita di Alta Qualità, occultabile. Lama riscaldata: chi viene colpito finisce In Fiamme, intensità Forte (CPRED pag. 180).\n\nIncidere il proprio nome sulla lama costa 10 E$ in più.",
+      "system": {
+        "concealable": {
+          "concealable": true
+        },
+        "damage": "2d6",
+        "rof": 2
+      }
+    },
+    {
+      "name": "CyberDude Guanto Smart",
+      "type": "gear",
+      "page": 3,
+      "price": 750,
+      "brand": "CyberDude",
+      "folder": "Equipaggiamento",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Gear.svg",
+      "desc": "Guanto Smart senza dita con Presa Sottocutanea di serie e 2 Slot per Opzioni da Cyberbraccio o Cyberarto, attive solo mentre lo si indossa. Infilarlo o toglierlo richiede un'Azione; installare le opzioni costa quanto montarle in un Cyberbraccio.\n\nFinché lo si indossa, il cyberware del braccio (organico o cibernetico) non funziona, tranne quello nelle dita (Cyberdita, Dita Rapide, Monocavo). Non occultabile.",
+      "system": {
+        "installedItems": {
+          "allowed": true,
+          "allowedTypes": [
+            "cyberware",
+            "itemUpgrade"
+          ],
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Innesto Rapido per Piastra Facciale",
+      "type": "cyberware",
+      "page": 3,
+      "price": 1000,
+      "folder": "Cyberware",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Cyberware.svg",
+      "desc": "Implanto Interno. Sostituisce il volto con un supporto su cui agganciare una Piastra Facciale; cambiarla richiede un'Azione.\n\nUna Piastra personalizzata è inclusa; le altre (anche con coperture Realskinn™ o SuperChrome®) costano 100 E$ (Premium) l'una.",
+      "system": {
+        "type": "cyberwareInternal",
+        "installLocation": "hospital",
+        "humanityLoss": {
+          "static": 14,
+          "roll": "4d6"
+        },
+        "isFoundational": false,
+        "size": 1
+      }
+    },
+    {
+      "name": "Metalgear® Leggera",
+      "base": "core_armor/Metalgear® (Body)",
+      "page": 3,
+      "price": 1000,
+      "brand": "Metalgear",
+      "folder": "Armature",
+      "desc": "Versione segmentata della Metalgear®: funziona allo stesso modo ma ha PA 16 e Penalità di -3 a RIF, DES e VEL.",
+      "system": {
+        "bodyLocation": {
+          "sp": 16
+        },
+        "headLocation": {
+          "sp": 16
+        },
+        "isHeadLocation": true,
+        "penalty": 3
+      }
+    },
+    {
+      "name": "Orecchie Smart",
+      "type": "gear",
+      "page": 3,
+      "price": 1000,
+      "folder": "Equipaggiamento",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Gear.svg",
+      "desc": "Orecchie stampabili in mille forme, con Radio/Lettore Musicale non rimovibile e 2 Slot per Opzioni Cyberudito attive mentre le si indossa. Installare o togliere un'Opzione richiede un'ora. Si può indossare un solo paio alla volta.",
+      "system": {
+        "isElectronic": true,
+        "installedItems": {
+          "allowed": true,
+          "allowedTypes": [
+            "cyberware",
+            "itemUpgrade"
+          ],
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Pistola a Canna Lunga di Nat",
+      "base": "core_weapons/Very Heavy Pistol (Excellent)",
+      "page": 3,
+      "price": 500,
+      "folder": "Armi",
+      "desc": "Pistola Molto Pesante di Alta Qualità con caricatore da 8 e 3 Slot. Usa una Tabella della Gittata propria:<table><tr><th>0-6m</th><th>7-12m</th><th>13-25m</th><th>26-50m</th><th>51-100m</th><th>101-200m</th><th>201-400m</th><th>401-800m</th></tr><tr><td>14</td><td>13</td><td>14</td><td>20</td><td>25</td><td>28</td><td>30</td><td>N/A</td></tr></table><p>La tabella non è gestita dalla scheda: applica i VD a mano.</p>",
+      "system": {
+        "damage": "4d6",
+        "magazine": {
+          "max": 8
+        },
+        "rof": 1,
+        "concealable": {
+          "concealable": false
+        }
+      }
+    },
+    {
+      "name": "Pursuit Security E-TACK Rapid Responder",
+      "base": "core_weapons/Medium Pistol (Poor)",
+      "page": 4,
+      "price": 500,
+      "brand": "Pursuit Security",
+      "folder": "Armi",
+      "desc": "Pistola Media di Bassa Qualità, occultabile, con Caricatore Esteso (18 colpi) e Baionetta Stordente non rimovibili; 1 Slot.\n\n<strong>Modalità Raffica:</strong> a ogni colpo si può scegliere di sparare tre proiettili: il danno diventa quello di una Pistola Pesante (3d6) e le munizioni contano come Perforanti oltre al loro tipo. Non disponibile con meno di tre colpi nel caricatore.",
+      "system": {
+        "damage": "2d6",
+        "magazine": {
+          "max": 18
+        },
+        "rof": 2,
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Rocklin Augmentics Dita Veloci",
+      "type": "cyberware",
+      "page": 4,
+      "price": 250,
+      "brand": "Rocklin Augmentics",
+      "folder": "Cyberware",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Cyberware.svg",
+      "desc": "Opzione Cyberbraccio, installabile anche come unico cyberware in un braccio organico.\n\nCon almeno due Dita Veloci il Personaggio ha +1, come da Prova Complementare, a: Contorsionismo (solo mani), Falsificare, Nascondere/Trovare Oggetti, Linguaggio (Segni), Paramedico, Pronto Soccorso e Scassinare. Non si somma ad altre Prove Complementari.",
+      "system": {
+        "type": "cyberArm",
+        "installLocation": "clinic",
+        "humanityLoss": {
+          "static": 3,
+          "roll": "1d6"
+        },
+        "isFoundational": false,
+        "size": 1
+      }
+    },
+    {
+      "name": "Rocklin Augmentics Skydrivers",
+      "base": "core_cyberware/Cyberleg",
+      "page": 4,
+      "price": 1000,
+      "brand": "Rocklin Augmentics",
+      "folder": "Cyberware",
+      "desc": "Cybergambe Accoppiate: si installano insieme e contano come un solo oggetto per costo e Perdita d'Umanità, ma non per Ferite Critiche e riparazioni. Ogni gamba ha 2 Slot per Opzioni da Cybergamba o Cyberarto e un Jump Booster integrato, rimovibile solo distruggendo la gamba.\n\nSe il Personaggio si muove di almeno 4 m nel Turno e fa un Attacco di Rissa o Arti Marziali contro una copertura (solo contro una copertura), infligge 3d6 danni in più.",
+      "system": {
+        "humanityLoss": {
+          "static": 14,
+          "roll": "4d6"
+        },
+        "installLocation": "hospital",
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Scudo Balistico ad Alta Densità",
+      "base": "core_armor/Bullet Proof Shield",
+      "page": 4,
+      "price": 200,
+      "folder": "Armature",
+      "desc": "Scudo con 15 PF. Non può essere installato come Scudo Popup. Il prezzo è unico: la categoria (Oneroso) indica solo quanto è difficile trovarlo.",
+      "system": {
+        "shieldHitPoints": {
+          "max": 15,
+          "value": 15
+        }
+      }
+    },
+    {
+      "name": "Sycust Cyberspine",
+      "type": "cyberware",
+      "page": 4,
+      "price": 1000,
+      "brand": "Sycust",
+      "folder": "Cyberware",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Cyberware.svg",
+      "desc": "Implanto Interno, richiede 3 Slot. Immunità al danno bonus e agli effetti della Ferita Critica Lesione Spinale. Schermata: EMP, microwaver e Programmi che non sono Black ICE non la danneggiano né la disattivano. +1 a Contorsionismo.\n\nConta come alloggiamento per un Cyberserpente.",
+      "bonuses": {
+        "contortionist": 1
+      },
+      "system": {
+        "type": "cyberwareInternal",
+        "installLocation": "hospital",
+        "humanityLoss": {
+          "static": 7,
+          "roll": "2d6"
+        },
+        "isFoundational": false,
+        "size": 3
+      }
+    },
+    {
+      "name": "Zetatech CyberConductor",
+      "type": "gear",
+      "page": 5,
+      "price": 1000,
+      "brand": "Zetatech",
+      "folder": "Equipaggiamento",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/cyberdeck.svg",
+      "desc": "Alloggia fino a 3 Cyberdeck; installarne o toglierne uno richiede un'ora. Da Collegato, il Netrunner usa un'Azione IRL per passare da un Cyberdeck all'altro: tutti i programmi attivi (Black ICE compresi) vengono Derezzati e subisce 3 danni diretti ai PF.\n\nUn Cyberdeck nel CyberConductor non riceve bonus da Programmi e Hardware degli altri.",
+      "system": {
+        "isElectronic": true,
+        "installedItems": {
+          "allowed": true,
+          "allowedTypes": [
+            "cyberdeck"
+          ],
+          "slots": 3
+        }
+      }
+    },
+    {
+      "name": "Zetatech CyberConductor, Integrato",
+      "type": "cyberware",
+      "page": 5,
+      "price": 1000,
+      "brand": "Zetatech",
+      "folder": "Cyberware",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Cyberware.svg",
+      "desc": "Borgware, Implanto Interno, richiede 3 Slot e una Conversione Corporea Completa (Interface RED 3). Funziona come lo Zetatech CyberConductor e in più collega i Cyberdeck installati nella CCC.\n\nIl borg non subisce danni passando da un Cyberdeck all'altro; i Cyberdeck nel CyberConductor contano come impiantati nella CCC (per esempio per una Copertura Bodyweight Integrata). Uno solo per volta.",
+      "system": {
+        "type": "borgware",
+        "installLocation": "hospital",
+        "humanityLoss": {
+          "static": 14,
+          "roll": "4d6"
+        },
+        "isFoundational": false,
+        "size": 3
+      }
+    }
+  ]
+}

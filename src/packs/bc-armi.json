@@ -1,0 +1,545 @@
+{
+  "label": "Black Chrome — Armi, Munizioni ed Esplosivi",
+  "group": "black-chrome",
+  "book": "Black Chrome",
+  "items": [
+    {
+      "name": "Fluido Detonatore TR-4",
+      "base": "black-chrome_weapons/TR-4 Detonator Fluid",
+      "page": 90,
+      "price": 500,
+      "folder": "Esplosivi",
+      "desc": "Esplosivo da versare nel serbatoio di un veicolo: 6d6 Perforante che colpisce automaticamente un Punto Debole del veicolo, ignorando l'armatura."
+    },
+    {
+      "name": "Granata Arachnid",
+      "base": "black-chrome_ammo/Grenade (Arachnid)",
+      "page": 86,
+      "price": 100,
+      "brand": "Centurian Essentials",
+      "folder": "Esplosivi",
+      "desc": "Ricopre il bersaglio di una ragnatela collosa che lo immobilizza. Per liberarlo bisogna distruggerla o strapparla con una Prova di Rissa VD 15 (chiunque sia in mischia)."
+    },
+    {
+      "name": "Granata Shuriken Tornado",
+      "base": "black-chrome_ammo/Grenade (Shuriken Tornado)",
+      "page": 87,
+      "price": 100,
+      "brand": "Great Lakes Cutlery",
+      "folder": "Esplosivi",
+      "desc": "Esplosione di shuriken: 6d6 Perforante, danno tirato separatamente per ogni bersaglio; può causare una doppia Ferita Critica."
+    },
+    {
+      "name": "Granata di Sicurezza KTech",
+      "base": "black-chrome_ammo/Grenade (KTech Security)",
+      "page": 89,
+      "price": 100,
+      "brand": "KTech",
+      "folder": "Esplosivi",
+      "desc": "Granata Perforante da 5d6 che non danneggia le Coperture."
+    },
+    {
+      "name": "GunMart Door Cracker",
+      "base": "black-chrome_weapons/GunMart Door Cracker",
+      "page": 87,
+      "price": 50,
+      "brand": "GunMart",
+      "folder": "Esplosivi",
+      "desc": "Carica economica da posizionare: 6d6, danneggia solo ciò a cui è attaccata."
+    },
+    {
+      "name": "Micro-bomba KillChip 100",
+      "base": "black-chrome_weapons/KillChip 100 Micro-Bomb",
+      "page": 88,
+      "price": 100,
+      "folder": "Esplosivi",
+      "desc": "Sembra un chip di memoria; inserita in un Alveolo esplode: 6d6 direttamente ai PF e Commozione Cerebrale."
+    },
+    {
+      "name": "Micro Combustore a Idrogeno",
+      "base": "black-chrome_weapons/Micro Hydrogen Combustor",
+      "page": 88,
+      "price": 500,
+      "brand": "Hydrosubsidium Inc.",
+      "folder": "Esplosivi",
+      "desc": "Esplode dopo essere stato immerso in un liquido: 6d6 Perforante e una grande cortina fumogena."
+    },
+    {
+      "name": "OUTLet",
+      "base": "black-chrome_weapons/OUTLet Explosive",
+      "page": 89,
+      "price": 100,
+      "folder": "Esplosivi",
+      "desc": "Esplosivo da posizionare che sembra un adattatore di corrente: 6d6 Perforante."
+    },
+    {
+      "name": "Arasaka Weeping Reaver Katana",
+      "base": "black-chrome_weapons/Arasaka Weeping Reaver Katana",
+      "page": 91,
+      "price": 5000,
+      "brand": "Arasaka",
+      "folder": "Armi da Mischia",
+      "desc": "Arma da Mischia Molto Pesante Insolita di Qualità Eccellente, a due mani (4d6). Contiene tre dosi di fluido per la lama: Arasaka Fire (incendia), Arasaka Acid (ablazione) e Arasaka Wound Salt (seconda Ferita Critica)."
+    },
+    {
+      "name": "Arasaka Acid",
+      "base": "black-chrome_ammo/Arasaka Acid",
+      "page": 91,
+      "price": 100,
+      "brand": "Arasaka",
+      "folder": "Armi da Mischia",
+      "desc": "Fluido solo per la Weeping Reaver: migliora l'ablazione dell'armatura (Perforante)."
+    },
+    {
+      "name": "Arasaka Fire",
+      "base": "black-chrome_ammo/Arasaka Fire",
+      "page": 91,
+      "price": 100,
+      "brand": "Arasaka",
+      "folder": "Armi da Mischia",
+      "desc": "Fluido solo per la Weeping Reaver: incendia il bersaglio. Effetti multipli non si sommano."
+    },
+    {
+      "name": "Arasaka Wound Salt",
+      "base": "black-chrome_ammo/Arasaka Wound Salt",
+      "page": 91,
+      "price": 100,
+      "brand": "Arasaka",
+      "folder": "Armi da Mischia",
+      "desc": "Fluido solo per la Weeping Reaver: può causare una seconda Ferita Critica, senza danno aggiuntivo."
+    },
+    {
+      "name": "Faisal's Magna Knuckles",
+      "base": "black-chrome_weapons/Faisal's Magna Knuckles",
+      "page": 96,
+      "price": 1000,
+      "brand": "Faisal Customs",
+      "folder": "Armi da Mischia",
+      "desc": "Arma da Mischia Media Insolita a una mano (2d6), a batteria. Se colpisce due volte lo stesso bersaglio può disattivarne il cyberware con un effetto EMP."
+    },
+    {
+      "name": "Kendachi Mono-Guard",
+      "base": "black-chrome_weapons/Kendachi Mono-Guard",
+      "page": 96,
+      "price": 1000,
+      "brand": "Kendachi",
+      "folder": "Armi da Mischia",
+      "desc": "Monofilamento: Arma da Mischia Pesante Insolita a una mano (3d6), occultabile. Può causare una doppia Ferita Critica."
+    },
+    {
+      "name": "Kendachi Mono-Katana",
+      "base": "black-chrome_weapons/Kendachi Mono-Katana",
+      "page": 92,
+      "price": 1000,
+      "brand": "Kendachi",
+      "folder": "Armi da Mischia",
+      "desc": "Arma da Mischia Molto Pesante Insolita a due mani (4d6). Nelle mani giuste ignora le armature con PA 7 o meno."
+    },
+    {
+      "name": "Kendachi Mono-Wakizashi",
+      "base": "black-chrome_weapons/Kendachi Mono-Wakizashi",
+      "page": 93,
+      "price": 1000,
+      "brand": "Kendachi",
+      "folder": "Armi da Mischia",
+      "desc": "Arma da Mischia Pesante Insolita a una mano (3d6). Nelle mani giuste ignora le armature con PA 7 o meno."
+    },
+    {
+      "name": "Mono-Katana \"Solo Wolf e Bot\"",
+      "base": "black-chrome_weapons/Solo Wolf and Bot Mono-Katana",
+      "page": 92,
+      "price": 100,
+      "brand": "Kendachi",
+      "folder": "Armi da Mischia",
+      "desc": "Imitazione economica: Arma da Mischia Molto Pesante Insolita di Qualità Scadente. Non è una vera Mono-Katana; per accorgersene serve Percezione o Tecnologia delle Armi VD 13."
+    },
+    {
+      "name": "Pursuit Security Bouncer",
+      "base": "black-chrome_weapons/Pursuit Security Bouncer",
+      "page": 97,
+      "price": 500,
+      "brand": "Pursuit Security Inc.",
+      "folder": "Armi da Mischia",
+      "desc": "Guanto a batteria che combina Storditore e Microwaver."
+    },
+    {
+      "name": "Rostović Kleaver",
+      "base": "black-chrome_weapons/Rostović Kleaver",
+      "page": 94,
+      "price": 1000,
+      "brand": "Rostović",
+      "folder": "Armi da Mischia",
+      "desc": "Arma da Mischia Molto Pesante Insolita a due mani (4d6); serve FIS 11+. Con la batteria inserita il danno sale a 5d6, incendia i bersagli e ignora le armature con PA 11 o meno."
+    },
+    {
+      "name": "SlamDance FangFist",
+      "base": "black-chrome_weapons/SlamDance FangFist",
+      "page": 98,
+      "price": 1000,
+      "brand": "Slamdance Inc.",
+      "folder": "Armi da Mischia",
+      "desc": "Guanto con lama retrattile: Arma da Mischia Media Insolita di Qualità Eccellente. Nel Turno in cui la lama esce agisce come un'Arma da Mischia Molto Pesante."
+    },
+    {
+      "name": "SlamDance Tasmanskiy Klô",
+      "base": "black-chrome_weapons/SlamDance Tasmanskiy Klô",
+      "page": 99,
+      "price": 5000,
+      "brand": "Slamdance Inc.",
+      "folder": "Armi da Mischia",
+      "desc": "Grandi lame retrattili in un Guanto da Battaglia con 1 Slot libero: Arma da Mischia Molto Pesante Insolita di Qualità Eccellente. Usata per minacciare dà +2 alle Prove di Interrogatorio.",
+      "keepEffects": true
+    },
+    {
+      "name": "White Hornet Tanto",
+      "base": "black-chrome_weapons/White Hornet Tanto",
+      "page": 93,
+      "price": 500,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Mischia",
+      "desc": "Arma da Mischia Media Insolita a una mano (2d6), occultabile. Può stordire invece di uccidere."
+    },
+    {
+      "name": "Zhirafa Rhinocefist",
+      "base": "black-chrome_weapons/Zhirafa Rhinocefist",
+      "page": 95,
+      "price": 1000,
+      "brand": "Zhirafa",
+      "folder": "Armi da Mischia",
+      "desc": "Guanto da demolizione corazzato dalla mano alla spalla; richiede Connettore d'Interfaccia. Porta il danno da Rissa a 4d6 oppure funziona come Arma da Mischia Molto Pesante di Qualità Eccellente."
+    },
+    {
+      "name": "Kendachi Mono-Shuriken",
+      "base": "black-chrome_weapons/Kendachi Mono-Star",
+      "page": 101,
+      "price": 500,
+      "brand": "Kendachi",
+      "folder": "Armi da Lancio",
+      "desc": "Shuriken vibrante di Qualità Eccellente, da mischia o da lancio (2d6). Dimezza i PA anche se lanciato e può causare una doppia Ferita Critica."
+    },
+    {
+      "name": "Boomerang da Combattimento Ranger",
+      "base": "black-chrome_weapons/Ranger Combat Boomerang",
+      "page": 100,
+      "price": 1000,
+      "brand": "Everest VentureWare",
+      "folder": "Armi da Lancio",
+      "desc": "Si lancia con Atletica (3d6), non si usa in mischia. Dimezza i PA anche se lanciato e può tornare a chi lo ha tirato grazie alla guida integrata."
+    },
+    {
+      "name": "Tomahawk Utility",
+      "base": "black-chrome_weapons/Utility Tomahawk",
+      "page": 101,
+      "price": 100,
+      "brand": "Everest VentureWare",
+      "folder": "Armi da Lancio",
+      "desc": "Piccozza in acciaio e composito, da mischia o da lancio (3d6), utile anche per arrampicarsi sul ghiaccio. Dimezza i PA anche se lanciato."
+    },
+    {
+      "name": "Cannone a Mano Overlord",
+      "base": "black-chrome_weapons/Overlord Handcannon",
+      "page": 106,
+      "price": 100,
+      "brand": "GunMart",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Pesante Insolita di Qualità Scadente con CF 1. +1 in Faccia-a-Faccia finché l'avversario non si accorge di cosa è."
+    },
+    {
+      "name": "E-TACK Public Defender",
+      "base": "black-chrome_weapons/E-TACK Public Defender",
+      "page": 115,
+      "price": 500,
+      "brand": "Pursuit Security Inc.",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Pesante Insolita di Qualità Scadente con Collegamento Smartgun (da aggiungere a mano); serve una Presa Sottocutanea per usarla. Spara in modalità letale o non letale."
+    },
+    {
+      "name": "Eagletech Survivalist",
+      "base": "black-chrome_weapons/Eagletech Survivalist",
+      "page": 103,
+      "price": 500,
+      "brand": "Eagletech",
+      "folder": "Armi da Fuoco",
+      "desc": "Combinazione di balestra e Fucile d'Assalto, senza Fuoco Automatico. Mirino Telescopico integrato (da aggiungere a mano). Può usare munizioni non Base."
+    },
+    {
+      "name": "Faisal's Dead or Alive",
+      "base": "black-chrome_weapons/Faisal's Dead or Alive",
+      "page": 104,
+      "price": 500,
+      "brand": "Faisal Customs",
+      "folder": "Armi da Fuoco",
+      "desc": "Shotgun Insolito di Qualità Scadente con Lanciarete di Qualità Scadente integrato (2 reti)."
+    },
+    {
+      "name": "Federated Arms Pepper Shaker",
+      "base": "black-chrome_weapons/Federated Arms Pepper Shaker",
+      "page": 105,
+      "price": 500,
+      "brand": "Federated Arms",
+      "folder": "Armi da Fuoco",
+      "desc": "Mitra Insolito solo in Fuoco Automatico (3) o Fuoco di Soppressione: niente Colpo Singolo né Colpi Mirati. In Fuoco Automatico consuma solo 6 colpi. Può usare munizioni non Base."
+    },
+    {
+      "name": "Fucile d'Assalto Variabile Sternmeyer M-04",
+      "base": "black-chrome_weapons/Sternmeyer M-04 Variable Assault",
+      "page": 119,
+      "price": 500,
+      "brand": "Sternmeyer",
+      "folder": "Armi da Fuoco",
+      "desc": "Fucile d'Assalto Insolito di Qualità Scadente con lanciagranate sottocanna (da aggiungere a mano). Fuoco Automatico (4) e di Soppressione; un inceppamento blocca entrambe le modalità. Accetta granate non Base."
+    },
+    {
+      "name": "Georgia Arms Matchmaker",
+      "base": "black-chrome_weapons/Georgia Arms Matchmaker",
+      "page": 105,
+      "price": 20,
+      "brand": "Georgia Arms",
+      "folder": "Armi da Fuoco",
+      "desc": "Shotgun Insolito di Qualità Scadente a un solo colpo. Può usare munizioni non Base."
+    },
+    {
+      "name": "GunMart Bubba Buster",
+      "base": "black-chrome_weapons/GunMart Bubba Buster",
+      "page": 106,
+      "price": 50,
+      "brand": "GunMart",
+      "folder": "Armi da Fuoco",
+      "desc": "Shotgun Insolito di Qualità Scadente. Si distrugge se spara più di 3 volte in un minuto."
+    },
+    {
+      "name": "GunMart Smart Special",
+      "base": "black-chrome_weapons/GunMart Smart Special",
+      "page": 108,
+      "price": 100,
+      "brand": "GunMart",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Pesante Insolita di Qualità Scadente con Collegamento Smartgun (da aggiungere a mano). Con un Disastro viene Completamente Distrutta."
+    },
+    {
+      "name": "GunMart Special",
+      "base": "black-chrome_weapons/GunMart Special",
+      "page": 108,
+      "price": 20,
+      "brand": "GunMart",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Pesante Insolita di Qualità Scadente. Con un Disastro viene Completamente Distrutta."
+    },
+    {
+      "name": "KTech TechHammer",
+      "base": "black-chrome_weapons/KTech TechHammer",
+      "page": 110,
+      "price": 1000,
+      "brand": "KTech",
+      "folder": "Armi da Fuoco",
+      "desc": "Combinazione Insolita di Shotgun e Lanciarazzi: Slug, Cartucce a Pallini o Razzi Smart, che non richiedono il cyberware Mirino."
+    },
+    {
+      "name": "Lanciarazzi GunMart Engage",
+      "base": "black-chrome_weapons/GunMart Engage Rocket Launcher",
+      "page": 107,
+      "price": 100,
+      "brand": "GunMart",
+      "folder": "Armi da Fuoco",
+      "desc": "Lanciarazzi Insolito di Qualità Scadente venduto già carico. Esplode con un Disastro o se si prova a togliere il razzo."
+    },
+    {
+      "name": "Militech Mastiff SMG",
+      "base": "black-chrome_weapons/Militech Mastiff SMG",
+      "page": 113,
+      "price": 1000,
+      "brand": "Militech",
+      "folder": "Armi da Fuoco",
+      "desc": "Mitra Insolito a due mani con Shotgun sottocanna (da aggiungere a mano come upgrade). Fuoco Automatico (3) e di Soppressione."
+    },
+    {
+      "name": "Militech Perseus",
+      "base": "black-chrome_weapons/Militech Perseus",
+      "page": 112,
+      "price": 5000,
+      "brand": "Militech",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Molto Pesante Insolita di Qualità Eccellente. Se usata nel Round precedente la CF sale a 2."
+    },
+    {
+      "name": "ModFire 10X (Pistola)",
+      "base": "black-chrome_weapons/ModFire 10X (Pistol)",
+      "page": 114,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Arma modulare Insolita: in un minuto passa da Pistola Pesante a Mitra o Fucile d'Assalto (ogni configurazione è un oggetto separato). Fuoco Automatico e di Soppressione nelle modalità Mitra e Fucile."
+    },
+    {
+      "name": "ModFire 10X (Mitra)",
+      "base": "black-chrome_weapons/ModFire 10X (SMG)",
+      "page": 114,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Configurazione Mitra del ModFire 10X: Fuoco Automatico (3) e di Soppressione. Si converte in un minuto."
+    },
+    {
+      "name": "ModFire 10X (Fucile)",
+      "base": "black-chrome_weapons/ModFire 10X (Rifle)",
+      "page": 114,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Configurazione Fucile d'Assalto del ModFire 10X: Fuoco Automatico (4) e di Soppressione. Si converte in un minuto."
+    },
+    {
+      "name": "Nomad Rocker",
+      "base": "black-chrome_weapons/Nomad Rocker",
+      "page": 115,
+      "price": 100,
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Insolita di Qualità Scadente (4d6) che spara sassi invece di cartucce; rapida e facile da riparare."
+    },
+    {
+      "name": "Sassi",
+      "base": "black-chrome_ammo/Rocks",
+      "page": 115,
+      "price": 0,
+      "folder": "Munizioni",
+      "desc": "Munizioni per il Nomad Rocker: gratis, se nella zona ci sono sassi abbastanza piccoli."
+    },
+    {
+      "name": "Pistola a Doppio Munizionamento Militech Fox",
+      "base": "black-chrome_weapons/Militech Fox Dual Ammo Pistol",
+      "page": 113,
+      "price": 1000,
+      "brand": "Militech",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Pesante Insolita con due caricatori da 10, ognuno con un tipo di munizione diverso. Può usare munizioni non Base."
+    },
+    {
+      "name": "Pistola d'Assalto Sanroo Hello Cutie Ultra-K8",
+      "base": "black-chrome_weapons/Sanroo Hello Cutie Ultra-K8 Assault Pistol",
+      "page": 118,
+      "price": 5000,
+      "brand": "Sanroo",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Molto Pesante Insolita di Qualità Eccellente; con un'Azione diventa un Mitra Pesante (Fuoco Automatico 3 e di Soppressione). +2 a Guardaroba e Stile, effetti sonori anime."
+    },
+    {
+      "name": "Prototipo di Fucile d'Assalto Variabile Arasaka",
+      "base": "black-chrome_weapons/Arasaka Prototype Variable Assault Rifle",
+      "page": 102,
+      "price": 15000,
+      "brand": "Arasaka",
+      "folder": "Armi da Fuoco",
+      "desc": "Fucile d'Assalto Insolito di Qualità Eccellente, Fuoco Automatico (4) e di Soppressione. Con tutti i pezzi ha una modalità Cannone a Rotaia che ignora le armature con PA 7 o meno, solo a Colpo Singolo e senza Colpi Mirati."
+    },
+    {
+      "name": "Pursuit Security Inc. Crowd Buster",
+      "base": "black-chrome_weapons/Pursuit Security Incorporated Crowd Buster",
+      "page": 116,
+      "price": 5000,
+      "brand": "Pursuit Security Inc.",
+      "folder": "Armi da Fuoco",
+      "desc": "Fucile d'Assalto Insolito con Fuoco Automatico (4) e di Soppressione, più un attacco sonico che causa la Ferita Critica Orecchio Danneggiato. Include protezioni auricolari (da aggiungere a mano)."
+    },
+    {
+      "name": "Rostović Ulični Uništitelj",
+      "base": "black-chrome_weapons/Rostović Ulični Uništitelj (aka the Street Destroyer)",
+      "page": 117,
+      "price": 1000,
+      "brand": "Rostović",
+      "folder": "Armi da Fuoco",
+      "desc": "Lo \"Street Destroyer\": Shotgun Insolito di Qualità Scadente da 3 colpi, solo Cartucce a Pallini. Con un'Azione si caricano detriti metallici nelle canne per portare a 4d6 l'attacco successivo."
+    },
+    {
+      "name": "Shotgun d'Assalto Multiruolo Hades",
+      "base": "black-chrome_weapons/Hades Multipurpose Assault Shotgun",
+      "page": 109,
+      "price": 5000,
+      "brand": "MetaCorp",
+      "folder": "Armi da Fuoco",
+      "desc": "Shotgun Insolito con caricatore da 16 che accetta un misto di cinque tipi di munizioni insieme, anche non Base."
+    },
+    {
+      "name": "Shotgun Midnight Arms Beast",
+      "base": "black-chrome_weapons/Midnight Arms Beast Shotgun",
+      "page": 111,
+      "price": 1000,
+      "brand": "Midnight Arms",
+      "folder": "Armi da Fuoco",
+      "desc": "Shotgun Insolito con caricatore da 40. Senza FIS 10+ o un supporto, sparare causa la Ferita Critica Braccio Rotto. Ricaricare costa 2 Azioni."
+    },
+    {
+      "name": "Superchrome® Glam Rifle",
+      "base": "black-chrome_weapons/Superchrome® Glam Rifle",
+      "page": 120,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Fucile d'Assalto Insolito, Fuoco Automatico (4) e di Soppressione. +2 a Guardaroba e Stile (gli effetti Superchrome non si sommano). Può usare munizioni non Base.",
+      "keepEffects": true
+    },
+    {
+      "name": "Superchrome® Javelin",
+      "base": "black-chrome_weapons/Superchrome® Javelin",
+      "page": 120,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Fucile di Precisione Insolito. +2 a Guardaroba e Stile (gli effetti Superchrome non si sommano). Può usare munizioni non Base.",
+      "keepEffects": true
+    },
+    {
+      "name": "Superchrome® Sidearm",
+      "base": "black-chrome_weapons/Superchrome® Sidearm",
+      "page": 121,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Molto Pesante Insolita. +2 a Guardaroba e Stile (gli effetti Superchrome non si sommano). Può usare munizioni non Base.",
+      "keepEffects": true
+    },
+    {
+      "name": "Techtronika Russia BMG-500",
+      "base": "black-chrome_weapons/Techtronika Russia BMG-500",
+      "page": 122,
+      "price": 1000,
+      "brand": "Techtronika Russia",
+      "folder": "Armi da Fuoco",
+      "desc": "Arma pesante Insolita con caricatore da 500 e bipiede integrato; Fuoco Automatico (4) e di Soppressione. Serve FIS 11+ o un supporto."
+    },
+    {
+      "name": "Tommyknocker",
+      "base": "black-chrome_weapons/Tommyknocker",
+      "page": 123,
+      "price": 1000,
+      "brand": "Centurian Essentials",
+      "folder": "Armi da Fuoco",
+      "desc": "Combinazione di Pistola Molto Pesante Insolita e Shotgun di Qualità Scadente. Senza FIS 10+ va impugnata a due mani, altrimenti sparando cade a terra."
+    },
+    {
+      "name": "Westwood",
+      "base": "black-chrome_weapons/Westwood",
+      "page": 121,
+      "price": 500,
+      "brand": "Nova Arms",
+      "folder": "Armi da Fuoco",
+      "desc": "Pistola Molto Pesante da 6 colpi, il caricatore non si può potenziare. Display a scomparsa con film precaricati; varie lunghezze di canna."
+    },
+    {
+      "name": "Rete",
+      "base": "black-chrome_ammo/Net",
+      "page": 20,
+      "price": 50,
+      "folder": "Munizioni",
+      "desc": "Rete per lanciarete. Se colpisce, il bersaglio è in Lotta; si libera con Contorsionismo VD 13 (solo la vittima) o Rissa VD 13 (chiunque). La rete si può anche distruggere."
+    },
+    {
+      "name": "Marcatore Olfattivo Doberman 500",
+      "base": "black-chrome_ammo/Doberman 500 Marking Scent",
+      "page": 44,
+      "price": 50,
+      "brand": "KTech",
+      "folder": "Munizioni",
+      "desc": "Munizione speciale per pistola ad aria che marchia il bersaglio con un odore che il KTech Doberman 500 sa seguire."
+    }
+  ]
+}

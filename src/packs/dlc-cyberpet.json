@@ -1,0 +1,112 @@
+{
+  "label": "Il Tuo Nuovo Migliore Amico (Cyberpet)",
+  "group": "dlc",
+  "book": "DLC Il Tuo Nuovo Migliore Amico",
+  "items": [
+    {
+      "name": "Datarabbit™",
+      "type": "gear",
+      "page": 4,
+      "price": 1000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 1.000 E$ (Molto Oneroso). <strong>Stile di Vita richiesto:</strong> Prepak Generico (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 2. <strong>Spazio nell'alloggio:</strong> nessun letto (Scagnozzo).</p>\n<p>Coniglio corriere: l'occhio è un contenitore schermato contro gli EMP per chip con dati sensibili. Si lascia libero di nascondersi e si ritrova grazie al tracciatore integrato.</p>\n<h3>Profilo — Scagnozzo</h3>\n<p><strong>PF</strong> 10 • <strong>Ferito Gravemente</strong> 5 • <strong>Tiro della Morte</strong> 5</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td><td>2</td><td>10</td><td>3</td><td>2</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Denti</td><td>8</td><td>2</td><td>2d6</td><td>Subdermale PA 11</td></tr><tr><td>Rissa</td><td>8</td><td>2</td><td>1d6</td><td>Subdermale PA 11</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Atletica 10 • Elusione 12 • Furtività 10 • Percezione 10 • Sensibilità 8 • Survivalismo 10 • Tempra 8</p>\n<p><strong>Cyberware di serie:</strong> Armatura Subdermale • Cyberdito Tracciatore modificato (innesto indipendente) • Cyberocchio modificato (+1 slot) con Schermatura per Cyberocchio e Scomparto Chipware</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Forever Turtle™",
+      "type": "gear",
+      "page": 5,
+      "price": 2000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 2.000 E$ (Molto Oneroso). <strong>Stile di Vita richiesto:</strong> Prepak di Qualità (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 2. <strong>Spazio nell'alloggio:</strong> nessun letto (Scagnozzo).</p>\n<p>Uno dei Cyberpet originali: ibrido di più specie di testuggine, reso longevo da una Nanomatrice di Risposta al Trauma.</p>\n<h3>Profilo — Scagnozzo Potenziato</h3>\n<p><strong>PF</strong> 15 • <strong>Ferito Gravemente</strong> 7 • <strong>Tiro della Morte</strong> 2</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>2</td><td>2</td><td>3</td><td>2</td><td>3</td><td>4</td><td>3</td><td>2</td><td>2</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Mascella da Combattimento</td><td>8</td><td>1</td><td>4d6</td><td>—</td></tr><tr><td>Rissa</td><td>5</td><td>2</td><td>1d6</td><td>Guscio Rinforzato PA 11 (solo corpo)</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Armi da Mischia 8 • Atletica 5 • Elusione 12 • Furtività 10 • Percezione 10 • Rissa 5 • Sensibilità 8 • Survivalismo 10</p>\n<p><strong>Cyberware di serie:</strong> Guscio Rinforzato (Armatura Subdermale) • Mascella da Combattimento • Nanomatrice di Risposta al Trauma</p>\n<p><strong>Protezione:</strong> ritraendo testa e zampe nel guscio, il Guscio Rinforzato protegge anche la Testa, che non può più essere bersaglio di Colpi Mirati.</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Neon Newt™",
+      "type": "gear",
+      "page": 6,
+      "price": 2000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 2.000 E$ (Molto Oneroso). <strong>Stile di Vita richiesto:</strong> Prepak di Qualità (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 1. <strong>Spazio nell'alloggio:</strong> nessun letto (Scagnozzo).</p>\n<p>Salamandra dai colori neon con pelle acida, che sputa fiamme se strizzata o innervosita.</p>\n<h3>Profilo — Scagnozzo Potenziato</h3>\n<p><strong>PF</strong> 20 • <strong>Ferito Gravemente</strong> 10 • <strong>Tiro della Morte</strong> 3</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>1</td><td>4</td><td>5</td><td>2</td><td>3</td><td>2</td><td>5</td><td>2</td><td>2</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Soffio di Fuoco</td><td>8</td><td>2</td><td>1d6</td><td>—</td></tr><tr><td>Secrezione Acida</td><td>5</td><td>2</td><td>—</td><td>—</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Armi da Mischia 7 • Armi Pesanti 7 • Atletica 5 • Contorsionismo 12 • Elusione 12 • Furtività 10 • Percezione 12 • Rissa 5 • Sensibilità 4 • Survivalismo 10</p>\n<p><strong>Cyberware di serie:</strong> nessuno</p>\n<p><strong>Secrezione Acida:</strong> se l'attacco riesce non fa danno, ma riduce di 1 il PA di tutte le armature indossate dal bersaglio.</p>\n<p><strong>Soffio di Fuoco:</strong> funziona come un Lanciafiamme (CPRED pag. 348), ma non si può usare se è già stato usato nel Turno precedente del Newt.</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Obsidian Ocelot™",
+      "type": "gear",
+      "page": 7,
+      "price": 4000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 4.000 E$ (Lussuoso). <strong>Stile di Vita richiesto:</strong> Cibo Fresco (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 3. <strong>Spazio nell'alloggio:</strong> 1 letto (Luogotenente).</p>\n<p>Felino da compagnia per una clientela d'élite: ornamento di lusso e, se addestrato, killer silenzioso.</p>\n<h3>Profilo — Luogotenente Potenziato</h3>\n<p><strong>PF</strong> 40 • <strong>Ferito Gravemente</strong> 20 • <strong>Tiro della Morte</strong> 5</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>3</td><td>9</td><td>8</td><td>2</td><td>2</td><td>4</td><td>8</td><td>5</td><td>2</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Mascella da Combattimento</td><td>15</td><td>1</td><td>4d6</td><td>Subdermale modificata PA 12</td></tr><tr><td>Artigli Felini</td><td>15</td><td>2</td><td>3d6</td><td>Subdermale modificata PA 12</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Atletica 16 • Elusione 15 • Furtività 15 • Percezione 12 • Rissa 13 • Seguire Tracce 13 • Sensibilità 8 • Survivalismo 10 • Tattica 12 • Tempra 8</p>\n<p><strong>Cyberware di serie:</strong> Armatura Subdermale modificata (+1 PA) • Copertura Camaleonte • Mascella da Combattimento</p>\n<p><strong>Sensi da Combattimento:</strong> agisce come se avesse la Capacità Sensi da Combattimento di grado 5 (CPRED pag. 146).</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Cyberbear™",
+      "type": "gear",
+      "page": 8,
+      "price": 20000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 20.000 E$ (Superlussuoso). <strong>Stile di Vita richiesto:</strong> Cibo Fresco ×2 (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 3. <strong>Spazio nell'alloggio:</strong> 2 letti (Mini-Boss).</p>\n<p>Orso potenziato fatto per una sola cosa: fare a pezzi la gente. Si dice che le procedure gli abbiano lasciato tumori al cervello che lo rendono feroce.</p>\n<h3>Profilo — Mini-Boss (linea Cyberpet+)</h3>\n<p><strong>PF</strong> 55 • <strong>Ferito Gravemente</strong> 28 • <strong>Tiro della Morte</strong> 10</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>3</td><td>8</td><td>8</td><td>6</td><td>5</td><td>8</td><td>6</td><td>10</td><td>5</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Artigli d'Orso</td><td>16</td><td>2</td><td>3d6</td><td>Subdermale modificata PA 13</td></tr><tr><td>Mascella da Combattimento</td><td>16</td><td>1</td><td>4d6</td><td>Subdermale modificata PA 13</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Arti Marziali (Cyberbear) 10 • Armi da Mischia 16 • Atletica 14 • Concentrazione 10 • Elusione 10 • Furtività 10 • Percezione 11 • Persuasione 7 • Resistere a Tortura/Droghe 15 • Rissa 16 • Sensibilità 7 • Survivalismo 14</p>\n<p><strong>Cyberware di serie:</strong> Armatura Subdermale modificata (+2 PA, richiede FIS 10) • Collegamento Neurale con Alveolo e Antidolorifico • Laccio Osseo-Muscolare • Mascella da Combattimento</p>\n<p><strong>Arti Marziali (Cyberbear):</strong> stile innato, impossibile da imparare o imitare, con due Mosse Speciali.</p>\n<p><strong>Recupero</strong> (se è prono): quando si Alza può fare una Risoluzione di Arti Marziali VD 13; se riesce, Alzarsi non gli costa l'Azione.</p>\n<p><strong>Colpo a Tre Zampe</strong> (ha colpito lo stesso bersaglio con due Artigli in questo Turno, una volta per Turno): Risoluzione di Arti Marziali VD 15. Se riesce sceglie un effetto: iniziare o terminare una Lotta col bersaglio; un attacco extra con Artiglio o Mascella; una Ferita Critica casuale al Corpo (CPRED pag. 187); -4 al PA di tutte le armature del bersaglio. Se fallisce, il tumore gli infligge 5 danni diretti ai PF.</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Cyberboa™",
+      "type": "gear",
+      "page": 9,
+      "price": 4000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 4.000 E$ (Lussuoso). <strong>Stile di Vita richiesto:</strong> Cibo Fresco (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 3. <strong>Spazio nell'alloggio:</strong> 1 letto (Luogotenente).</p>\n<p>Venduto come unità di ricerca e soccorso, in realtà unisce il DNA dei serpenti più pericolosi.</p>\n<h3>Profilo — Luogotenente Potenziato (linea Cyberpet+)</h3>\n<p><strong>PF</strong> 40 • <strong>Ferito Gravemente</strong> 20 • <strong>Tiro della Morte</strong> 7</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>3</td><td>5</td><td>9</td><td>3</td><td>4</td><td>4</td><td>4</td><td>7</td><td>1</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Zanne Vampiriche modificate (Aerodermica)</td><td>15</td><td>2</td><td>1d6</td><td>Subdermale modificata PA 12</td></tr><tr><td>Rissa</td><td>16</td><td>2</td><td>3d6</td><td>Subdermale modificata PA 12</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Armi da Mischia 15 • Atletica 11 • Contorsionismo 11 • Elusione 14 • Furtività 13 • Percezione 10 • Rissa 16 • Seguire Tracce 10 • Sensibilità 4 • Survivalismo 12 • Tempra 8</p>\n<p><strong>Cyberware di serie:</strong> Armatura Subdermale modificata (+1 PA) • Collegamento Neurale con Alveolo e Antidolorifico • Flashbulb modificato (innesto “terzo occhio”) • Zanne Vampiriche modificate (Aerodermica)</p>\n<p><strong>Zanne Vampiriche Aerodermiche:</strong> quando colpisce con le Zanne, anche senza fare danno, inietta una dose della sostanza caricata. Il serbatoio in bocca contiene fino a 5 dosi di una sola Biotossina, Veleno o Droga di Strada.</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Cyberrat™",
+      "type": "gear",
+      "page": 10,
+      "price": 1000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 1.000 E$ (Molto Oneroso). <strong>Stile di Vita richiesto:</strong> Prepak di Qualità (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 2. <strong>Spazio nell'alloggio:</strong> nessun letto (Scagnozzo).</p>\n<p>Ratto velenoso bioingegnerizzato per lo spionaggio corporativo, con cyberware di sorveglianza e Skin Weave.</p>\n<h3>Profilo — Scagnozzo (linea Cyberpet+)</h3>\n<p><strong>PF</strong> 10 • <strong>Ferito Gravemente</strong> 5 • <strong>Tiro della Morte</strong> 5</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>3</td><td>6</td><td>8</td><td>3</td><td>2</td><td>4</td><td>9</td><td>3</td><td>2</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Zanne/Artigli Avvelenati</td><td>12</td><td>2</td><td>1d6</td><td>Skin Weave PA 7</td></tr><tr><td>Rissa</td><td>5</td><td>2</td><td>1d6</td><td>Skin Weave PA 7</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Armi da Mischia 12 • Atletica 10 • Concentrazione 8 • Elusione 12 • Furtività 15 • Percezione 10 • Rissa 5 • Sensibilità 8 • Survivalismo 10 • Tempra 6</p>\n<p><strong>Cyberware di serie:</strong> Collegamento Neurale con Alveolo e Chip di Memoria • Cyberocchio con MicroVideo • Skin Weave • Sistema Cyberudito con Registratore Audio</p>\n<p><strong>Zanne/Artigli Avvelenati:</strong> quando colpisce, anche senza fare danno, il bersaglio deve superare una Prova di Resistere a Tortura/Droghe VD 13 o subire 1d6 danni diretti ai PF.</p>\n<p>La Base di Rissa inferiore alla DES è voluta: rappresenta le dimensioni ridotte.</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Cyberwolf™",
+      "type": "gear",
+      "page": 11,
+      "price": 4000,
+      "brand": "Biotechnica",
+      "folder": "Cyberpet",
+      "desc": "<p><strong>Costo:</strong> 4.000 E$ (Lussuoso). <strong>Stile di Vita richiesto:</strong> Prepak di Qualità (va pagato ogni mese, oltre al proprio; CPRED pag. 377). <strong>Slot cyberware liberi:</strong> 3. <strong>Spazio nell'alloggio:</strong> 1 letto (Luogotenente).</p>\n<p>Predatore da branco potenziato per la sicurezza, con mascelle idrauliche. Viene fornito con una Corazza Leggera su misura.</p>\n<h3>Profilo — Luogotenente Potenziato (linea Cyberpet+)</h3>\n<p><strong>PF</strong> 40 • <strong>Ferito Gravemente</strong> 20 • <strong>Tiro della Morte</strong> 5</p>\n<table><tr><th>INT</th><th>RF</th><th>DES</th><th>TEC</th><th>CAR</th><th>VOL</th><th>VEL</th><th>FIS</th><th>EMP</th></tr><tr><td>3</td><td>7</td><td>8</td><td>2</td><td>2</td><td>4</td><td>7</td><td>5</td><td>2</td></tr></table>\n<table><tr><th>Attacco</th><th>BC</th><th>CF</th><th>Danno</th><th>Armatura (PA corpo/testa)</th></tr><tr><td>Mascella da Combattimento modificata</td><td>12</td><td>1</td><td>4d6 (+1d6 contro chi trattiene in Lotta)</td><td>—</td></tr><tr><td>Artigli</td><td>12</td><td>2</td><td>2d6</td><td>Corazza Leggera PA 11</td></tr></table>\n<p><strong>Basi d'Abilità:</strong> Armi da Mischia 12 • Atletica 13 • Concentrazione 6 • Elusione 13 • Furtività 10 • Percezione 10 • Rissa 14 • Seguire Tracce 16 • Sensibilità 8 • Survivalismo 12 • Tattica 14 • Tempra 8</p>\n<p><strong>Cyberware di serie:</strong> Cyberocchio con Chyron e Mirino • Mascella da Combattimento modificata (+1d6 danni contro un bersaglio che trattiene in Lotta) • Sistema Cyberudito con Agent Interno</p>\n<p><strong>Sensi da Combattimento di branco:</strong> entro 20 m da un altro membro del branco agisce come se avesse la Capacità Sensi da Combattimento di grado 5 (CPRED pag. 146).</p>\n<p><em>BC = Base di Combattimento da sommare al d10 negli attacchi. Obbedisce solo se INT + Allevamento del padrone è almeno 10 e se è stato accudito; vedi il Journal delle regole del DLC.</em></p>"
+    },
+    {
+      "name": "Copertura Camaleonte",
+      "type": "cyberware",
+      "page": 12,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "Impianto esterno che richiede una Conversione Corporea Completa.\n\nDopo 1 minuto (20 Round) da fermo, il Personaggio può attivare senza Azioni un occultamento visivo totale, anche a Bassa Luminosità/Infrarosso/UV, a meno che chi lo cerca superi una Prova di Percezione VD 17. Si disattiva se si muove di più di 2 m (1 quadretto) in un Round.\n\nUna seconda installazione porta il tempo di attivazione a 10 Round, una terza a 3 Round; oltre non ha effetto.\n\nRistampato nel DLC da un altro supplemento.",
+      "system": {
+        "type": "cyberwareExternal",
+        "installLocation": "hospital",
+        "humanityLoss": {
+          "static": 7,
+          "roll": "2d6"
+        },
+        "size": 1
+      }
+    },
+    {
+      "name": "Mascella da Combattimento",
+      "base": "dlc_exotics-of-2045/Combat Jaw",
+      "page": 12,
+      "price": 500,
+      "folder": "Cyberware",
+      "desc": "Impianto esterno, occupa 2 slot. Sostituisce la mascella con una idraulica più grossa, con due file di denti rinforzati: conta come Arma da Mischia Molto Pesante.\n\nRistampata nel DLC da Interface RED."
+    },
+    {
+      "name": "Scomparto Chipware",
+      "base": "dlc_micro-chrome/Chipware Compartment",
+      "page": 12,
+      "price": 100,
+      "folder": "Cyberware",
+      "desc": "Opzione Cyberocchio, occupa 3 slot. Nasconde fino a quattro chipware senza bisogno di tiri; per recuperarli si ruota il bulbo nell'orbita con un'Azione.\n\nRistampato nel DLC da Micro Chrome."
+    }
+  ]
+}

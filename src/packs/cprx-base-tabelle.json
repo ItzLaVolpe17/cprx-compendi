@@ -1,0 +1,199 @@
+{
+  "label": "Tabelle (Manuale Base)",
+  "type": "RollTable",
+  "manualeBase": true,
+  "tables": [
+    {
+      "name": "Ferite Critiche al Corpo",
+      "formula": "2d6",
+      "folder": "Ferite Critiche",
+      "desc": "Tabella del Manuale Base: il risultato apre la Ferita Critica da trascinare sul personaggio.",
+      "results": [
+        {
+          "range": [
+            2,
+            2
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.imqAwVGbNNtsH4u1",
+          "label": "Braccio Smembrato"
+        },
+        {
+          "range": [
+            3,
+            3
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.ynomgGL8T2oC8cN9",
+          "label": "Mano Smembrata"
+        },
+        {
+          "range": [
+            4,
+            4
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.kCYyiC3bS75p3n55",
+          "label": "Polmone Collassato"
+        },
+        {
+          "range": [
+            5,
+            5
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.wu0GgUWxOyOvIHq0",
+          "label": "Costole Rotte"
+        },
+        {
+          "range": [
+            6,
+            6
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.OYecezZsX8SzjxfF",
+          "label": "Braccio Rotto"
+        },
+        {
+          "range": [
+            7,
+            7
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.fNyLUVVVFoZbe9LY",
+          "label": "Corpo Estraneo"
+        },
+        {
+          "range": [
+            8,
+            8
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.HhYCo4g6p1GdA5Dv",
+          "label": "Gamba Rotta"
+        },
+        {
+          "range": [
+            9,
+            9
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.yjhHFOwoUqqBWkkZ",
+          "label": "Strappo Muscolare"
+        },
+        {
+          "range": [
+            10,
+            10
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.vjHyiavZpqcYG2Jr",
+          "label": "Lesione Spinale"
+        },
+        {
+          "range": [
+            11,
+            11
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.25B1q4XpGfJEJKbV",
+          "label": "Dita Schiacciate"
+        },
+        {
+          "range": [
+            12,
+            12
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.2CGK2zGwLlwWhQ9K",
+          "label": "Gamba Smembrata"
+        }
+      ]
+    },
+    {
+      "name": "Ferite Critiche alla Testa",
+      "formula": "2d6",
+      "folder": "Ferite Critiche",
+      "desc": "Tabella del Manuale Base: il risultato apre la Ferita Critica da trascinare sul personaggio.",
+      "results": [
+        {
+          "range": [
+            2,
+            2
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.0lxq5G9pAAWPX2yD",
+          "label": "Occhio Perso"
+        },
+        {
+          "range": [
+            3,
+            3
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.E612pRoEZBD9Ns2u",
+          "label": "Trauma Cranico"
+        },
+        {
+          "range": [
+            4,
+            4
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.C1svtWY74pTzJwRt",
+          "label": "Occhio Danneggiato"
+        },
+        {
+          "range": [
+            5,
+            5
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.9l5aalfGvrW8wqEx",
+          "label": "Commozione Cerebrale"
+        },
+        {
+          "range": [
+            6,
+            6
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.4cV3iv7IHfCTngnq",
+          "label": "Mascella Rotta"
+        },
+        {
+          "range": [
+            7,
+            7
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.YcrzuUE97fwzcLjo",
+          "label": "Corpo Estraneo (Testa)"
+        },
+        {
+          "range": [
+            8,
+            8
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.r3kevETJY14NLsQ2",
+          "label": "Colpo di Frusta"
+        },
+        {
+          "range": [
+            9,
+            9
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.vNPKVxsUN7NgpLYv",
+          "label": "Teschio Incrinato"
+        },
+        {
+          "range": [
+            10,
+            10
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.gKld7NsTWoDmNebe",
+          "label": "Orecchio Danneggiato"
+        },
+        {
+          "range": [
+            11,
+            11
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.DHWAATUiEpYcOvMv",
+          "label": "Laringe Schiacciata"
+        },
+        {
+          "range": [
+            12,
+            12
+          ],
+          "uuid": "Compendium.cprx-compendi.cprx-base-ferite.Item.yInRLRC563WyXqkv",
+          "label": "Orecchio Perso"
+        }
+      ]
+    }
+  ]
+}

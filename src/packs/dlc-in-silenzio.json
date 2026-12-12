@@ -1,0 +1,132 @@
+{
+  "label": "In Silenzio",
+  "group": "dlc",
+  "book": "DLC In Silenzio",
+  "items": [
+    {
+      "name": "Chip di Traduzione",
+      "base": "core_cyberware/Pain Editor",
+      "page": 5,
+      "price": 1000,
+      "brand": "Raven Microcyb",
+      "folder": "Cyberware",
+      "desc": "Chipware che richiede un Chyron. Tutto ciò che il Personaggio legge o sente viene tradotto in tempo reale nella sua lingua madre e mostrato nel Chyron. Non permette di parlare altre lingue.\n\nA discrezione del GM può non funzionare con lingue morte, dialetti rari o di gruppi isolati; la resa dello slang è incerta, perché gli aggiornamenti non stanno al passo.",
+      "system": {
+        "type": "neuralWare",
+        "humanityLoss": {
+          "static": 7,
+          "roll": "2d6"
+        },
+        "size": 1
+      },
+      "effects": []
+    },
+    {
+      "name": "Composto Binario",
+      "type": "gear",
+      "page": 5,
+      "price": 50,
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Tubetto a due ugelli: le due sostanze, mescolate, sciolgono quasi tutto. Il prezzo è per tubetto.\n\nStenderlo su una sezione di copertura di 2 m di lato richiede 2 Round; da quel momento la sezione subisce 6d6 danni per Round. Con coperture a più strati passa allo strato successivo dopo aver distrutto il precedente. Diventa inerte 6 Round dopo l'applicazione."
+    },
+    {
+      "name": "Guaina Occultante",
+      "type": "gear",
+      "page": 5,
+      "price": 500,
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Rivestimento in Realskinn™ con emettitori ultrasottili, fatto su misura per un cyberarto: agli scanner per cyberware l'arto risulta organico. Va realizzata da un Tecnico per un arto specifico e non si può adattare a un altro.\n\nIl manuale la indica come Molto Onerosa nonostante il costo di 500 E$: è difficile da reperire."
+    },
+    {
+      "name": "Guanto con Impronta",
+      "type": "gear",
+      "page": 6,
+      "price": 500,
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Guanto in Realskinn™ che riproduce un'impronta palmare completa di impronte digitali: inganna gli scanner palmari ma non lascia impronte sulle superfici. Si fabbrica su misura a partire dalla scansione della mano da copiare (vedi l'App Scanner per Impronte).\n\nIndicato come Molto Oneroso nonostante il costo di 500 E$."
+    },
+    {
+      "name": "Kit da Camuffamento Professionale",
+      "type": "gear",
+      "page": 6,
+      "price": 100,
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Trucco, imbottiture e protesi in Realskinn™. Dà +2 alle Prove di Cura della Persona fatte per sembrare un'altra persona (bonus non automatico: va applicato a mano).\n\nSenza Bioscultura o protesi costose ci sono limiti: l'altezza cambia al massimo di qualche centimetro e non si possono simulare cyberware vistosi."
+    },
+    {
+      "name": "Lenti Retiniche",
+      "type": "gear",
+      "page": 6,
+      "price": 500,
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Lente che sovrappone all'occhio una falsa impronta retinica, utile contro alcuni scanner di sicurezza. Si fabbrica su misura dalla scansione dell'occhio da copiare (vedi l'App Scanner Retinico)."
+    },
+    {
+      "name": "Microfono Laser",
+      "type": "gear",
+      "page": 6,
+      "price": 100,
+      "folder": "Sorveglianza",
+      "desc": "Puntato contro un vetro entro 300 m, ne legge le vibrazioni e le trasforma in suoni e parole comprensibili. Il raggio è invisibile, ma si nota se attraversa nebbia, fumo o vapore. Funziona con il Vetro Antiproiettile Sottile, non con quello Spesso."
+    },
+    {
+      "name": "Microfono Parabolico",
+      "type": "gear",
+      "page": 6,
+      "price": 100,
+      "folder": "Sorveglianza",
+      "desc": "Amplifica i suoni da una direzione: il Personaggio sente fino a 30 m come se fosse accanto a chi parla."
+    },
+    {
+      "name": "Militech M97 Ghostsuit",
+      "type": "gear",
+      "page": 6,
+      "price": 5000,
+      "brand": "Militech",
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Tuta integrale mimetica a cristalli liquidi e microcamere.\n\nDopo 1 minuto (20 Round) da fermo, il Personaggio può attivare il mascheramento senza usare Azioni: diventa invisibile alla vista, anche a Bassa Luminosità/Infrarosso/UV, a meno che chi osserva superi una Prova di Percezione VD 17. Si disattiva se il Personaggio si muove di più di 2 m (1 quadretto) in un Round."
+    },
+    {
+      "name": "Profumo Nymph",
+      "type": "gear",
+      "page": 7,
+      "price": 500,
+      "brand": "Biotechnica",
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Eccitante blando in aerosol, 50 spruzzi a bottiglia (il prezzo è per bottiglia).\n\nUno spruzzo resta su una superficie per un'ora. Chi rimane più di 3 Round entro 6 m deve superare una Prova di Resistere a Tortura/Droghe VD 13 o resta confuso: -2 alle Prove di Sensibilità per un'ora. Chi se lo spruzza addosso è nell'area. Filtri Nasali e Respiratori Antismog proteggono. Conta come droga ai fini del Rapidetox (CPRED pag. 150)."
+    },
+    {
+      "name": "Scanner per Impronte",
+      "base": "black-chrome_upgrades/4Tify",
+      "page": 7,
+      "price": 20,
+      "folder": "App",
+      "desc": "App per Agent che copia impronte palmari (serve per il Guanto con Impronta).\n\nDal vivo: il bersaglio deve essere in mischia e mostrare il palmo per 3 Round anche non consecutivi; ogni Round costa un'Azione e una Prova di Rissa VD 13 (successo automatico se il bersaglio è svenuto o immobilizzato).\n\nDa superfici lisce: un'impronta completa richiede una sola scansione; altrimenti servono almeno cinque impronte parziali, ognuna con una Prova di Criminologia VD 13."
+    },
+    {
+      "name": "Scanner Retinico",
+      "base": "black-chrome_upgrades/4Tify",
+      "page": 7,
+      "price": 50,
+      "folder": "App",
+      "desc": "App per Agent che copia impronte retiniche (serve per le Lenti Retiniche). Occorre essere in mischia e scansionare l'occhio per 5 Round anche non consecutivi; ogni Round costa un'Azione e una Prova di Rissa VD 13 (successo automatico se il bersaglio è svenuto o immobilizzato). Con un MicroVideo in un Cyberocchio o negli Occhiali Intelligenti si può registrare usando un Agent Interno."
+    },
+    {
+      "name": "Tuta Brandizzata",
+      "type": "gear",
+      "page": 7,
+      "price": 50,
+      "folder": "Attrezzatura da Infiltrazione",
+      "desc": "Tuta o uniforme identica a quella di operai, addetti alle pulizie, catering e simili: il modo più semplice per passare inosservati. Il costo dipende dal livello di sicurezza dell'organizzazione da imitare:\n\n<ul><li>Basso (negozio): 50 E$ (Premium)</li><li>Moderato (cantiere, ospedale): 100 E$ (Oneroso)</li><li>Alto (piccola Corp): 500 E$ (Molto Oneroso)</li><li>Estremo (Megacorp): 1.000 E$ (Lussuoso)</li></ul>\n\nIl prezzo indicato nella scheda è quello del livello Basso."
+    },
+    {
+      "name": "Zetatech Cuffia da Capocarro",
+      "type": "gear",
+      "page": 7,
+      "price": 100,
+      "brand": "Zetatech",
+      "folder": "Sorveglianza",
+      "desc": "Microfono laringeo a collare (capta le subvocalizzazioni) con auricolare insonorizzato, collegabile senza fili a un Agent o a una Radio. Senza una forma di Udito Amplificato è impossibile sentire ciò che entra o esce."
+    }
+  ]
+}

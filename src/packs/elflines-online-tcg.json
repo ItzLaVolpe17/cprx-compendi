@@ -1,0 +1,41 @@
+{
+  "label": "Elflines Online: il TCG",
+  "group": "supplementi",
+  "book": "Elflines Online the TCG",
+  "items": [
+    { "name": "Busta di Elflines Online TCG", "base": "dlc_elflines-online-the-trading-card-game/Elflines Online Playing Cards", "page": 2, "price": 10, "folder": "Carte",
+      "desc": "Busta da dieci carte del gioco di carte collezionabili di Elflines Online: una figura e nove carte numerate. Le carte servono anche come munizioni del Duel Caster.\n\nLe carte singole si comprano tramite un Fixer (Prova di Scaltrezza VD 13 o Conoscenza della Zona (Elflands) VD 9): 5 E$ ogni 10 carte numerate, 5-10 E$ per le figure, da 5 a 100 E$ per i Joker con codice bottino. Regole di gioco e trucchi nel Journal delle regole." },
+    { "name": "Box di Buste di Elflines Online TCG", "type": "gear", "page": 2, "price": 100, "folder": "Carte",
+      "desc": "Dieci buste di carte di Elflines Online TCG più una figura bonus a caso." },
+
+    { "name": "Duel Caster", "base": "dlc_elflines-online-the-trading-card-game/Duel Caster", "page": 9, "price": 100, "folder": "Gadget",
+      "desc": "Custodia alata di plastica per il mazzo, con grilletto e due volani che sparano le carte.\n\nPistola Media Insolita da 1d6, non occultabile, caricatore da 26 carte (un mazzo da torneo). CF 3 se è l'unica arma usata nel Round (tre Prove d'Attacco per Azione, eccezione alla regola delle due Prove, CPRED pag. 169), altrimenti CF 2. Le carte sparate si recuperano, rovinate.\n\nAccetta anche carte da gioco normali (5 E$ a mazzo), ma finché le usa conta come arma di Qualità Scadente." },
+    { "name": "Scarlet Blackbow", "base": "dlc_elflines-online-the-trading-card-game/Scarlet Blackbow", "page": 9, "price": 50, "folder": "Gadget",
+      "desc": "Replica da cosplay dell'arco di Elflines Online, funzionante e con effetti sonori. Viene con una faretra di sei Frecce di Gomma (CPRED pag. 346).\n\nArco Insolito di Qualità Scadente (4d6). Con un Fallimento Critico (1 sul dado) si distrugge senza possibilità di riparazione e la batteria fulmina chi lo impugna: 6d6 danni, ridotti normalmente dall'armatura." },
+    { "name": "Spada di Arvish", "base": "dlc_elflines-online-the-trading-card-game/Sword of Arvish", "page": 9, "price": 50, "folder": "Gadget",
+      "desc": "Replica in metallo vero della spada leggendaria dell'Eroe di Elflines Online.\n\nArma da Mischia Pesante Insolita a una mano, di Qualità Scadente (3d6). Con un Fallimento Critico, invece del malfunzionamento, chi la impugna subisce la Ferita Critica Dita Schiacciate alla mano che la regge, dopo aver risolto attacco e danno." },
+
+    { "name": "Codice Bottino: Super Martello da Riparazione", "type": "gear", "page": 7, "price": 100, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (2 su 2d6). Le riparazioni sono istantanee e costano metà delle mo." },
+    { "name": "Codice Bottino: Tendina", "type": "gear", "page": 7, "price": 50, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (3 su 2d6). Se ne può avere solo una. Una volta ogni 24 ore si monta in un minuto (interrotto se il proprietario subisce danni) e libera una piccola area dal Miasma per 10 minuti." },
+    { "name": "Codice Bottino: Bandiera del Duello", "type": "gear", "page": 7, "price": 50, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (4 su 2d6). Permette duelli concordati fuori dal Miasma: chi perde resta a 1 PF invece di morire, chi vince recupera subito tutti i PF." },
+    { "name": "Codice Bottino: Fiala Luminosa per Armi", "type": "gear", "page": 7, "price": 50, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (5 su 2d6). Monouso: l'arma brilla del colore scelto. Inutile, ma ricercatissima." },
+    { "name": "Codice Bottino: Cura per il Malessere da Resurrezione", "type": "gear", "page": 7, "price": 20, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (6 su 2d6). Rimuove il Malessere da Resurrezione senza pagare le 2.000 mo." },
+    { "name": "Codice Bottino: 500 mo", "type": "gear", "page": 7, "price": 5, "folder": "Codici Bottino",
+      "desc": "Codice di ELO da carta Joker (7 su 2d6): 500 monete d'oro." },
+    { "name": "Codice Bottino: 10 Erbe Sacre", "type": "gear", "page": 7, "price": 5, "folder": "Codici Bottino",
+      "desc": "Codice di ELO da carta Joker (8 su 2d6): dieci Erbe Sacre per curarsi." },
+    { "name": "Codice Bottino: Lucidante per Armi", "type": "gear", "page": 7, "price": 20, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (9 su 2d6). Monouso: l'arma diventa di Qualità Eccellente." },
+    { "name": "Codice Bottino: Elisir di Rango", "type": "gear", "page": 7, "price": 20, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (10 su 2d6). Monouso: il personaggio sale di Rango, se non è già al Rango 10." },
+    { "name": "Codice Bottino: Mini Draglin", "type": "gear", "page": 7, "price": 50, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (11 su 2d6). Un minuscolo Draglin che segue il giocatore ed esprime emozioni, senza altre azioni; si dispiace quando il giocatore combatte i Draglin e piange se ne muore uno." },
+    { "name": "Codice Bottino: Pietra del Dungeon", "type": "gear", "page": 7, "price": 100, "folder": "Codici Bottino",
+      "desc": "Oggetto di gioco di ELO da carta Joker (12 su 2d6). Teletrasporta il giocatore e fino a 6 compagni all'ingresso di un dungeon già completato. Richiede un minuto intero, suona a tutto volume il tema del primo Elflines e si interrompe se qualcuno subisce danni." }
+  ]
+}

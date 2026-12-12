@@ -1,0 +1,3665 @@
+{
+  "label": "Manuale Base",
+  "book": "Manuale Base",
+  "manualeBase": true,
+  "items": [
+    {
+      "name": "Frecce (Perforanti)",
+      "base": "core_ammo/Arrow (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti.</p>"
+    },
+    {
+      "name": "Frecce (Base)",
+      "base": "core_ammo/Arrow (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Frecce (a Biotossina)",
+      "base": "core_ammo/Arrow (Biotoxin)",
+      "page": 345,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni. La vittima deve superare una Prova di Resistere a Tortura/ Droghe VD 15 per non subire 3d6 danni diretti ai PF. L’armatura non viene ablata.</p>"
+    },
+    {
+      "name": "Frecce (a Espansione)",
+      "base": "core_ammo/Arrow (Expansive)",
+      "page": 345,
+      "desc": "<p>Se un attacco con queste Munizioni causa la Ferita Critica Corpo Estraneo(vedere pag. 187), la vittima deve tirare per una seconda (diversa) Ferita Critica e subire gli effetti di entrambi. Questa Ferita Critica aggiuntiva non causa Danno Bonus.</p>"
+    },
+    {
+      "name": "Frecce (Incendiarie)",
+      "base": "core_ammo/Arrow (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Frecce (Avvelenate)",
+      "base": "core_ammo/Arrow (Poison)",
+      "page": 346,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni. La vittima deve superare una Prova di Resistere a Tortura/ Droghe VD 13 per non subire 2d6 danni diretti ai PF. L’armatura non viene ablata. </p>"
+    },
+    {
+      "name": "Frecce (di Gomma)",
+      "base": "core_ammo/Arrow (Rubber)",
+      "page": 346,
+      "desc": "<p>Non causa Colpi Critici. Non abla l'armatura. Se ridotto a 0 lascia il bersaglio ad 1 PF. Conta come Munizione Base per le Armi Insolite</p>"
+    },
+    {
+      "name": "Frecce (Soporifere)",
+      "base": "core_ammo/Arrow (Sleep)",
+      "page": 346,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni. La vittima deve superare una Prova di Resistere a Tortura/ Droghe VD 13 per non cadere Prona (vedere pag. 169) e Priva di Sensi per 1 Minuto. Si sveglia se subisce danni o se qualcuno usa un’Azione per scuoterla.</p>"
+    },
+    {
+      "name": "Frecce (Smart)",
+      "base": "core_ammo/Arrow (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Pacchetto Batteria",
+      "base": "core_ammo/Battery Pack",
+      "page": 349,
+      "desc": "<p>Un pacco batteria ricaricabile (1 ora), comunemente usato per armi Esotiche. Contiene 8 colpi e può essere ricaricato.&nbsp;</p>"
+    },
+    {
+      "name": "Granata (Perforante)",
+      "base": "core_ammo/Grenade (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Granata (a Biotossina)",
+      "base": "core_ammo/Grenade (Biotoxin)",
+      "page": 345,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni. La vittima deve superare una Prova di Resistere a Tortura/ Droghe VD 15 per non subire 3d6 danni diretti ai PF. L’armatura non viene ablata. </p>"
+    },
+    {
+      "name": "Granata (EMP)",
+      "base": "core_ammo/Grenade (EMP)",
+      "page": 345,
+      "desc": "<p>Se colpisce, la vittima deve superare una Prova di Cybertecnologia VD 15. Se fallisce, due tra i suoi pezzi di cyberware o dispositivi elettronici (scelti dal GM) smettono di funzionare per 1 minuto. Un Cyberarto disattivato si comporta come un arto di carne che sia stato smembrato, pur rimanendo ancora attaccato (vedere Ferite Critiche a pag. 187).</p>"
+    },
+    {
+      "name": "Granata (Flashbang)",
+      "base": "core_ammo/Grenade (Flashbang)",
+      "page": 346,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni, ma la vittima deve superare una Prova di Resistere a Tortura/Droghe VD 15. Se fallisce, subisce gli effetti delle Ferite Critiche Occhio Danneggiato e Orecchio Danneggiato (vedere pag. 188) per 1 minuto. Queste non causano Danni Bonus. </p>"
+    },
+    {
+      "name": "Granata (Incendiaria)",
+      "base": "core_ammo/Grenade (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Granata (Velenosa)",
+      "base": "core_ammo/Grenade (Poison)",
+      "page": 346,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni. La vittima deve superare una Prova di Resistere a Tortura/ Droghe VD 13 per non subire 2d6 danni diretti ai PF. L’armatura non viene ablata. </p>"
+    },
+    {
+      "name": "Granata (Soporifera)",
+      "base": "core_ammo/Grenade (Sleep)",
+      "page": 346,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni. La vittima deve superare una Prova di Resistere a Tortura/ Droghe VD 13 per non cadere Prona (vedere pag. 169) e Priva di Sensi per 1 Minuto. Si sveglia se subisce danni o se qualcuno usa un’Azione per scuoterla.</p>"
+    },
+    {
+      "name": "Granata (Fumogena)",
+      "base": "core_ammo/Grenade (Smoke)",
+      "page": 347,
+      "desc": "<p>Queste Munizioni non causano danni, ma ricoprono di fumo un’area di 10×10m attorno al punto d’impatto per 1 minuto. La normale penalità per agire nel fumo è -4.</p>"
+    },
+    {
+      "name": "Granata (Lacrimogena)",
+      "base": "core_ammo/Grenade (Teargas)",
+      "page": 347,
+      "desc": "<p>Un attacco con queste Munizioni non causa danni, ma la vittima deve superare una Prova di Resistere a Tortura/Droghe VD 13. Se fallisce, subisce gli effetti della Ferita Critica Occhio Danneggiato (vedere pag. 188) per 1 minuto. Questa non causa Danni Bonus.</p>"
+    },
+    {
+      "name": "Pistola Pesante (Perforante)",
+      "base": "core_ammo/Heavy Pistol (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Pistola Pesante (Base)",
+      "base": "core_ammo/Heavy Pistol (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Pistola Pesante (a Espansione)",
+      "base": "core_ammo/Heavy Pistol (Expansive)",
+      "page": 345,
+      "desc": "<p>Se un attacco con queste Munizioni causa la Ferita Critica Corpo Estraneo(vedere pag. 187), la vittima deve tirare per una seconda (diversa) Ferita Critica e subire gli effetti di entrambi. Questa Ferita Critica aggiuntiva non causa Danno Bonus.</p>"
+    },
+    {
+      "name": "Pistola Pesante (Incendiario)",
+      "base": "core_ammo/Heavy Pistol (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Pistola Pesante (di Gomma)",
+      "base": "core_ammo/Heavy Pistol (Rubber)",
+      "page": 346,
+      "desc": "<p>Non causa Colpi Critici. Non abla l'armatura. Se ridotto a 0 lascia il bersaglio ad 1 PF. Conta come Munizione Base per le Armi Insolite</p>"
+    },
+    {
+      "name": "Pistola Pesante (Smart)",
+      "base": "core_ammo/Heavy Pistol (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Pistola Media (Perforante)",
+      "base": "core_ammo/Medium Pistol (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Pistola Media (Base)",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Pistola Media (a Espansione)",
+      "base": "core_ammo/Medium Pistol (Expansive)",
+      "page": 345,
+      "desc": "<p>Se un attacco con queste Munizioni causa la Ferita Critica Corpo Estraneo(vedere pag. 187), la vittima deve tirare per una seconda (diversa) Ferita Critica e subire gli effetti di entrambi. Questa Ferita Critica aggiuntiva non causa Danno Bonus.</p>"
+    },
+    {
+      "name": "Pistola Media (Incendiario)",
+      "base": "core_ammo/Medium Pistol (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Pistola Media (di Gomma)",
+      "base": "core_ammo/Medium Pistol (Rubber)",
+      "page": 346,
+      "desc": "<p>Non causa Colpi Critici. Non abla l'armatura. Se ridotto a 0 lascia il bersaglio ad 1 PF. Conta come Munizione Base per le Armi Insolite.</p>"
+    },
+    {
+      "name": "Pistola Media (Smart)",
+      "base": "core_ammo/Medium Pistol (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Paintball (Acido)",
+      "base": "core_ammo/Paintball (Acid)",
+      "page": 347,
+      "desc": "<p>Paintball pieni di acido. Non infligge danni ma abbatte l'armatura di 1 SP al colpo*.</p>\n<p><em>*Attualmente non supportato, quindi sarà necessario ridurre manualmente l'armatura al colpo.</em></p>"
+    },
+    {
+      "name": "Paintball (Base)",
+      "base": "core_ammo/Paintball (Basic)",
+      "page": 347,
+      "desc": "<p>Palle di vernice regolari che non causano alcun danno. Che noia.</p>"
+    },
+    {
+      "name": "Fucile (Perforante)",
+      "base": "core_ammo/Rifle (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Fucile (Base)",
+      "base": "core_ammo/Rifle (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Fucile (a Espansione)",
+      "base": "core_ammo/Rifle (Expansive)",
+      "page": 345,
+      "desc": "<p>Se un attacco con queste Munizioni causa la Ferita Critica Corpo Estraneo(vedere pag. 187), la vittima deve tirare per una seconda (diversa) Ferita Critica e subire gli effetti di entrambi. Questa Ferita Critica aggiuntiva non causa Danno Bonus.</p>"
+    },
+    {
+      "name": "Fucile (Incendiario)",
+      "base": "core_ammo/Rifle (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo.</p>"
+    },
+    {
+      "name": "Fucile (di Gomma)",
+      "base": "core_ammo/Rifle (Rubber)",
+      "page": 346,
+      "desc": "<p>Non causa Colpi Critici. Non abla l'armatura. Se ridotto a 0 lascia il bersaglio ad 1 PF. Conta come Munizione Base per le Armi Insolite.</p>"
+    },
+    {
+      "name": "Fucile (Smart)",
+      "base": "core_ammo/Rifle (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Razzo (Perforante)",
+      "base": "core_ammo/Rocket (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Razzo (Smart)",
+      "base": "core_ammo/Rocket (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Cartucce a Pallini (Base)",
+      "base": "core_ammo/Shotgun Shell (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Cartucce a Pallini (Incendiarie)",
+      "base": "core_ammo/Shotgun Shell (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Cartucce a Pallettoni (Perforanti)",
+      "base": "core_ammo/Shotgun Slug (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Cartucce a Pallettoni (Base)",
+      "base": "core_ammo/Shotgun Slug (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Cartucce a Pallettoni (a Espansione)",
+      "base": "core_ammo/Shotgun Slug (Expansive)",
+      "page": 345,
+      "desc": "<p>Se un attacco con queste Munizioni causa la Ferita Critica Corpo Estraneo(vedere pag. 187), la vittima deve tirare per una seconda (diversa) Ferita Critica e subire gli effetti di entrambi. Questa Ferita Critica aggiuntiva non causa Danno Bonus.</p>"
+    },
+    {
+      "name": "Cartucce a Pallettoni (Incendiarie)",
+      "base": "core_ammo/Shotgun Slug (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Cartucce a Pallettoni (di Gomma)",
+      "base": "core_ammo/Shotgun Slug (Rubber)",
+      "page": 346,
+      "desc": "<p>Non causa Colpi Critici. Non abla l'armatura. Se ridotto a 0 lascia il bersaglio ad 1 PF. Conta come Munizione Base per le Armi Insolite.</p>"
+    },
+    {
+      "name": "Cartucce a Pallettoni (Smart)",
+      "base": "core_ammo/Shotgun Slug (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (Perforante)",
+      "base": "core_ammo/Very Heavy Pistol (Armor-Piercing)",
+      "page": 345,
+      "desc": "<p>Queste Munizioni ablano le armature di 2 punti. </p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (Base)",
+      "base": "core_ammo/Very Heavy Pistol (Basic)",
+      "page": 345,
+      "desc": "<p>Normali Munizioni senza qualità speciali.</p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (a Espansione)",
+      "base": "core_ammo/Very Heavy Pistol (Expansive)",
+      "page": 345,
+      "desc": "<p>Se un attacco con queste Munizioni causa la Ferita Critica Corpo Estraneo(vedere pag. 187), la vittima deve tirare per una seconda (diversa) Ferita Critica e subire gli effetti di entrambi. Questa Ferita Critica aggiuntiva non causa Danno Bonus.</p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (Incendiario)",
+      "base": "core_ammo/Very Heavy Pistol (Incendiary)",
+      "page": 346,
+      "desc": "<p>Se queste Munizioni causano danni che superano l’armatura del bersaglio, questi prende fuoco. Finché non usa un’Azione per spegnere le fiamme subisce 2 danni diretti ai PF alla fine di ogni suo Turno. Questo effetto non è cumulativo. </p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (di Gomma)",
+      "base": "core_ammo/Very Heavy Pistol (Rubber)",
+      "page": 346,
+      "desc": "<p>Non causa Colpi Critici. Non abla l'armatura. Se ridotto a 0 lascia il bersaglio ad 1 PF. Conta come Munizione Base per le Armi Insolite.</p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (Smart)",
+      "base": "core_ammo/Very Heavy Pistol (Smart)",
+      "page": 346,
+      "desc": "<p>Per usare queste Munizioni è necessario avere il Cyberware Mirino, altrimenti non sparerà. Quando si usano queste Munizioni, se si fallisce di 4 o meno la Prova d’Attacco in modalità Colpo Singolo, è possibile attaccare nuovamente contro lo stesso VD dell’attacco originale più 10 al risultato del d10, invece del normale valore. Si può in ogni caso spendere FOR. Chi può schivare i proiettili può farlo anche con questo attacco. </p>"
+    },
+    {
+      "name": "Tuta Bodyweight",
+      "base": "core_armor/Bodyweight Suit",
+      "page": 350,
+      "desc": "<p>Tuta aderente per i Netrunner. Ha tasche protette per i Cyberdeck e supporta Connettori di interfaccia. Non può essere acquistata in due pezzi. Sempre indossata sia sulla Testa che sul Corpo. Aggiunge un solo Slot Opzione Hardware al Cyberdeck connesso. Nessuna penalità di armatura</p>"
+    },
+    {
+      "name": "Scudo Balistico",
+      "base": "core_armor/Bullet Proof Shield",
+      "page": 351,
+      "desc": "<p>Richiede l'utilizzo di un braccio e ha 10 HP ridotti dai danni subiti.</p>"
+    },
+    {
+      "name": "Antischegge (Corpo)",
+      "base": "core_armor/Flak (Body)",
+      "page": 350,
+      "desc": "<p>Armatura placcata in metallo per resistere ai colpi più potenti. -4 a RIF, DES e VEL.</p>"
+    },
+    {
+      "name": "Antischegge (Testa)",
+      "base": "core_armor/Flak (Head)",
+      "page": 350,
+      "desc": "<p>Armatura placcata in metallo per resistere ai colpi più potenti sulla testa. -4 a RIF, DES e VEL.</p>"
+    },
+    {
+      "name": "Corazza Pesante (Corpo)",
+      "base": "core_armor/Heavy Armorjack (Body)",
+      "page": 350,
+      "desc": "<p>Versione più pesante di una Corazza. -2 a RIF, DES e VEL.</p>"
+    },
+    {
+      "name": "Corazza Pesante (Testa)",
+      "base": "core_armor/Heavy Armorjack (Head)",
+      "page": 350,
+      "desc": "<p>Versione più pesante di una Corazza per la testa. -2 a RIF, DES e VEL.</p>"
+    },
+    {
+      "name": "Kevlar® (Body)",
+      "base": "core_armor/Kevlar® (Body)",
+      "page": 350,
+      "desc": "Abbigliamento standard in Kevlar®. Nessuna penalità."
+    },
+    {
+      "name": "Kevlar® (Head)",
+      "base": "core_armor/Kevlar® (Head)",
+      "page": 350,
+      "desc": "Kevlar® standard per la testa. Nessuna penalità."
+    },
+    {
+      "name": "Cuoio (Corpo)",
+      "base": "core_armor/Leathers (Body)",
+      "page": 350,
+      "desc": "<p>Armatura in pelle semplice. Nessuna penalità all'armatura</p>"
+    },
+    {
+      "name": "Cuoio (Testa)",
+      "base": "core_armor/Leathers (Head)",
+      "page": 350,
+      "desc": "<p>Armatura in pelle semplice per la tua testa. Nessuna penalità all'armatura</p>"
+    },
+    {
+      "name": "Corazza Leggera (Corpo)",
+      "base": "core_armor/Light Armorjack (Body)",
+      "page": 350,
+      "desc": "<p>Versione leggera di una Corazza. Nessuna penalità all'armatura</p>"
+    },
+    {
+      "name": "Corazza Leggera (Testa)",
+      "base": "core_armor/Light Armorjack (Head)",
+      "page": 350,
+      "desc": "<p>Versione leggera di una Corazza per la tua testa. Nessuna penalità all'armatura</p>"
+    },
+    {
+      "name": "Corazza Media (Corpo)",
+      "base": "core_armor/Medium Armorjack (Body)",
+      "page": 350,
+      "desc": "<p>Versione media di una Corazza. -2 a RIF, DES e VEL.</p>"
+    },
+    {
+      "name": "Corazza Media (Testa)",
+      "base": "core_armor/Medium Armorjack (Head)",
+      "page": 350,
+      "desc": "<p>Versione media di una Corazza per la testa. Da -2 a RIF, DES e VEL.</p>"
+    },
+    {
+      "name": "Metalgear® (Body)",
+      "base": "core_armor/Metalgear® (Body)",
+      "page": 350,
+      "desc": "L'armatura più pesante e potente in circolazione. -4 a RIF, DES e VEL."
+    },
+    {
+      "name": "Metalgear® (Head)",
+      "base": "core_armor/Metalgear® (Head)",
+      "page": 350,
+      "desc": "L'armatura più pesante e potente in circolazione, per la testa. -4 a RIF, DES e VEL."
+    },
+    {
+      "name": "Skin Weave (Armatura)",
+      "base": "core_armor/Skin Weave",
+      "page": 364,
+      "desc": "<p>Armatura del Cyberweare \"Skin Weave\".</p>"
+    },
+    {
+      "name": "Armatura Subdermale (Armatura)",
+      "base": "core_armor/Subdermal Armor",
+      "page": 364,
+      "desc": "<p>Armatura del Cyberweare \"Armatura Subdermale\".</p>"
+    },
+    {
+      "name": "Asia Pop Sotto",
+      "base": "core_clothing/Asia Pop Bottoms",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Asia Pop Lenti A Contatto",
+      "base": "core_clothing/Asia Pop Contact Lenses",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Asia Pop Calzature",
+      "base": "core_clothing/Asia Pop Footwear",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Pop Asia Occhiali",
+      "base": "core_clothing/Asia Pop Glasses",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Pop Asia Cappello",
+      "base": "core_clothing/Asia Pop Hat",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Asia Pop Giacca",
+      "base": "core_clothing/Asia Pop Jacket",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Pop Asia Gioielli",
+      "base": "core_clothing/Asia Pop Jewelry",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Asia Pop Occhiali a Specchio",
+      "base": "core_clothing/Asia Pop Mirrorshades",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Asia Pop Sopra",
+      "base": "core_clothing/Asia Pop Top",
+      "page": 356,
+      "desc": "<p>Seguendo le ultime tendenze della moda asiatica, Asia Pop è sicuro di catturare l'occhio con i suoi colori brillanti e stile stravagante.</p>"
+    },
+    {
+      "name": "Trasandato Sotto",
+      "base": "core_clothing/Bag Lady Chic Bottoms",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Lenti A Contatto",
+      "base": "core_clothing/Bag Lady Chic Contact Lenses",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Calzature",
+      "base": "core_clothing/Bag Lady Chic Footwear",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Occhiali",
+      "base": "core_clothing/Bag Lady Chic Glasses",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Cappello",
+      "base": "core_clothing/Bag Lady Chic Hat",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Giacca",
+      "base": "core_clothing/Bag Lady Chic Jacket",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Gioielli",
+      "base": "core_clothing/Bag Lady Chic Jewelry",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Occhiali a Specchio",
+      "base": "core_clothing/Bag Lady Chic Mirrorshades",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Trasandato Sopra",
+      "base": "core_clothing/Bag Lady Chic Top",
+      "page": 356,
+      "desc": "<p>Segui le ultime tendenze della moda trasandata! Abbigliamento strappato e usurato, perfetto se vuoi quel look senzatetto.</p>"
+    },
+    {
+      "name": "Bohémien Sotto",
+      "base": "core_clothing/Bohemian Bottoms",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Lenti a Contatto",
+      "base": "core_clothing/Bohemian Contact Lenses",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Calzature",
+      "base": "core_clothing/Bohemian Footwear",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Occhiali",
+      "base": "core_clothing/Bohemian Glasses",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Cappello",
+      "base": "core_clothing/Bohemian Hat",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Giacca",
+      "base": "core_clothing/Bohemian Jacket",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Gioielli",
+      "base": "core_clothing/Bohemian Jewelry",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Occhiali a Specchio",
+      "base": "core_clothing/Bohemian Mirrorshades",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Bohémien Sopra",
+      "base": "core_clothing/Bohemian Top",
+      "page": 356,
+      "desc": "<p>Canalizza il tuo stile anni 70 hippy! Mostra a tutti quanto spirito libero sei con questi vestiti.</p>"
+    },
+    {
+      "name": "Business Sotto",
+      "base": "core_clothing/Businesswear Bottoms",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Lenti a Contatto",
+      "base": "core_clothing/Businesswear Contact Lenses",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Calzature",
+      "base": "core_clothing/Businesswear Footwear",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Occhiali",
+      "base": "core_clothing/Businesswear Glasses",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Cappello",
+      "base": "core_clothing/Businesswear Hat",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Giacca",
+      "base": "core_clothing/Businesswear Jacket",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Gioielli",
+      "base": "core_clothing/Businesswear Jewelry",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Occhiali a Specchio",
+      "base": "core_clothing/Businesswear Mirrorshades",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Business Sopra",
+      "base": "core_clothing/Businesswear Top",
+      "page": 356,
+      "desc": "<p>Il tuo tipico abbigliamento corporativo. Mostra a tutti che sei qui e che intendi fare affari.</p>"
+    },
+    {
+      "name": "Gang Sotto",
+      "base": "core_clothing/Gang Colors Bottoms",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Lenti a Contatto",
+      "base": "core_clothing/Gang Colors Contact Lenses",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Calzature",
+      "base": "core_clothing/Gang Colors Footwear",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Occhiali",
+      "base": "core_clothing/Gang Colors Glasses",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Cappello",
+      "base": "core_clothing/Gang Colors Hat",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Giacca",
+      "base": "core_clothing/Gang Colors Jacket",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Gioielli",
+      "base": "core_clothing/Gang Colors Jewelry",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Occhiali a Specchio",
+      "base": "core_clothing/Gang Colors Mirrorshades",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Gang Sopra",
+      "base": "core_clothing/Gang Colors Top",
+      "page": 356,
+      "desc": "<p>Mostra la tua fedeltà con i colori Ribelli!</p>"
+    },
+    {
+      "name": "Chic Sotto",
+      "base": "core_clothing/Generic Chic Bottoms",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Lenti a Contatto",
+      "base": "core_clothing/Generic Chic Contact Lenses",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Calzature",
+      "base": "core_clothing/Generic Chic Footwear",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Occhiali",
+      "base": "core_clothing/Generic Chic Glasses",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Cappello",
+      "base": "core_clothing/Generic Chic Hat",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Giacca",
+      "base": "core_clothing/Generic Chic Jacket",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Gioielli",
+      "base": "core_clothing/Generic Chic Jewelry",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Occhiali a Specchio",
+      "base": "core_clothing/Generic Chic Mirrorshades",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Chic Sopra",
+      "base": "core_clothing/Generic Chic Top",
+      "page": 356,
+      "desc": "<p>Il tipo di abbigliamento che trovi nei Mega-Plexes del Futuro Oscuro. Perfetto se non vuoi distinguerti dalla folla.</p>"
+    },
+    {
+      "name": "Alta Moda Sotto",
+      "base": "core_clothing/High Fashion Bottoms",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Lenti a Contatto",
+      "base": "core_clothing/High Fashion Contact Lenses",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Calzature",
+      "base": "core_clothing/High Fashion Footwear",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Occhiali",
+      "base": "core_clothing/High Fashion Glasses",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Cappello",
+      "base": "core_clothing/High Fashion Hat",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Giacca",
+      "base": "core_clothing/High Fashion Jacket",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Gioielli",
+      "base": "core_clothing/High Fashion Jewelry",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Occhiali a Specchio",
+      "base": "core_clothing/High Fashion Mirrorshades",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Alta Moda Sopra",
+      "base": "core_clothing/High Fashion Top",
+      "page": 356,
+      "desc": "<p>Realizzato con i materiali di qualità più costosi e dai produttori più esclusivi, questo è ciò che indossi su misura. Il tipo di moda che si vede indossato dai super modelli in video sul Citinet.</p>"
+    },
+    {
+      "name": "Casual Sotto",
+      "base": "core_clothing/Leisurewear Bottoms",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Lenti a Contatto",
+      "base": "core_clothing/Leisurewear Contact Lenses",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Calzature",
+      "base": "core_clothing/Leisurewear Footwear",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Occhiali",
+      "base": "core_clothing/Leisurewear Glasses",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Cappello",
+      "base": "core_clothing/Leisurewear Hat",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Giacca",
+      "base": "core_clothing/Leisurewear Jacket",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Gioielli",
+      "base": "core_clothing/Leisurewear Jewelry",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Occhiali a Specchio",
+      "base": "core_clothing/Leisurewear Mirrorshades",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Casual Sopra",
+      "base": "core_clothing/Leisurewear Top",
+      "page": 356,
+      "desc": "<p>Il tuo abbigliamento atletico ordinario è perfetto per andare a fare jogging o per rilassarsi a casa.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Sotto",
+      "base": "core_clothing/Nomad Leathers Bottoms",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Lenti a Contatto",
+      "base": "core_clothing/Nomad Leathers Contact Lenses",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Calzature",
+      "base": "core_clothing/Nomad Leathers Footwear",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Occhiali",
+      "base": "core_clothing/Nomad Leathers Glasses",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Cappello",
+      "base": "core_clothing/Nomad Leathers Hat",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Giacca",
+      "base": "core_clothing/Nomad Leathers Jacket",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Gioielli",
+      "base": "core_clothing/Nomad Leathers Jewelry",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Cuoio da Nomade Occhiali a Specchio",
+      "base": "core_clothing/Nomad Leathers Mirrorshades",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Top In Piume Nomade",
+      "base": "core_clothing/Nomad Leathers Top",
+      "page": 356,
+      "desc": "<p>Se vuoi assomigliare a un cowboy cromato, questo è perfetto per te.</p>"
+    },
+    {
+      "name": "Urban Flash Sotto",
+      "base": "core_clothing/Urban Flash Bottoms",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Lenti a Contatto",
+      "base": "core_clothing/Urban Flash Contact Lenses",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Calzature",
+      "base": "core_clothing/Urban Flash Footwear",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Occhiali",
+      "base": "core_clothing/Urban Flash Glasses",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Cappello",
+      "base": "core_clothing/Urban Flash Hat",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Giacca",
+      "base": "core_clothing/Urban Flash Jacket",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Gioielli",
+      "base": "core_clothing/Urban Flash Jewelry",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Occhiali a Specchio",
+      "base": "core_clothing/Urban Flash Mirrorshades",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Urban Flash Sopra",
+      "base": "core_clothing/Urban Flash Top",
+      "page": 356,
+      "desc": "<p>L'abbigliamento più tecnologico e appariscente che puoi trovare negli anni Rossi.</p>"
+    },
+    {
+      "name": "Braccio Rotto",
+      "base": "core_critical-injuries-body/Broken Arm",
+      "page": 187,
+      "desc": "<p>Braccio inutilizzabile. Rilascia quello che stava tenendo in mano</p>"
+    },
+    {
+      "name": "Gamba Rotta",
+      "base": "core_critical-injuries-body/Broken Leg",
+      "page": 187,
+      "desc": "<p>-4 VEL (Minimo 1).</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Costole Rotte",
+      "base": "core_critical-injuries-body/Broken Ribs",
+      "page": 187,
+      "desc": "<p>Subisci danni critici alla fine del turno se ti muovi per più di 4 m a piedi.</p>"
+    },
+    {
+      "name": "Polmone Collassato",
+      "base": "core_critical-injuries-body/Collapsed Lung",
+      "page": 187,
+      "desc": "<p>-2 VEL (minimo 1). La Penalità Base al Tiro della Morte aumenta di 1.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Dita Schiacciate",
+      "base": "core_critical-injuries-body/Crushed Fingers",
+      "page": 187,
+      "desc": "<p>-4 a tutte le azioni che la mano richiede.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Braccio Smembrato",
+      "base": "core_critical-injuries-body/Dismembered Arm",
+      "page": 187,
+      "desc": "<p>Braccio distrutto, rilascia tutto quello che teneva. Penalità Base al TS Morte: +1</p>"
+    },
+    {
+      "name": "Mano Smembrata",
+      "base": "core_critical-injuries-body/Dismembered Hand",
+      "page": 187,
+      "desc": "<p>Mano distrutta, lascia cadere tutto quello che teneva. Penalità Base al TS Morte: +1</p>"
+    },
+    {
+      "name": "Gamba Smembrata",
+      "base": "core_critical-injuries-body/Dismembered Leg",
+      "page": 187,
+      "desc": "<p>La gamba è distrutta. -6 VEL (minimo 1). Non si può schivare.\nLa Penalità Base al Tiro della Morte aumenta di 1. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Corpo Estraneo",
+      "base": "core_critical-injuries-body/Foreign Object",
+      "page": 187,
+      "desc": "<p>Subisci Danno Bonus alla fine del turno se ti muovi per più di 4 m a piedi.</p>"
+    },
+    {
+      "name": "Lesione Spinale",
+      "base": "core_critical-injuries-body/Spinal Injury",
+      "page": 187,
+      "desc": "<p>Prossimo turno: nessuna azione, solo movimento. Penalità Base al TS Morte: +1</p>"
+    },
+    {
+      "name": "Strappo Muscolare",
+      "base": "core_critical-injuries-body/Torn Muscle",
+      "page": 187,
+      "desc": "<p>-2 agli Attacchi in Mischia. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Trauma Cranico",
+      "base": "core_critical-injuries-head/Brain Injury",
+      "page": 188,
+      "desc": "-2 a tutte le Azioni. La Penalità Base al Tiro della Morte aumenta di 1.",
+      "keepEffects": true
+    },
+    {
+      "name": "Mascella Rotta",
+      "base": "core_critical-injuries-head/Broken Jaw",
+      "page": 188,
+      "desc": "<p>-4 alle azioni in cui serve parlare.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Commozione Cerebrale",
+      "base": "core_critical-injuries-head/Concussion",
+      "page": 188,
+      "desc": "-2 a tutte le Azioni. Il Rimedio Rapido ne annulla subito gli effetti.",
+      "keepEffects": true
+    },
+    {
+      "name": "Teschio Incrinato",
+      "base": "core_critical-injuries-head/Cracked Skull",
+      "page": 188,
+      "desc": "<p>I Colpi Mirati alla Testa moltiplicano per 3, invece che per 2, i danni che superano il PA. La Penalità Base al Tiro della Morte aumenta di 1.</p>"
+    },
+    {
+      "name": "Laringe Schiacciata",
+      "base": "core_critical-injuries-head/Crushed Windpipe",
+      "page": 188,
+      "desc": "<p>Impossibile parlare. Penalità TS Morte: +1</p>"
+    },
+    {
+      "name": "Orecchio Danneggiato",
+      "base": "core_critical-injuries-head/Damaged Ear",
+      "page": 188,
+      "desc": "<p>Se il Pg si muove di più di 4m a piedi non può Muoversi nel suo Turno seguente. -2 alle Prove di Percezione basate sull’udito.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Occhio Danneggiato",
+      "base": "core_critical-injuries-head/Damaged Eye",
+      "page": 188,
+      "desc": "<p>-2 agli Attacchi a Distanza e alle Prove di Percezione basate sulla vista.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Corpo Estraneo (Testa)",
+      "base": "core_critical-injuries-head/Foreign Object (H)",
+      "page": 188,
+      "desc": "<p>Subisci Danno Bonus alla fine del turno se ti muovi per più di 4m a piedi.</p>"
+    },
+    {
+      "name": "Orecchio Perso",
+      "base": "core_critical-injuries-head/Lost Ear",
+      "page": 188,
+      "desc": "<p>L’orecchio è distrutto. Se il Pg si muove di più di 4m a piedi non può Muoversi nel suo Turno seguente. -4 alle Prove di Percezione basate sull’udito. La Penalità Base al Tiro della Morte aumenta di 1.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Occhio Perso",
+      "base": "core_critical-injuries-head/Lost Eye",
+      "page": 188,
+      "desc": "<p>L’occhio è distrutto -4 agli Attacchi a Distanza e alle Prove di Percezione basate sulla vista. La Penalità Base al Tiro della Morte aumenta di 1.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Colpo di Frusta",
+      "base": "core_critical-injuries-head/Whiplash",
+      "page": 188,
+      "desc": "<p>La Penalità Base al Tiro della Morte aumenta di 1.</p>"
+    },
+    {
+      "name": "Udito Amplificato",
+      "base": "core_cyberware/Amplified Hearing",
+      "page": 361,
+      "desc": "<p>+2 alle Prove di Percezione basate sull’udito. Richiede Sistema Cyberudito.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Antiriflesso",
+      "base": "core_cyberware/Anti-Dazzle",
+      "page": 360,
+      "desc": "<p>Richiede Cyberocchi. Deve essere accoppiato. Fornisce immunità agli effetti abbaglianti (come i flashbangs).</p>"
+    },
+    {
+      "name": "Innesto Spalla Artificiale",
+      "base": "core_cyberware/Artificial Shoulder Mount",
+      "page": 367,
+      "desc": "<p>Ti permette di installare 2 Cyberarms sotto le braccia naturali. Installazione multipla: NO</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Registratore Audio (Cyberware)",
+      "base": "core_cyberware/Audio Recorder",
+      "page": 361,
+      "desc": "<p>Registra audio su Chip di Memoria o un Agent collegato. Richiede Sistema Cyberudito.</p>"
+    },
+    {
+      "name": "AudioVox",
+      "base": "core_cyberware/AudioVox",
+      "page": 362,
+      "desc": "<p>Sintetizzatore vocale. +2 a Recitare e Musica quando si canta.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Nocche Blindate",
+      "base": "core_cyberware/Big Knucks",
+      "page": 364,
+      "desc": "<p>Arma da Mischia Media. Occultabile. Installabile come unico cyberware in un braccio di carne.</p>"
+    },
+    {
+      "name": "Biomonitor",
+      "base": "core_cyberware/Biomonitor",
+      "page": 358,
+      "desc": "<p>Impianto sotto pelle con LED che mostra letture vitali. Può essere collegato al tuo Agent. </p>"
+    },
+    {
+      "name": "Registratore Braindance",
+      "base": "core_cyberware/Braindance Recorder",
+      "page": 359,
+      "desc": "<p>Registra i ricordi dal tuo punto di vista per il replay di BD e li salva su Agent collegato o Chip di Memoria. Per visualizzarli è necessario un Visore Braindance. Ottimo per i media. Requisiti: Collegamento Neurale</p>"
+    },
+    {
+      "name": "Rilevatore di Cimici (Cyberware)",
+      "base": "core_cyberware/Bug Detector",
+      "page": 361,
+      "desc": "<p>Notifica dispositivi di ascolto entro 2m. Requistiti: Sistema Cyberudito.</p>"
+    },
+    {
+      "name": "Analizzatore Chimico (Cyberware)",
+      "base": "core_cyberware/Chemical Analyzer",
+      "page": 359,
+      "desc": "<p>Chipware. Analizza la composizione chimica di una sostanza confrontandola con un database. Richiede Alveolo.</p>"
+    },
+    {
+      "name": "Chimipelle",
+      "base": "core_cyberware/Chemskin",
+      "page": 358,
+      "desc": "<p>Pigmenti introdotti nella pelle per cambiarne il colore. +2 a Cura della Persona se si hanno anche i Tecnocapelli.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Alveolo",
+      "base": "core_cyberware/Chipware Socket",
+      "page": 359,
+      "desc": "<p>Singola presa per l'installazione e la rimozione di un pezzo di chipware. Si possono installare prese multiple da acquistare singolarmente. Requisiti: Collegamento Neurale</p>"
+    },
+    {
+      "name": "Chyron",
+      "base": "core_cyberware/Chyron",
+      "page": 360,
+      "desc": "<p>Piccolo schermo nel tuo occhio per vedere video, messaggi da altri cyberware o dispositivi. Fornisce picture-in-picture per quei momenti noiosi. </p>"
+    },
+    {
+      "name": "Cambio Colore",
+      "base": "core_cyberware/Color Shift",
+      "page": 360,
+      "desc": "<p>Ti permette di cambiare gli occhi con un numero illimitato di colori e motivi. Requisiti: Cyberocchio</p>"
+    },
+    {
+      "name": "Impianto Contraccettivo",
+      "base": "core_cyberware/Contraceptive Implant",
+      "page": 362,
+      "desc": "<p>Previene una gravidanza indesiderata.</p>"
+    },
+    {
+      "name": "Cyberbraccio",
+      "base": "core_cyberware/Cyberarm",
+      "page": 364,
+      "desc": "<p>Braccio cibernetico. Include 4 slot opzionali. Viene fornito con una mano gratuita che non genera Perdita di Umanità e non occupa slot. </p>"
+    },
+    {
+      "name": "Sistema Cyberudito",
+      "base": "core_cyberware/Cyberaudio Suite",
+      "page": 361,
+      "desc": "<p>Un'interfaccia di base per miglioramenti audio.</p>"
+    },
+    {
+      "name": "Cyberdeck (Cablato)",
+      "base": "core_cyberware/Cyberdeck (Hardwired)",
+      "page": 364,
+      "desc": "<p>Un cyberdeck. Sempre disponibile. Requisiti: Cyberbraccio, 3 Slot, Collegamento Neurale e Connettori d'Interfaccia</p>"
+    },
+    {
+      "name": "Cyberocchio",
+      "base": "core_cyberware/Cybereye",
+      "page": 360,
+      "desc": "<p>Un occhio artificiale. Scegli Kiroshi Optics!</p>"
+    },
+    {
+      "name": "Cybergamba",
+      "base": "core_cyberware/Cyberleg",
+      "page": 366,
+      "desc": "<p>Una gamba cibernetica. Viene fornita con un Piede Standard che non comporta Perdita di Umanità e non occupa slot. </p>"
+    },
+    {
+      "name": "Cyberserpente",
+      "base": "core_cyberware/Cybersnake",
+      "page": 363,
+      "desc": "<p>Arma da Mischia Molto Pesante montata nell’esofago. Occultabile.</p>"
+    },
+    {
+      "name": "Lanciadardi (Cyberware)",
+      "base": "core_cyberware/Dartgun",
+      "page": 360,
+      "desc": "<p>Una Pistola a Dardi a colpo singolo nascosta nell’occhio. </p>"
+    },
+    {
+      "name": "Chip Abilità (Difficile)",
+      "base": "core_cyberware/Difficult Skill Chip",
+      "page": 360,
+      "desc": "<p>Chipware. Richiede Alveolo. Quando è installato in un Alveolo, fornisce un’Abilità a Livello +3, a meno che si conosca già a livelli superiori. I Chip per le Abilità (×2) costano 1.000 E$, gli altri 500. </p>"
+    },
+    {
+      "name": "Filamenti EMP",
+      "base": "core_cyberware/EMP Threading",
+      "page": 358,
+      "desc": "<p>Sottili e all'ultima moda filamenti d’argento, simili a circuiti stampati lungo il corpo.</p>"
+    },
+    {
+      "name": "Anticorpi Potenziati",
+      "base": "core_cyberware/Enhanced Antibodies",
+      "page": 362,
+      "desc": "<p>Raddoppia la guarigione dei PF dopo un giorno di riposo completo. </p>"
+    },
+    {
+      "name": "Branchie",
+      "base": "core_cyberware/Gills",
+      "page": 363,
+      "desc": "<p>Permette di respirare sott'acqua. </p>"
+    },
+    {
+      "name": "Laccio Osseo-Muscolare",
+      "base": "core_cyberware/Grafted Muscle and Bone Lace",
+      "page": 363,
+      "desc": "<p>Aumenta il FIS di 2 (e le statistiche correlate). Installazioni Multiple: Si. FIS Max:10.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Mano Rampino",
+      "base": "core_cyberware/Grapple Hand",
+      "page": 365,
+      "desc": "<p>Come Azione, l’utente può scagliare un rampino a reazione, che si aggancia a qualsiasi copertura “spessa” entro 30m. Il cavo può reggere fino a due volte il peso dell’utente e ha 10 PF.\nNega la normale penalità per arrampicarsi ed è possibile recuperare il cavo senza alcuna Azione, anche mentre lo si sta impiegando. Mentre è in funzione la mano non può essere usata altrimenti. È inutile come arma e non può essere usata per un’Azione di Lotta.</p>"
+    },
+    {
+      "name": "Piede Grip",
+      "base": "core_cyberware/Grip Foot",
+      "page": 366,
+      "desc": "<p>Fornisce trazione per arrampicarsi verticalmente. Nega la penalità al movimento arrampicandosi. Deve essere accoppiato. </p>"
+    },
+    {
+      "name": "Schermatura Rinforzata (Cyberbraccio)",
+      "base": "core_cyberware/Hardened Shielding (Cyber Arm)",
+      "page": 367,
+      "desc": "<p>Il braccio e le opzioni installate non sono influenzate dagli impulsi EMPe programmi, salvo i Black ICE. </p>"
+    },
+    {
+      "name": "Schermatura Rinforzata (Cybergamba)",
+      "base": "core_cyberware/Hardened Shielding (Cyber Leg)",
+      "page": 367,
+      "desc": "<p>L'arto e le opzioni installate non sono influenzate dagli impulsi EMPe programmi, salvo i Black ICE. </p>"
+    },
+    {
+      "name": "Fondina Nascosta",
+      "base": "core_cyberware/Hidden Holster",
+      "page": 364,
+      "desc": "<p>Fondina inserita nel corpo, dove nascondere un’arma occultabile senza effettuare Prove.</p>"
+    },
+    {
+      "name": "Localizzatore (Cyberware)",
+      "base": "core_cyberware/Homing Tracer",
+      "page": 361,
+      "desc": "<p>Comunicazione audio con portata fino a 1,6km. Sostituzioni non incluse. </p>"
+    },
+    {
+      "name": "Definitore d’Immagine",
+      "base": "core_cyberware/Image Enhance",
+      "page": 360,
+      "desc": "<p>Deve essere accoppiato. +2 alle Prove di Leggere le Labbra, Nascondere/Trovare Oggetti e Percezione basate sulla vista. Installazioni multiple non cumulative.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare Σ (Sigma) Esoscheletro Impiantato",
+      "base": "core_cyberware/Implanted Linear Frame ∑ (Sigma)",
+      "page": 367,
+      "desc": "<p>Aumenta FIS a 12 (13 max), soglia PF, Soglia Ferite e TS Morte. Richiede FIS 6 e un Laccio Osseo-Muscolare.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare ß (Beta) Esoscheletro Impiantato",
+      "base": "core_cyberware/Implanted Linear Frame β (Beta)",
+      "page": 367,
+      "desc": "<p>Aumenta FIS a 14 (15 max), soglia PF, Soglia Ferite e TS Morte. Richiede FIS 8 e due Lacci Osseo-Muscolari.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Riserva d’Aria Indipendente",
+      "base": "core_cyberware/Independent Air Supply",
+      "page": 363,
+      "desc": "<p>30 minuti di aria respirabile ricaricabile dall'atmosfera (1 ora). </p>"
+    },
+    {
+      "name": "Connettore d’Interfaccia",
+      "base": "core_cyberware/Interface Plugs",
+      "page": 359,
+      "desc": "<p>Spinotti al polso o alla testa per permetterti di connetterti a macchine/sistemi senza mani (Cyberdeck, ecc...)</p>"
+    },
+    {
+      "name": "Agent Interno",
+      "base": "core_cyberware/Internal Agent",
+      "page": 362,
+      "desc": "<p>Agent completo a comandi vocali ma può essere collegato ad altri cybergear. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Jump Booster",
+      "base": "core_cyberware/Jump Booster",
+      "page": 366,
+      "desc": "<p>Idrauliche incorporate negano la penalità per il salto. Deve essere accoppiata. </p>"
+    },
+    {
+      "name": "Kerenzikov",
+      "base": "core_cyberware/Kerenzikov",
+      "page": 359,
+      "desc": "<p>Speedware sempre attivo. Permanente +2 all'iniziativa. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Antiassordante",
+      "base": "core_cyberware/Level Damper",
+      "page": 362,
+      "desc": "<p>Fornisce immunità a sordità o rumori improvvisi come da flashbang. </p>"
+    },
+    {
+      "name": "Tatuaggio Luminoso",
+      "base": "core_cyberware/Light Tattoo",
+      "page": 358,
+      "desc": "Tatuaggi luminosi. +2 a Guardaroba e Stile con almeno tre installati.",
+      "keepEffects": true
+    },
+    {
+      "name": "Bassa Luminosità/Infrarosso/UV",
+      "base": "core_cyberware/Low Light/IR/UV",
+      "page": 360,
+      "desc": "<p>Deve essere accoppiato. Riduce a 0 le penalità di visione dovute all'illuminazione o alla nebbia/fumo. Richiede 2 Cyberocchi.</p>"
+    },
+    {
+      "name": "Braccio Di Carne",
+      "base": "core_cyberware/Meat Arm",
+      "page": 364,
+      "desc": "<p>Un braccio regolare che può supportare aggiunte come una Mano Standard o alcune armi e strumenti come l'unico pezzo installato.</p>"
+    },
+    {
+      "name": "Gamba Di Carne",
+      "base": "core_cyberware/Meat Leg",
+      "page": 364,
+      "desc": "<p>Una gamba regolare. Questo può supportare allegati come un Piede Standard o armi come il Piede Pattino.</p>"
+    },
+    {
+      "name": "Cyberbraccio Medico",
+      "base": "core_cyberware/Medical Grade Cyberarm",
+      "page": 226,
+      "desc": "<p>Un cyberbraccio di livello medico. Non consente installazioni opzionali e non causa perdite di umanità.</p>"
+    },
+    {
+      "name": "Cybergamba Medica",
+      "base": "core_cyberware/Medical Grade Cyberleg",
+      "page": 226,
+      "desc": "<p>Una cybergamba di livello medico. Non consente installazioni opzionali e non causa perdite di umanità.</p>"
+    },
+    {
+      "name": "Medscanner (Cyberware)",
+      "base": "core_cyberware/Medscanner",
+      "page": 365,
+      "desc": "<p>Medscanner installato nel braccio. Aiuta a diagnosticare ferite e malattie. +2 a Pronto Soccorso e Paramedico.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Chip di memoria (Cyberware)",
+      "base": "core_cyberware/Memory Chip",
+      "page": 359,
+      "desc": "<p>Chipware. Archiviazione dati. Mentre è installato, il cyberware dell’utente può leggere o scrivere da esso. Richiede Alveolo. </p>"
+    },
+    {
+      "name": "MicroOttica",
+      "base": "core_cyberware/MicroOptics",
+      "page": 361,
+      "desc": "<p>Fornisce fino a 400x ingrandimento.</p>"
+    },
+    {
+      "name": "MicroVideo",
+      "base": "core_cyberware/MicroVideo",
+      "page": 361,
+      "desc": "<p>Una telecamera per gli occhi che può collegarsi a un Chip di Memoria o ad un Agent. Ottimo per i media. </p>"
+    },
+    {
+      "name": "Impianto Sessuale Mezzanotte Lady",
+      "base": "core_cyberware/Midnight Lady Sexual Implant",
+      "page": 363,
+      "desc": "<p>Lavabile in lavatrice.</p>"
+    },
+    {
+      "name": "Impianto Sessuale Mr. Studd",
+      "base": "core_cyberware/Mr. Studd Sexual Implant",
+      "page": 363,
+      "desc": "<p>Sono pronto quando lo sei tu.</p>"
+    },
+    {
+      "name": "Innesto MultiOttico",
+      "base": "core_cyberware/MultiOptic Mount",
+      "page": 367,
+      "desc": "<p>Ti permette di installare fino a 5 altri cyberocchi. Cybereyes venduti separatamente. </p>"
+    },
+    {
+      "name": "Filtri Nasali",
+      "base": "core_cyberware/Nasal Filters",
+      "page": 363,
+      "desc": "<p>Fornisce immunità ai gas o ai fumi inalabili. </p>"
+    },
+    {
+      "name": "Collegamento Neurale",
+      "base": "core_cyberware/Neural Link",
+      "page": 359,
+      "desc": "<p>Sistema nervoso artificiale. </p>"
+    },
+    {
+      "name": "Amplificatore Olfattivo",
+      "base": "core_cyberware/Olfactory Boost",
+      "page": 359,
+      "desc": "<p>Chipware. Permette di usare Seguire Tracce con l'olfatto</p>"
+    },
+    {
+      "name": "Antidolorifico",
+      "base": "core_cyberware/Pain Editor",
+      "page": 360,
+      "desc": "<p>Chipware. Ignori le penalità della Soglia Ferito Gravemente.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Copertura Plastica (Cyberbraccio)",
+      "base": "core_cyberware/Plastic Covering (Cyber Arm)",
+      "page": 367,
+      "desc": "<p>Rivestimento in plastica in vari colori e motivi per il braccio. </p>"
+    },
+    {
+      "name": "Copertura Plastica (Cybergamba)",
+      "base": "core_cyberware/Plastic Covering (Cyber Leg)",
+      "page": 367,
+      "desc": "<p>Rivestimento in plastica in vari colori e motivi per la gamba. </p>"
+    },
+    {
+      "name": "Lanciagranate Popup",
+      "base": "core_cyberware/Popup Grenade Launcher",
+      "page": 365,
+      "desc": "<p>Un Lanciagranate a Una Mano con un solo colpo installato nel braccio. Incompatibile con gli Accessori eccetto il Collegamento Smartgun. Occultabile senza alcuna Prova. Quando è in uso la mano non può impugnare nulla. </p>"
+    },
+    {
+      "name": "Arma da Mischia Popup",
+      "base": "core_cyberware/Popup Melee Weapon",
+      "page": 365,
+      "desc": "<p>Un'Arma da mischia occultabile. Non è possibile tenere nulla con questa mano mentre è attivata. </p>"
+    },
+    {
+      "name": "Arma a Distanza Popup",
+      "base": "core_cyberware/Popup Ranged Weapon",
+      "page": 365,
+      "desc": "<p>Un'Arma a Distanza ad una mano nascosta. Non è possibile tenere nulla con questa mano mentre è attivata. </p>"
+    },
+    {
+      "name": "Scudo Popup",
+      "base": "core_cyberware/Popup Shield",
+      "page": 365,
+      "desc": "<p>Uno scudo a prova di proiettile pieghevole che può essere estratto o riposto facilmente. Non puoi tenere nulla con questa mano mentre è attivato. </p>"
+    },
+    {
+      "name": "Innesto Cambio\nRapido",
+      "base": "core_cyberware/Quick Change Mount",
+      "page": 365,
+      "desc": "<p>Il tuo cyberarm può essere staccato e riattaccato (e scambiato) usando il tuo innesto aperto. Tieni un braccio per ogni occasione. </p>"
+    },
+    {
+      "name": "Rivelatore Radar (Cyberware)",
+      "base": "core_cyberware/Radar Detector",
+      "page": 362,
+      "desc": "<p>Notifica il radar attivo rilevato entro un raggio di 100m.</p>"
+    },
+    {
+      "name": "Impianto Radar / Sonar",
+      "base": "core_cyberware/Radar/Sonar Implant",
+      "page": 363,
+      "desc": "<p>Scansiona di continuo quel che ti circonda entro 50m. Non funziona attraverso coperture (es: porte). \nIl Gm segnala all’utente la presenza di oggetti in movimento rilevati e la loro direzione.</p>"
+    },
+    {
+      "name": "Rilevatore di Radiazioni",
+      "base": "core_cyberware/Radiation Detector",
+      "page": 361,
+      "desc": "<p>Mostra la radiazione con un bagliore blu. Massimo raggio d'azione 100m.</p>"
+    },
+    {
+      "name": "Comunicatore Radio (Cyberware)",
+      "base": "core_cyberware/Radio Communicator",
+      "page": 362,
+      "desc": "<p>Walkie-talkie integrato. 1,6km di raggio.</p>"
+    },
+    {
+      "name": "Radio/Lettore Musicale (Cyberware)",
+      "base": "core_cyberware/Radio Scanner/Music Player",
+      "page": 362,
+      "desc": "<p>Sintonizza le stazioni radio CitiNet entro 1,6km o riproduci la tua musica salvata localmente sul Data Pool o Chip di Memoria.</p>"
+    },
+    {
+      "name": "Copertura Realskinn (Cyberarto)",
+      "base": "core_cyberware/Realskinn Covering (Cyber Arm)",
+      "page": 367,
+      "desc": "<p>Rivestimento di pelle artificiale per il braccio. </p>"
+    },
+    {
+      "name": "Copertura Realskinn (Cybergamba)",
+      "base": "core_cyberware/Realskinn Covering (Cyber Leg)",
+      "page": 367,
+      "desc": "<p>Rivestimento di pelle artificiale per la gamba. </p>"
+    },
+    {
+      "name": "Digitolame",
+      "base": "core_cyberware/Rippers",
+      "page": 365,
+      "desc": "<p>Artigli retrattili in carbonio laminato, sono un'Arma da mischia media che può essere nascosta senza Prova. </p>"
+    },
+    {
+      "name": "Sandevistan",
+      "base": "core_cyberware/Sandevistan",
+      "page": 359,
+      "desc": "<p>Speedware. Se attivato da +3 all'Iniziativa per 1 min. Richiede 1 ora di raffreddamento.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Codificatore/Decodificatore (Cyberware)",
+      "base": "core_cyberware/Scrambler/Descrambler",
+      "page": 362,
+      "desc": "<p>Codifica e decodifica le trasmissioni.</p>"
+    },
+    {
+      "name": "Scorticatori",
+      "base": "core_cyberware/Scratchers",
+      "page": 366,
+      "desc": "<p>Unghie taglienti in carbonio laminato, sono un'Arma da mischia leggera. Può essere nascosta. </p>"
+    },
+    {
+      "name": "Modulo Sensori",
+      "base": "core_cyberware/Sensor Array",
+      "page": 367,
+      "desc": "<p>Ti permette di installare fino a 5 altre opzioni cyberaudio. </p>"
+    },
+    {
+      "name": "Mutalenti",
+      "base": "core_cyberware/Shift Tacts",
+      "page": 358,
+      "desc": "<p>Cambia il colore degli occhi. Può essere attivato/disattivato a piacimento. </p>"
+    },
+    {
+      "name": "Videocamera da Spalla",
+      "base": "core_cyberware/Shoulder Cam",
+      "page": 366,
+      "desc": "<p>Una fotocamera occultabile nella spalla. Può collegarsi con un Agent o un Chip di Memoria. </p>"
+    },
+    {
+      "name": "Piede Pattino",
+      "base": "core_cyberware/Skate Foot",
+      "page": 366,
+      "desc": "<p>Rollerblade nel piede. Incrementa di 6m la velocità in Corsa. Occultabile. Deve essere accoppiato.</p>"
+    },
+    {
+      "name": "Chip Abilità",
+      "base": "core_cyberware/Skill Chip",
+      "page": 360,
+      "desc": "<p>Chipware. Fornisce un valore di 3 ad un'abilità specifica mentre è installata (a meno che l'abilità non sia già 3+). </p>"
+    },
+    {
+      "name": "Skin Weave (Cyberware)",
+      "base": "core_cyberware/Skin Weave",
+      "page": 364,
+      "desc": "<p>Impianto Esterno*. PA 7 su testa e corpo. Non cumulativo con le armature indossate. Subisce ablazione. Recupera 1 PA ogni giorno di riposo.</p>\n<p><em>* L'armatura Cyberware non funziona come armatura, aggiungere l' oggetto \"Skin Weave\" alla scheda personaggio per segnarlo.</em></p>"
+    },
+    {
+      "name": "Orologio Dermale",
+      "base": "core_cyberware/Skinwatch",
+      "page": 359,
+      "desc": "<p>Un orologio LED nella tua pelle.</p>"
+    },
+    {
+      "name": "Rasoio Monofilare",
+      "base": "core_cyberware/Slice 'N Dice",
+      "page": 366,
+      "desc": "<p>Frusta monomolecolare inserita nel pollice. Arma da Mischia Media, occultabile senza alcuna Prova. Quando in uso la mano non può impugnare nulla. </p>"
+    },
+    {
+      "name": "Piede Standard",
+      "base": "core_cyberware/Standard Foot",
+      "page": 366,
+      "desc": "<p>Sembra un piede normale per la maggior parte. </p>"
+    },
+    {
+      "name": "Mano Standard",
+      "base": "core_cyberware/Standard Hand",
+      "page": 364,
+      "desc": "<p>Sembra una mano normale per la maggior parte. </p>"
+    },
+    {
+      "name": "Armatura Subdermale (Cyberware)",
+      "base": "core_cyberware/Subdermal Armor",
+      "page": 364,
+      "desc": "<p>Impianto Esterno*. PA 11 su testa e corpo. Non cumulativo con le armature indossate. Subisce ablazione. Recupera 1 PA ogni giorno di riposo.</p>\n<p><em>* L'armatura Cyberware non funziona come armatura, aggiungere l' oggetto \"Skin Weave\" alla scheda personaggio per segnarlo.</em></p>"
+    },
+    {
+      "name": "Presa Sottocutanea",
+      "base": "core_cyberware/Subdermal Grip",
+      "page": 366,
+      "desc": "<p>Placcatura palmare sottocutanea che consente di utilizzare Smartguns. Richiede un Collegamento Neurale. </p>"
+    },
+    {
+      "name": "Tasca Subdermale",
+      "base": "core_cyberware/Subdermal Pocket",
+      "page": 364,
+      "desc": "<p>Tasca sottopelle da 5x10 cm con zip in RealSkinn. Contenuto occultabile senza bisogno di Prove.</p>"
+    },
+    {
+      "name": "Copertura Superchrome® (Cyberbraccio)",
+      "base": "core_cyberware/Superchrome® Covering (Cyber Arm)",
+      "page": 367,
+      "desc": "Rivestimento metallico per il cyberbraccio. +2 a Guardaroba e Stile. Gli effetti di più coperture Superchrome® non si sommano: con più di una installata vanno gestiti a mano nella scheda Effetti.",
+      "keepEffects": true
+    },
+    {
+      "name": "Copertura Superchrome® (Cybergamba)",
+      "base": "core_cyberware/Superchrome® Covering (Cyber Leg)",
+      "page": 367,
+      "desc": "Rivestimento metallico per la cybergamba. +2 a Guardaroba e Stile. Gli effetti di più coperture Superchrome® non si sommano: con più di una installata vanno gestiti a mano nella scheda Effetti.",
+      "keepEffects": true
+    },
+    {
+      "name": "Amplificatore Tattile",
+      "base": "core_cyberware/Tactile Boost",
+      "page": 360,
+      "desc": "<p>Chipware. Puoi rilevare il movimento fino a 20m attraverso le superfici. Mentre viene usata come rilevatore, la mano non può compiere altre azioni.</p>"
+    },
+    {
+      "name": "Piede Artigliato",
+      "base": "core_cyberware/Talon Foot",
+      "page": 367,
+      "desc": "<p>Una lama retrattile nel tuo piede, Arma da mischia leggera occultabile senza alcuna Prova. </p>"
+    },
+    {
+      "name": "Mirino",
+      "base": "core_cyberware/Targeting Scope",
+      "page": 361,
+      "desc": "<p>Fornisce un +1 ai colpi mirati.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Tecnocapelli",
+      "base": "core_cyberware/Techhair",
+      "page": 359,
+      "desc": "<p>Capelli artificiali luminescenti, sensibili a temperatura o cambiamenti ormonali. Chi ha anche la Chimipelle somma +2 a Cura della Persona (non cumulativo).</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Tecnoscanner (Cyberware)",
+      "base": "core_cyberware/Techscanner",
+      "page": 366,
+      "desc": "<p>Analizza diversi tipi di macchinari e dispositivi elettronici, assiste in riparazioni e in altri lavori. Fornisce un bonus +2 per più controlli di abilità come Cybertecnologia, Elettronica e Sicurezza, Tecnologia degli Aeromobili, Tecnologia dei Veicoli Terrestri, Tecnologia delle Armi, Tecnologia delle Imbarcazioni e Tecnologia di Base. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "TeleOttica",
+      "base": "core_cyberware/TeleOptics",
+      "page": 361,
+      "desc": "<p>Telescopio nel tuo occhio in grado di vedere dettagli fino a 800m. Aggiunge +1 alle Prove d’Attacco per Colpi Singoli e Colpi Mirati contro bersagli a oltre 51m di distanza. Non cumulativo.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Mano Attrezzo",
+      "base": "core_cyberware/Tool Hand",
+      "page": 366,
+      "desc": "<p>Ogni dito in mano ha uno strumento diverso come cacciavite, trapano, ecc...  Ottimo Tecnoattrezzo!</p>"
+    },
+    {
+      "name": "Filtro Antitossina",
+      "base": "core_cyberware/Toxin Binders",
+      "page": 363,
+      "desc": "<p>Fornisce +2 a Resistere a Tortura/Droghe. Installazioni multiple senza effetti.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Zanne Vampiriche",
+      "base": "core_cyberware/Vampyres",
+      "page": 363,
+      "desc": "<p>Zanne installate in bocca. Arma da Mischia Leggera di Alta Qualità, occultabile senza bisogno di Prove. Una Fiala di Veleno o Biotossina (venduta separatamente, pag. 353), può essere celata in uno scomparto nel palato. Il contenuto viene applicato alle Zanne in silenzio e senza bisogno di Azioni. L’effetto dura 30 minuti ed esurisce l’intera fiala. L’installazione delle Zanne modifica tutta la bocca, rendendo impossibile avvelenarsi da soli mentre si mangia una bistecca o si fallisce una Prova </p>"
+    },
+    {
+      "name": "Virtuality",
+      "base": "core_cyberware/Virtuality",
+      "page": 361,
+      "desc": "<p>Proietta il cyberspazio in sovrimpressione nel campo visivo dell’utente. Deve essere accoppiato. </p>"
+    },
+    {
+      "name": "Analizzatore di Stress",
+      "base": "core_cyberware/Voice Stress Analyzer",
+      "page": 362,
+      "desc": "<p>Fornisce +2 a controlli di Prove di Sensibilità e Interrogatorio. Puoi attivare la speciale funzione macchina della verità.\nPer 1 minuto, il GM effettuerà in segreto le Prove di Sensibilità e Interrogatorio, segnalando quando qualcuno mente. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Piede Palmato",
+      "base": "core_cyberware/Web Foot",
+      "page": 367,
+      "desc": "<p>Membrane tra le dita dei piedi ti permette di nuotare senza penalità. Deve essere accoppiato. </p>"
+    },
+    {
+      "name": "Wolvers",
+      "base": "core_cyberware/Wolvers",
+      "page": 366,
+      "desc": "<p>Artigli in carbonio laminato che ritraggono dalle tue nocche che è un'Arma da Mischia Pesante. Può essere nascosto. Quando si usa non si può impugnare nulla.</p>"
+    },
+    {
+      "name": "Antibiotico",
+      "base": "core_drugs/Antibiotic",
+      "page": 150,
+      "desc": "<p>Se un bersaglio ha iniziato il processo di guarigione naturale iniettandole l'Antibiotico, li farà guarire altri 2 Punti Ferita al giorno per una settimana. Questo effetto non si accumula.</p>"
+    },
+    {
+      "name": "Black Lace",
+      "base": "core_drugs/Black Lace",
+      "page": 357,
+      "desc": "<p><strong>Effetto Primario</strong></p>\n<p>La Dose dura 24 Ore.</p>\n<ul>\n<li>Il Personaggio perde 2d6 Umanità quando la assume, che recupera se resiste all’Ef- fetto Secondario.</li>\n<li>Per la durata dell’Effetto Primario, il Personaggio ignora le conseguenze della Soglia Ferito Gravemente.</li>\n</ul>\n<p><br><strong>Effetto Secondario (VD 17)</strong></p>\n<p>Quando la dose svanisce, il personaggio tira VOL + Resistere a Torture/Droghe + 1d10 contro il VD dell'effetto secondario.</p>\n<ul>\n<li>L’umanitàpersaacausadell’EffettoPrimario non viene recuperata.</li>\n<li>A meno che non si verifichi l'effetto primario, RIF -2</li>\n</ul>",
+      "keepEffects": true
+    },
+    {
+      "name": "Blue Glass",
+      "base": "core_drugs/Blue Glass",
+      "page": 357,
+      "desc": "<p><strong>Effetto Primario</strong></p>\n<p>La Dose dura 4 Ore.</p>\n<ul>\n<li>Per la durata dell’Effetto Primario, il GM comunicherà al Personaggio quando sta “fla- shando”, ossia sperimentando brevi ma potenti allucinazioni dai colori vorticosi e vibranti. Quando ciò accade si perde la capacità di effettuare un’Azione nel proprio Turno.</li>\n</ul>\n<p><strong>Effetto Secondario (VD 15)</strong></p>\n<ul>\n<li>Finché resta dipendente, il GM comunicherà al Personaggio quando sta “flashando”, ossia sperimentando brevi ma potenti allucinazioni dai colori vorticosi e vibranti. Quando ciò accade si perde la capacità di effettuare un’Azione nel proprio Turno.</li>\n</ul>"
+    },
+    {
+      "name": "Boost",
+      "base": "core_drugs/Boost",
+      "page": 357,
+      "desc": "<p><strong>Effetto Primario</strong></p>\n<p>Dura 24 ore.</p>\n<ul>\n<li>Il personaggio ottiene INT + 2 per la durata dell'effetto</li>\n</ul>\n<p><strong>Effetto Secondario (VD 17)</strong></p>\n<ul>\n<li>INT -2</li>\n</ul>",
+      "keepEffects": true
+    },
+    {
+      "name": "Rapidetox",
+      "base": "core_drugs/Rapidetox",
+      "page": 150,
+      "desc": "<p>Iniettando un paziente con Rapidetox eliminerà tutti gli effetti di qualsiasi droga, veleni o intossicanti attualmente in corso.</p>"
+    },
+    {
+      "name": "Smash",
+      "base": "core_drugs/Smash",
+      "page": 357,
+      "desc": "<p><strong>Effetto Primario</strong></p>\n<p>Dura 4 ore.</p>\n<ul>\n<li>Il personaggio si sente felice e soddisfatto</li>\n<li>+2 a Danzare / Contorsionismo / Conversazione / Persuasione / Recitare / Sensibilità</li>\n</ul>\n<p><strong>Effetto Secondario (VD 15)</strong></p>\n<ul>\n<li>-2 a Danzare / Contorsionismo / Conversazione / Persuasione / Recitare / Sensibilità</li>\n<li>Ognitanto, ilGMcomunicheràalGiocatore che ha voglia di altro Smash e questi dovrebbe fare del proprio meglio per inter- pretare tale desiderio.</li>\n</ul>",
+      "keepEffects": true
+    },
+    {
+      "name": "Speedheal",
+      "base": "core_drugs/Speedheal",
+      "page": 150,
+      "desc": "<p>Un paziente che non sia Morente recupera subito un numero di Punti Ferita pari alla somma di FIS+VOL. Si può\nricevere una sola dose al giorno.</p>"
+    },
+    {
+      "name": "Stim",
+      "base": "core_drugs/Stim",
+      "page": 150,
+      "desc": "<p>Per un’ora, il paziente ignora le penalità dello Soglia Ferito Gravemente. Si può riceve una sola dose al giorno.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Surge",
+      "base": "core_drugs/Surge",
+      "page": 150,
+      "desc": "<p>Il paziente può agire senza penalità per la mancanza di sonno per un giorno. Si può riceverne una sola dose\na settimana.</p>"
+    },
+    {
+      "name": "Synthcoke",
+      "base": "core_drugs/Synthcoke",
+      "page": 357,
+      "desc": "<p><strong>Effetto Primario</strong></p>\n<p>Dura 4 ore.</p>\n<ul>\n<li>+1 RIF per la durata.</li>\n<li>Il personaggio può avere attacchi di paranoia.</li>\n</ul>\n<p><strong>Effetto Secondario (VD 17)</strong></p>\n<ul>\n<li>-2 RIF a meno che non sia sotto l'effetto primario.</li>\n<li>Ognitanto, ilGMcomunicheràalGiocatore che ha voglia di altra Synthcoke e questi dovrebbe fare del proprio meglio per inter- pretare tale desiderio.</li>\n</ul>",
+      "keepEffects": true
+    },
+    {
+      "name": "Agent",
+      "base": "core_gear/Agent",
+      "page": 352,
+      "desc": "<p>AI Smartphone. +2 a Archivistica e +2 a Guardaroba e Stile in certe situazioni.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Aerodermica",
+      "base": "core_gear/Airhypo",
+      "page": 352,
+      "desc": "<p>Siringa ipodermica ad aria compressa.</p>"
+    },
+    {
+      "name": "Respiratore Anti-Smog",
+      "base": "core_gear/Anti-Smog Breathing Mask",
+      "page": 352,
+      "desc": "<p>Filtro delle tossine trasportate dall'aria.</p>"
+    },
+    {
+      "name": "Registratore Audio",
+      "base": "core_gear/Audio Recorder",
+      "page": 352,
+      "desc": "<p>Registra 24h di audio su un chip di memoria.</p>"
+    },
+    {
+      "name": "Protezione Auricolare Autolivellante",
+      "base": "core_gear/Auto Level Dampening Ear Protectors",
+      "page": 352,
+      "desc": "<p>L'utente è immune ai suoni rumorosi.</p>"
+    },
+    {
+      "name": "Guanto da Battaglia",
+      "base": "core_gear/Battleglove",
+      "page": 347,
+      "desc": "<p>Un guanto pesante esotico, che copre la mano e l'avambraccio. Fornisce 3 slot di opzione da Cyberbraccio o Cyberarto. (Vedi pg. 347)</p>"
+    },
+    {
+      "name": "Binocolo",
+      "base": "core_gear/Binoculars",
+      "page": 352,
+      "desc": "<p>Utile per bersagli lontani. Ingrandimento: x2 o x3.</p>"
+    },
+    {
+      "name": "Visore Braindance",
+      "base": "core_gear/Braindance Viewer",
+      "page": 352,
+      "desc": "<p>Dispositivo di visualizzazione Braindance.</p>"
+    },
+    {
+      "name": "Rilevatore di Cimici",
+      "base": "core_gear/Bug Detector",
+      "page": 352,
+      "desc": "<p>Rileva dispositivi di ascolto. Raggio 2m.</p>"
+    },
+    {
+      "name": "Borsone",
+      "base": "core_gear/Carryall",
+      "page": 352,
+      "desc": "<p>Borsa o zaino.</p>"
+    },
+    {
+      "name": "Analizzatore Chimico",
+      "base": "core_gear/Chemical Analyzer",
+      "page": 352,
+      "desc": "<p>Determinare la composizione chimica usando un campione.</p>"
+    },
+    {
+      "name": "Computer",
+      "base": "core_gear/Computer",
+      "page": 352,
+      "desc": "<p>Desktop o portatile.</p>"
+    },
+    {
+      "name": "Criopompa",
+      "base": "core_gear/Cryopump",
+      "page": 353,
+      "desc": "<p>Questo dispositivo, grande come una valigetta, contiene una sacca per cadaveri e una potente pompa che con un'Azione riempie con un composto super-refrigerante, ponendo la persona in stasi. </p>"
+    },
+    {
+      "name": "Crioserbatoio",
+      "base": "core_gear/Cryotank",
+      "page": 353,
+      "desc": "<p>Contenitore che può contenere un essere umano di dimensioni adulte, guarisce le lesioni più velocemente del normale e può mantenere il paziente in stasi quasi all'infinito. </p>"
+    },
+    {
+      "name": "Cyberdeck",
+      "base": "core_gear/Cyberdeck",
+      "page": 353,
+      "desc": "<p>Piattaforma Netrunner. 7 slot.</p>"
+    },
+    {
+      "name": "Cyberdeck (Alta Qualità)",
+      "base": "core_gear/Cyberdeck (Excellent)",
+      "page": 353,
+      "desc": "<p>Piattaforma modulare per Netrunner. 9 slot.</p>"
+    },
+    {
+      "name": "Cyberdeck (Bassa Qualità)",
+      "base": "core_gear/Cyberdeck (Poor)",
+      "page": 353,
+      "desc": "<p>Piattaforma modulare per Netrunner. 5 slot.</p>"
+    },
+    {
+      "name": "Cellulare Usa-e-Getta",
+      "base": "core_gear/Disposable Cell Phone",
+      "page": 353,
+      "desc": "<p>Solo chiamate vocali.</p>"
+    },
+    {
+      "name": "Sintetizzatore di Percussioni",
+      "base": "core_gear/Drum Synthesizer",
+      "page": 353,
+      "desc": "<p>Percussioni elettroniche. Richiede una qualche forma di amplificazione.</p>"
+    },
+    {
+      "name": "Nastro Isolante",
+      "base": "core_gear/Duct Tape",
+      "page": 353,
+      "desc": "<p>Usalo per nastrare roba ed essendo in vari colori e fosforescente, usato per segnalazioni, tunnel, casse, ecc...</p>"
+    },
+    {
+      "name": "Chitarra Elettrica/Altro Strumento",
+      "base": "core_gear/Electric Guitar/Other Instrument",
+      "page": 353,
+      "desc": "<p>Strumento musicale. Gli strumenti elettrici richiedono un amplificatore.</p>"
+    },
+    {
+      "name": "Torcia Elettrica",
+      "base": "core_gear/Flashlight",
+      "page": 353,
+      "desc": "<p>10 ore di luce su una singola carica. Cono di luce di 100m.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Barretta Alimentare",
+      "base": "core_gear/Food Stick",
+      "page": 353,
+      "desc": "<p>Barra di granaglie secche che sostituisce un pasto.</p>"
+    },
+    {
+      "name": "Vernice Fosforescente",
+      "base": "core_gear/Glow Paint",
+      "page": 353,
+      "desc": "<p>Vernice ad effetto luminoso in bombolette spray, usata per marcare luoghi importanti o per fare arte</p>"
+    },
+    {
+      "name": "Torcia Chimica",
+      "base": "core_gear/Glow Stick",
+      "page": 353,
+      "desc": "<p>Barra luminescente che illumina un'area 4x4m per 10 ore. Monouso.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Pistola con Rampino",
+      "base": "core_gear/Grapple Gun",
+      "page": 353,
+      "desc": "<p>Scaglia un rampino a reazione che si aggancia su qualsiasi copertura spessa entro il raggio di 30m. Non utilizzabile come arma.</p>"
+    },
+    {
+      "name": "Manette",
+      "base": "core_gear/Handcuffs",
+      "page": 353,
+      "desc": "<p>FIS>10 può romperle facilmente.</p>"
+    },
+    {
+      "name": "Localizzatore",
+      "base": "core_gear/Homing Tracer",
+      "page": 354,
+      "desc": "<p>Raggio: 1,6km.</p>"
+    },
+    {
+      "name": "Letto Gonfiabile e Sacco a Pelo",
+      "base": "core_gear/Inflatable Bed & Sleep-bag",
+      "page": 354,
+      "desc": "<p>Un materassino autogonfiabile con un sottile sacco a pelo. Si può ridurre a un pacchetto da 15×15cm.</p>"
+    },
+    {
+      "name": "Pacchetto di Kibble",
+      "base": "core_gear/Kibble Pack",
+      "page": 354,
+      "desc": "<p>Un pasto di cibo secco.</p>"
+    },
+    {
+      "name": "Telaio Lineare ∑ (Sigma)",
+      "base": "core_gear/Linear Frame ∑ (Sigma)",
+      "page": 351,
+      "desc": "<p>Esoscheletro. Richiede 1 connettore di interfaccia. Aumenta il FIS a 12 mentre è collegato. Nessuna modifica ai tuoi PF o TS Morte. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare β (Beta)",
+      "base": "core_gear/Linear Frame β (Beta)",
+      "page": 351,
+      "desc": "<p>Esoscheletro. Richiede 2 connettori di interfaccia. Aumenta il FIS a 14 mentre è collegato. Nessuna modifica ai tuoi PF o TS Morte. </p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Set di Grimaldelli",
+      "base": "core_gear/Lock Picking Set",
+      "page": 354,
+      "desc": "<p>Necessario per scassinare serrature meccaniche.</p>"
+    },
+    {
+      "name": "Medscanner",
+      "base": "core_gear/Medscanner",
+      "page": 354,
+      "desc": "<p>alle Abilità Paramedico e Pronto Soccorso. Il bonus non è cumulativo.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Borsa da Meditech",
+      "base": "core_gear/Medtech Bag",
+      "page": 354,
+      "desc": "<p>Apparecchiature mediche salvavita.</p>"
+    },
+    {
+      "name": "Chip di memoria",
+      "base": "core_gear/Memory Chip",
+      "page": 354,
+      "desc": "<p>Archiviazione dati.</p>"
+    },
+    {
+      "name": "Razione Militare",
+      "base": "core_gear/MRE",
+      "page": 354,
+      "desc": "<p>Pasto portatile autoriscaldante. Aggiungere acqua ed è pronto in 2 minuti.</p>"
+    },
+    {
+      "name": "CarePak Personale",
+      "base": "core_gear/Personal CarePak",
+      "page": 354,
+      "desc": "<p>Spazzolino ecc.</p>"
+    },
+    {
+      "name": "Amplificatore Tascabile",
+      "base": "core_gear/Pocket Amplifier",
+      "page": 354,
+      "desc": "<p>Ricaricabile, grande quanto un portatile, udibile fino a 100m. Durata batterie: 6 ore. Supporta due strumenti.</p>"
+    },
+    {
+      "name": "Rivelatore Radar",
+      "base": "core_gear/Radar Detector",
+      "page": 354,
+      "desc": "<p>Rileva il segnale radar. Raggio: 100m</p>"
+    },
+    {
+      "name": "Tuta Antiradiazioni",
+      "base": "core_gear/Radiation Suit",
+      "page": 354,
+      "desc": "<p>Protegge chi lo indossa dalle radiazioni.</p>"
+    },
+    {
+      "name": "Comunicatore Radio",
+      "base": "core_gear/Radio Communicator",
+      "page": 354,
+      "desc": "<p>Raggio: 1,6km. Auricolare.</p>"
+    },
+    {
+      "name": "Radio/Lettore Musicale",
+      "base": "core_gear/Radio Scanner/Music Player",
+      "page": 354,
+      "desc": "<p>Ricevi trasmissioni radio entro un raggio di 1,6 km.</p>"
+    },
+    {
+      "name": "Bengala",
+      "base": "core_gear/Road Flare",
+      "page": 354,
+      "desc": "<p>Area: 100x100m. Durata: 1 ora.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Corda (60m)",
+      "base": "core_gear/Rope (60m/yd)",
+      "page": 354,
+      "desc": "<p>Nylon.</p>"
+    },
+    {
+      "name": "Codificatore/Decodificatore",
+      "base": "core_gear/Scrambler/Descrambler",
+      "page": 354,
+      "desc": "<p>Codificatore/Decodificatore</p>"
+    },
+    {
+      "name": "Occhiali Intelligenti",
+      "base": "core_gear/Smart Glasses",
+      "page": 354,
+      "desc": "<p>Visore che include due Slot Opzioni da Cyberocchio.</p>"
+    },
+    {
+      "name": "Borsa da Tecnico",
+      "base": "core_gear/Tech Bag",
+      "page": 354,
+      "desc": "<p>Una piccola cassetta degli attrezzi per riparazioni meccaniche ed elettroniche. Include un Tecnoattrezzo, parti elettriche, come cavi e crimpaggi, viti e dadi, moduli plug-in per riparazioni, torcia termica, due piccoli piedi di porco e un martello .</p>"
+    },
+    {
+      "name": "Tecnoscanner",
+      "base": "core_gear/Techscanner",
+      "page": 355,
+      "desc": "<p>+2 a più abilità basate su TEC.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Tecnoattrezzo",
+      "base": "core_gear/Techtool",
+      "page": 355,
+      "desc": "<p>Un attrezzo tutto in uno. Include un piccolo coltello da lavoro, pinze, cacciaviti di diverso tipo, lime e forbici in uno  strumento compatto e facile da trasportare.</p>"
+    },
+    {
+      "name": "Tenda ed Equipaggiamento da Campeggio",
+      "base": "core_gear/Tent and Camping Equipment",
+      "page": 355,
+      "desc": "<p>Tenda per una persona e una pentola autoriscaldante.</p>"
+    },
+    {
+      "name": "Tracciatore",
+      "base": "core_gear/Tracer Button",
+      "page": 354,
+      "desc": "<p>Può essere rintracciato fino a 1,6km di distanza con un Localizzatore.</p>"
+    },
+    {
+      "name": "Fiala di Biotossina",
+      "base": "core_gear/Vial of Biotoxin",
+      "page": 355,
+      "desc": "<p>Una fiala di biotossina può essere applicata su un’Arma da Mischia Leggera usando un’Azione. Per i 30 minuti seguenti, l’arma non infligge il normale danno, ma costringe chi viene colpito a effettuare una Prova di Resistere a Tortura/Droghe VD 15. Se fallisce, subisce 3d6 danni diretti ai PF. L’armatura non viene ablata, poiché non viene influenzata.</p>"
+    },
+    {
+      "name": "Fiala di Veleno",
+      "base": "core_gear/Vial of Poison",
+      "page": 355,
+      "desc": "<p>Una fiala di veleno può essere applicata su un’Arma da Mischia Leggera usando un’Azione. Per i 30 minuti seguenti, l’arma non infligge il normale danno, ma costringe chi viene colpito a effettuare una Prova di Resistere a Tortura/Droghe VD 13. Se fallisce, subisce 3d6 danni diretti ai PF. L’armatura non viene ablata, poiché non viene influenzata.</p>"
+    },
+    {
+      "name": "Videocamera",
+      "base": "core_gear/Video Camera",
+      "page": 355,
+      "desc": "<p>12hr per chip di memoria.</p>"
+    },
+    {
+      "name": "Visore Virtuality",
+      "base": "core_gear/Virtuality Goggles",
+      "page": 355,
+      "desc": "<p>Un visore che proietta il cyberspazio in sovrimpressione.</p>"
+    },
+    {
+      "name": "Armor",
+      "base": "core_programs/Armor",
+      "page": 369,
+      "desc": "<p>Riduce il danno cerebrale di 4 mentre è Rezzato. Solo 1 copia Rezzata alla volta. Ogni copia ha 1 uso per Netrun.</p>"
+    },
+    {
+      "name": "Banhammer",
+      "base": "core_programs/Banhammer",
+      "page": 369,
+      "desc": "<p>Infligge 3d6 REZ ai Programmi non-Black ICE o 2d6 REZ ai Black ICE. </p>"
+    },
+    {
+      "name": "DeckKRASH",
+      "base": "core_programs/DeckKRASH",
+      "page": 369,
+      "desc": "<p>Scollegamento forzato del Netrunner nemico dall'Architettura con tutti i danni inflitti dai Black ICE Rezzati che ha incontrato. </p>"
+    },
+    {
+      "name": "Eraser",
+      "base": "core_programs/Eraser",
+      "page": 368,
+      "desc": "<p>+2 a tutte le Prove di Cloak mentre è Rezzato.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Flak",
+      "base": "core_programs/Flak",
+      "page": 369,
+      "desc": "<p>Mentre è Rezzato gli attacchi non Black ICE contro di te sono ridotti a 0. Solo 1 copia può Rezzata alla volta. Ogni copia ha 1 uso per Netrun.</p>"
+    },
+    {
+      "name": "Hellbolt",
+      "base": "core_programs/Hellbolt",
+      "page": 369,
+      "desc": "<p>2d6 danni diretti al cervello del Netrunner. Il Cyberdeck prende fuoco se non isolato. </p>"
+    },
+    {
+      "name": "Nervescrub",
+      "base": "core_programs/Nervescrub",
+      "page": 369,
+      "desc": "<p>Abbassa RIF, INT e DES del Netrunner di 1d6 (min. 1) per 1 ora.</p>"
+    },
+    {
+      "name": "Poison Flatline",
+      "base": "core_programs/Poison Flatline",
+      "page": 370,
+      "desc": "<p>Distrugge un non Black ICE a caso sul cyberdeck di un nemico.</p>"
+    },
+    {
+      "name": "See Ya",
+      "base": "core_programs/See Ya",
+      "page": 368,
+      "desc": "<p>+2 a tutte le Prove di Mapper finché è Rezzato.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Scudo",
+      "base": "core_programs/Shield",
+      "page": 369,
+      "desc": "<p>Il primo attacco di danno cerebrale provocato da un programma non Black ICE è ridotto a 0. Solo 1 Copia per volta può essere Rezzata. Ogni Copia ha 1 uso per Netrun.</p>"
+    },
+    {
+      "name": "Speedy Gonzalvez",
+      "base": "core_programs/Speedy Gonzalvez",
+      "page": 368,
+      "desc": "<p>+2 Velocità finché è Rezzato.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Superglue",
+      "base": "core_programs/Superglue",
+      "page": 370,
+      "desc": "<p>Il netrunner non può progredire ulteriormente nell'Architettura o scollegarsi in modo sicuro per 1d6 Round. 1 uso per Copia nel Netrun. </p>"
+    },
+    {
+      "name": "Sword",
+      "base": "core_programs/Sword",
+      "page": 369,
+      "desc": "<p>Infligge 2d6 REZ ai Programmi non Black ICE o 3d6 REZ ai Black ICE.</p>"
+    },
+    {
+      "name": "Vrizzbolt",
+      "base": "core_programs/Vrizzbolt",
+      "page": 370,
+      "desc": "<p>1d6 danni diretti al cervello del Netrunner. Riduce di 1 il numero di Azioni NET che può fare\nnel suo Turno successivo (minimo 2). </p>"
+    },
+    {
+      "name": "Worm",
+      "base": "core_programs/Worm",
+      "page": 368,
+      "desc": "<p>+2 a tutte le Prove di Backdoor mentre è Rezzato.</p>",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Corazzato",
+      "base": "core_upgrades/Armored Chassis",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Porta la corazza del veicolo a PA 13; non riguarda i vetri."
+    },
+    {
+      "name": "Motore da AV-4",
+      "base": "core_upgrades/AV-4 Engine Upgrade",
+      "page": 164,
+      "desc": "Per tutti i veicoli terrestri. Aggiunge i propulsori di un aerodyne e permette di volare: in volo Velocità Narrativa 322 km/h e Velocità in Combattimento 40. In aria si guida con Pilotare Veicoli Aerei."
+    },
+    {
+      "name": "Unità di Backup",
+      "base": "core_upgrades/Backup Drive",
+      "page": 368,
+      "desc": "Salva i Programmi non Black ICE quando vengono distrutti; il Netrunner può reinstallarli con un'Azione nel mondo reale."
+    },
+    {
+      "name": "Baionetta",
+      "base": "core_upgrades/Bayonet",
+      "page": 343,
+      "desc": "Un'idea vecchia che funziona ancora: l'arma si può usare come Arma da Mischia Leggera. Con la baionetta montata l'arma non si può occultare sotto i vestiti."
+    },
+    {
+      "name": "Vetri Antiproiettile",
+      "base": "core_upgrades/Bulletproof Glass",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Tutti i vetri contano come copertura da 15 PF; preso una seconda volta, 30 PF. Ogni finestrino subisce danni separatamente."
+    },
+    {
+      "name": "Rostro",
+      "base": "core_upgrades/Combat Plow",
+      "page": 164,
+      "desc": "Per tutti i veicoli terrestri e marini, tranne moto e moto d'acqua. Speronando con il muso il veicolo non subisce danni e nessuno a bordo subisce la Ferita Critica Colpo di Frusta. Se nello stesso Turno si è usato il NOS si infliggono 2d6 danni da speronamento in più."
+    },
+    {
+      "name": "Centro Comunicazioni",
+      "base": "core_upgrades/Communications Center",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Console touchscreen che funziona da Agent, con un vano che contiene 6 Radiocomunicatori, 6 Codificatori/Decodificatori, un Radio Scanner/Lettore Musicale, un Localizzatore con 6 traccianti e un Registratore Audio."
+    },
+    {
+      "name": "Striscia Chiodata Estraibile",
+      "base": "core_upgrades/Deployable Spike Strip",
+      "page": 165,
+      "desc": "Per tutte le auto. Con un'Azione il conducente stende una striscia chiodata: i veicoli con pneumatici che lo seguono da vicino fanno una Prova di Guidare Veicoli Terrestri VD 17 o subiscono 4d6 danni come su un punto debole. Una striscia di ricambio costa 10 €$."
+    },
+    {
+      "name": "Blocco DNA",
+      "base": "core_upgrades/DNA Lock",
+      "page": 368,
+      "desc": "<p>Utilizza la biometria per bloccare il cyberdeck. Richiede una Prova di Elettronica e Sicurezza VD17 per usarlo senza chiave.&nbsp;</p>"
+    },
+    {
+      "name": "Caricatore a Tamburo (Fucile d'Assalto)",
+      "base": "core_upgrades/Drum Magazine (Assault Rifle)",
+      "page": 343,
+      "desc": "Porta il caricatore a 45 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Lanciagranate)",
+      "base": "core_upgrades/Drum Magazine (Grenade Launcher)",
+      "page": 343,
+      "desc": "Porta il caricatore a 6 granate."
+    },
+    {
+      "name": "Caricatore a Tamburo (Pistola Pesante)",
+      "base": "core_upgrades/Drum Magazine (Heavy Pistol)",
+      "page": 343,
+      "desc": "Porta il caricatore a 28 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Mitra Pesante)",
+      "base": "core_upgrades/Drum Magazine (Heavy SMG)",
+      "page": 343,
+      "desc": "Porta il caricatore a 60 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Pistola Media)",
+      "base": "core_upgrades/Drum Magazine (Medium Pistol)",
+      "page": 343,
+      "desc": "Porta il caricatore a 36 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Lanciarazzi)",
+      "base": "core_upgrades/Drum Magazine (Rocket Launcher)",
+      "page": 343,
+      "desc": "Porta il caricatore a 3 razzi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Shotgun)",
+      "base": "core_upgrades/Drum Magazine (Shotgun)",
+      "page": 343,
+      "desc": "Porta il caricatore a 16 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Mitra)",
+      "base": "core_upgrades/Drum Magazine (SMG)",
+      "page": 343,
+      "desc": "Porta il caricatore a 50 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Fucile di Precisione)",
+      "base": "core_upgrades/Drum Magazine (Sniper Rifle)",
+      "page": 343,
+      "desc": "Porta il caricatore a 12 colpi."
+    },
+    {
+      "name": "Caricatore a Tamburo (Pistola Molto Pesante)",
+      "base": "core_upgrades/Drum Magazine (Very Heavy Pistol)",
+      "page": 343,
+      "desc": "Porta il caricatore a 28 colpi."
+    },
+    {
+      "name": "Integrazione Migliorata dei Connettori di Interfaccia",
+      "base": "core_upgrades/Enhanced Interface Plug Integration",
+      "page": 165,
+      "desc": "Per tutte le moto. Guidando con i Connettori di Interfaccia, chi ha RIF 8 o più può schivare come a piedi quando lui, un passeggero o la moto sono attaccati; se schiva per un passeggero, quella diventa la sua difesa."
+    },
+    {
+      "name": "Caricatore Esteso (Fucile d'Assalto)",
+      "base": "core_upgrades/Extended Magazine (Assault Rifle)",
+      "page": 343,
+      "desc": "Porta il caricatore a 35 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Lanciagranate)",
+      "base": "core_upgrades/Extended Magazine (Grenade Launcher)",
+      "page": 343,
+      "desc": "Porta il caricatore a 4 granate."
+    },
+    {
+      "name": "Caricatore Esteso (Pistola Pesante)",
+      "base": "core_upgrades/Extended Magazine (Heavy Pistol)",
+      "page": 343,
+      "desc": "Porta il caricatore a 14 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Mitra Pesante)",
+      "base": "core_upgrades/Extended Magazine (Heavy SMG)",
+      "page": 343,
+      "desc": "Porta il caricatore a 50 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Pistola Media)",
+      "base": "core_upgrades/Extended Magazine (Medium Pistol)",
+      "page": 343,
+      "desc": "Porta il caricatore a 18 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Lanciarazzi)",
+      "base": "core_upgrades/Extended Magazine (Rocket Launcher)",
+      "page": 343,
+      "desc": "Porta il caricatore a 2 razzi."
+    },
+    {
+      "name": "Caricatore Esteso (Shotgun)",
+      "base": "core_upgrades/Extended Magazine (Shotgun)",
+      "page": 343,
+      "desc": "Porta il caricatore a 8 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Mitra)",
+      "base": "core_upgrades/Extended Magazine (SMG)",
+      "page": 343,
+      "desc": "Porta il caricatore a 40 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Fucile di Precisione)",
+      "base": "core_upgrades/Extended Magazine (Sniper Rifle)",
+      "page": 343,
+      "desc": "Porta il caricatore a 8 colpi."
+    },
+    {
+      "name": "Caricatore Esteso (Pistola Molto Pesante)",
+      "base": "core_upgrades/Extended Magazine (Very Heavy Pistol)",
+      "page": 343,
+      "desc": "Porta il caricatore a 14 colpi."
+    },
+    {
+      "name": "Lanciagranate Sottocanna",
+      "base": "core_upgrades/Grenade Launcher Underbarrel",
+      "page": 343,
+      "desc": "Funziona come un Lanciagranate standard con caricatore da 1. Si usa a due mani e occupa 2 slot per accessori; montato, l'arma non si può occultare sotto i vestiti. Eredita i modificatori dell'arma su cui è montato, come altri accessori e qualità."
+    },
+    {
+      "name": "Circuiti Rinforzati",
+      "base": "core_upgrades/Hardened Circuitry",
+      "page": 368,
+      "desc": "<p>Cyberdeck non può essere disabilitato o distrutto dagli effetti EMP, Microonde o Programmi Black ICE.&nbsp;</p>"
+    },
+    {
+      "name": "Telaio Pesante",
+      "base": "core_upgrades/Heavy Chassis",
+      "page": 164,
+      "desc": "Per tutti i veicoli tranne moto, moto d'acqua e girocotteri. +20 PS al veicolo (non ai vetri) e capacità di traino fino a 10 tonnellate."
+    },
+    {
+      "name": "Alloggio",
+      "base": "core_upgrades/Housing Capacity",
+      "page": 165,
+      "desc": "Per Aerozep, AV-4, Cabinati, Auto e Yacht. Su un'auto o un AV-4 aggiunge una zona notte con un letto, bagno con doccia e un cucinino; su Cabinato, Yacht o Aerozep aggiunge una stanza."
+    },
+    {
+      "name": "Hovercraft",
+      "base": "core_upgrades/Hover Upgrade",
+      "page": 164,
+      "desc": "Per tutti i veicoli terrestri. Aggiunge ventole che permettono di attraversare l'acqua a 24 km/h di Velocità Narrativa e 10 di Velocità in Combattimento."
+    },
+    {
+      "name": "Mirino a Infrarossi",
+      "base": "core_upgrades/Infrared Nightvision Scope",
+      "page": 343,
+      "desc": "<p>Riduce a 0 le penalità per colpire un bersaglio occultato da oscurità, fumo, nebbia, ecc. Usando questo mirino è possibile distinguere la carne (calda) dal metallo (freddo).</p>"
+    },
+    {
+      "name": "Cavi Isolati",
+      "base": "core_upgrades/Insulated Wiring",
+      "page": 368,
+      "desc": "<p>Un Cyberdeck con Cavi Isolati non può prendere fuoco né incendiare i vestiti a causa dell’effetto di un Programma.&nbsp;</p>"
+    },
+    {
+      "name": "Barriera KRASH",
+      "base": "core_upgrades/KRASH Barrier",
+      "page": 368,
+      "desc": "Il Cyberdeck è immune agli effetti che costringono il Netrunner a Scollegarsi, in modo sicuro o no."
+    },
+    {
+      "name": "NOS",
+      "base": "core_upgrades/NOS",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Una bombola di protossido d'azoto: guidando si può usare l'Azione per un Movimento in più. Installabile più volte; ogni bombola si usa una volta al giorno."
+    },
+    {
+      "name": "Lanciafiamme di Bordo",
+      "base": "core_upgrades/Onboard Flamethrower",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Lanciafiamme montato davanti, di lato o dietro; il conducente spara con un'Azione. Non si ricarica guidando e non accetta accessori. Installabile più volte."
+    },
+    {
+      "name": "Mitragliatrice di Bordo",
+      "base": "core_upgrades/Onboard Machine Gun",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Fucile d'Assalto da 30 colpi solo a Fuoco Automatico, montato davanti; il conducente spara con un'Azione. Non si ricarica guidando e non accetta accessori. Installabile più volte."
+    },
+    {
+      "name": "Arma da Mischia di Bordo",
+      "base": "core_upgrades/Onboard Melee Weapon",
+      "page": 164,
+      "desc": "Per tutti i veicoli terrestri e marini. Arma da Mischia Molto Pesante montata davanti, di lato o dietro; il conducente attacca con un'Azione. Non si può smontare. Installabile più volte."
+    },
+    {
+      "name": "Lanciarazzi di Bordo",
+      "base": "core_upgrades/Onboard Rocket Pod",
+      "page": 164,
+      "desc": "Per tutti i veicoli tranne moto, moto d'acqua e girocotteri. Lanciarazzi con tamburo da tre razzi montato davanti; il conducente spara con un'Azione. Non si ricarica guidando e non accetta accessori. Installabile più volte."
+    },
+    {
+      "name": "Portata Migliorata",
+      "base": "core_upgrades/Range Upgrade",
+      "page": 368,
+      "desc": "<p>Cyberdeck può connettersi ai punti di accesso entro un raggio di 8m (invece di 6m).</p>"
+    },
+    {
+      "name": "Sedili Aggiuntivi",
+      "base": "core_upgrades/Seating Upgrade",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Due posti in più, anche come sidecar esterno o come sedili eiettabili con paracadute. Installabile più volte, tranne su moto, moto d'acqua e girocotteri."
+    },
+    {
+      "name": "Sicurezza Migliorata",
+      "base": "core_upgrades/Security Upgrade",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Serrature a DNA: si aprono con i dati biometrici giusti o con Elettronica e Sicurezza VD 17; chi fallisce subisce danni come da un Manganello Elettrico. Da fermo il veicolo è mimetizzato: notarlo richiede Percezione VD 17."
+    },
+    {
+      "name": "Shotgun Sottocanna",
+      "base": "core_upgrades/Shotgun Underbarrel",
+      "page": 343,
+      "desc": "Funziona come uno Shotgun standard con caricatore da 2. Si usa a due mani e occupa 2 slot per accessori; montato, l'arma non si può occultare sotto i vestiti. Eredita i modificatori dell'arma su cui è montato, come altri accessori e qualità."
+    },
+    {
+      "name": "Collegamento Smartgun",
+      "base": "core_upgrades/Smartgun Link",
+      "page": 344,
+      "desc": "<p>Trasforma l'arma in una \"Smartgun\". Fai riferimento a tutte le regole specificate su pg. 344 prima di usare.&nbsp;</p>"
+    },
+    {
+      "name": "Upgrade da Contrabbandiere",
+      "base": "core_upgrades/Smuggling Upgrade",
+      "page": 163,
+      "desc": "Per tutti i veicoli. Due Fondine Nascoste e un ampio scomparto segreto, che si scoprono con Nascondere/Trovare Oggetti VD 17. Installabile più volte, tranne su moto, moto d'acqua e girocotteri."
+    },
+    {
+      "name": "Mirino di Precisione",
+      "base": "core_upgrades/Sniping Scope",
+      "page": 344,
+      "desc": "Permette di vedere dettagli fino a 800 m. +1 ai Colpi Singoli e ai Colpi Mirati contro bersagli oltre 50 m."
+    },
+    {
+      "name": "Supporto per Arma Pesante",
+      "base": "core_upgrades/Vehicle Heavy Weapon Mount",
+      "page": 164,
+      "desc": "Per tutti i veicoli tranne moto, moto d'acqua e girocotteri. Uno dei sedili diventa un supporto girevole per qualsiasi arma a distanza a due mani; un passeggero spara e ricarica con un'Azione. L'arma si monta o smonta con un'Azione."
+    },
+    {
+      "name": "Aerozep",
+      "base": "core_vehicles/Aerozep",
+      "page": 191,
+      "desc": "<p>Un moderno dirigibile cargo. Richiede un minimo di due cabine personalizzate. </p>"
+    },
+    {
+      "name": "AV-4 Aerodyne Multiruolo",
+      "base": "core_vehicles/AV-4 Multipurpose Aerodyne",
+      "page": 191,
+      "desc": "<p>Un velivolo multiuso in grado di inserirsi rapidamente grazie a propulsori verticali. Utilizzato comunemente dai Trauma Team. </p>"
+    },
+    {
+      "name": "AV-9 Super-Aerodyne",
+      "base": "core_vehicles/AV-9 Super Aerodyne",
+      "page": 191,
+      "desc": "<p>Un AV piccolo ma altamente avanzato con posti limitati. Puoi viaggiare fino a 483 km/h. </p>"
+    },
+    {
+      "name": "Cabinato",
+      "base": "core_vehicles/Cabin Cruiser",
+      "page": 190,
+      "desc": "<p>Un motoscafo lussuoso molto veloce. Richiede un minimo di due per cabina per pochi personalizzata. </p>"
+    },
+    {
+      "name": "Utilitaria",
+      "base": "core_vehicles/Compact Groundcar",
+      "page": 190,
+      "desc": "<p>Una macchina normale alimentata da CHOOH2. Molto comune con alcune decine di produttori che offrono modelli simili. </p>"
+    },
+    {
+      "name": "Girocottero",
+      "base": "core_vehicles/Gyrocopter",
+      "page": 191,
+      "desc": "<p>Un piccolo elicottero a CHOOH2 popolare tra gli hobbisti. </p>"
+    },
+    {
+      "name": "Elicottero",
+      "base": "core_vehicles/Helicopter",
+      "page": 191,
+      "desc": "<p>Un elicottero a CHOOH2 con quattro posti capace di alte velocità e voli lunghi. </p>"
+    },
+    {
+      "name": "Auto Sportiva",
+      "base": "core_vehicles/High Performance Groundcar",
+      "page": 190,
+      "desc": "<p>Un'Auto sportiva a CHOOH2 creata per le prestazioni sportive. </p>"
+    },
+    {
+      "name": "Moto d'Acqua",
+      "base": "core_vehicles/Jetski",
+      "page": 190,
+      "desc": "<p>Una comune moto d'acqua alimentata a CHOOH2 che può ospitare due persone. </p>"
+    },
+    {
+      "name": "Motocicletta",
+      "base": "core_vehicles/Roadbike",
+      "page": 190,
+      "desc": "<p>Una moto comune a CHOOH2 avvistata durante il periodo del Rosso.</p>"
+    },
+    {
+      "name": "Motoscafo",
+      "base": "core_vehicles/Speedboat",
+      "page": 190,
+      "desc": "<p>Un veloce motoscafo a CHOOH2. </p>"
+    },
+    {
+      "name": "Superauto",
+      "base": "core_vehicles/Super Groundcar",
+      "page": 190,
+      "desc": "<p>Un'auto sportiva costosa ed esotica a CHOOH2. È capace di velocità molto elevate. </p>"
+    },
+    {
+      "name": "Supermoto",
+      "base": "core_vehicles/Superbike",
+      "page": 190,
+      "desc": "<p>Una versione migliorata di una moto, capace di velocità molto elevate. </p>"
+    },
+    {
+      "name": "Yacht",
+      "base": "core_vehicles/Yacht",
+      "page": 190,
+      "desc": "<p>Un motoscafo di lusso con ambienti per il divertimento e per i tuoi amici. Richiede un minimo di 4 per cabina. </p>"
+    },
+    {
+      "name": "Pistola Pneumatica",
+      "base": "core_weapons/Air Pistol",
+      "page": 347,
+      "desc": "<p>Una pistola media esotica. Spara pallini di plastica, di solito pieni di vernice innocua. Se caricato con acido è in grado di abilitare l'armatura di uno ad ogni colpo. Fare riferimento alla descrizione completa dell'articolo su pg. 348.</p>"
+    },
+    {
+      "name": "Fucile d'Assalto",
+      "base": "core_weapons/Assault Rifle",
+      "page": 341,
+      "desc": "<p>Un fucile di assalto di tipo standard. </p>"
+    },
+    {
+      "name": "Fucile D'Assalto (Eccellente)",
+      "base": "core_weapons/Assault Rifle (Excellent)",
+      "page": 341,
+      "desc": "<p>Un fucile d'assalto standard. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Fucile D'Assalto (Scarso)",
+      "base": "core_weapons/Assault Rifle (Poor)",
+      "page": 341,
+      "desc": "<p>Un fucile d'assalto standard. Se fai 1 sul tiro per colpire (Fallimento Critico) l'arma si inceppa e richiede di usare un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Mazza da Baseball",
+      "base": "core_weapons/Baseball Bat",
+      "page": 340,
+      "desc": "<p>Una mazza ben bilanciata. Arma preferita per i fans del Baseball. </p>"
+    },
+    {
+      "name": "Mazza da Baseball (Eccellente)",
+      "base": "core_weapons/Baseball Bat (Excellent)",
+      "page": 340,
+      "desc": "<p>Una mazza estremamente bilanciata. Un'arma preferita dei fans del Baseball. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Mazza da Baseball (Scarso)",
+      "base": "core_weapons/Baseball Bat (Poor)",
+      "page": 340,
+      "desc": "<p>Una mazza ben bilanciata. Arma preferita per gli ultras del Baseball. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Arco",
+      "base": "core_weapons/Bow",
+      "page": 341,
+      "desc": "Arco standard; si ricarica come parte dell'Azione di Attacco."
+    },
+    {
+      "name": "Arco (Eccellente)",
+      "base": "core_weapons/Bow (Excellent)",
+      "page": 341,
+      "desc": "Arco di Alta Qualità; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+    },
+    {
+      "name": "Arco (Scarso)",
+      "base": "core_weapons/Bow (Poor)",
+      "page": 341,
+      "desc": "Arco di Bassa Qualità; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Motosega",
+      "base": "core_weapons/Chainsaw",
+      "page": 340,
+      "desc": "<p>Una sega portatile ricaricabile a CHOOH2. Dura circa 2-3 ore con un serbatoio. </p>"
+    },
+    {
+      "name": "Motosega (Eccellente)",
+      "base": "core_weapons/Chainsaw (Excellent)",
+      "page": 340,
+      "desc": "<p>Una motosega portatile e ricaricabile a CHOOH2. Dura circa 2-3 ore con un pieno. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Motosega (Scarso)",
+      "base": "core_weapons/Chainsaw (Poor)",
+      "page": 340,
+      "desc": "<p>Una motosega a CHOOH2 portatile e ricaricabile. Dura circa 2-3 ore con un pieno. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Coltello da Combattimento",
+      "base": "core_weapons/Combat Knife",
+      "page": 340,
+      "desc": "<p>Un coltello adatto per le strade.</p>"
+    },
+    {
+      "name": "Coltello da Combattimento (Eccellente)",
+      "base": "core_weapons/Combat Knife (Excellent)",
+      "page": 340,
+      "desc": "<p>Un coltello adatto per la strada. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Coltello da Combattimento (Scarso)",
+      "base": "core_weapons/Combat Knife (Poor)",
+      "page": 340,
+      "desc": "<p>Un coltello da strada. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Arma d'Assalto Constitutional Arms Hurricane",
+      "base": "core_weapons/Constitutional Arms Hurricane Assault Weapon",
+      "page": 348,
+      "desc": "Shotgun Insolito con CF 2. Non può fare Colpi Mirati e richiede FIS 11 o più, salvo se montato su un supporto."
+    },
+    {
+      "name": "Balestra",
+      "base": "core_weapons/Crossbow",
+      "page": 341,
+      "desc": "Balestra standard; si ricarica come parte dell'Azione di Attacco."
+    },
+    {
+      "name": "Balestra (Eccellente)",
+      "base": "core_weapons/Crossbow (Excellent)",
+      "page": 341,
+      "desc": "Balestra di Alta Qualità; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+    },
+    {
+      "name": "Balestra (Scarso)",
+      "base": "core_weapons/Crossbow (Poor)",
+      "page": 341,
+      "desc": "Balestra di Bassa Qualità; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+    },
+    {
+      "name": "Piede di Porco",
+      "base": "core_weapons/Crowbar",
+      "page": 340,
+      "desc": "<p>Utile sia come strumento che come arma. Una barra di ferro con cunei divisi alle estremità. </p>"
+    },
+    {
+      "name": "Piede di Porco (Eccellente)",
+      "base": "core_weapons/Crowbar (Excellent)",
+      "page": 340,
+      "desc": "<p>Utile sia come strumento che come arma. Una barra di ferro con cunei divisi alle estremità. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Piede di Porco (Scarso)",
+      "base": "core_weapons/Crowbar (Poor)",
+      "page": 340,
+      "desc": "<p>Utile sia come strumento che come arma. Una barra di ferro con cunei divisi alle estremità. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Lanciadardi",
+      "base": "core_weapons/Dartgun",
+      "page": 348,
+      "desc": "<p>Una Pistola Insolita molto pesante. Fare riferimento alla descrizione completa dell'articolo su pg. 348.</p>"
+    },
+    {
+      "name": "Lanciafiamme",
+      "base": "core_weapons/Flamethrower",
+      "page": 348,
+      "desc": "<p>Uno Shotgun insolito che utilizza l'Abilità per le Armi Pesanti. Fare riferimento alla descrizione completa dell'oggetto su pg. 347.</p>"
+    },
+    {
+      "name": "Lanciagranate",
+      "base": "core_weapons/Grenade Launcher",
+      "page": 341,
+      "desc": "<p>Un lanciagranate ad alto impatto. È possibile utilizzare una varietà di granate. </p>"
+    },
+    {
+      "name": "Lanciagranate (Eccellente)",
+      "base": "core_weapons/Grenade Launcher (Excellent)",
+      "page": 341,
+      "desc": "<p>Un lanciagranate ad alto impatto. Con esso puoi usare una varietà di granate. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Lanciagranate (Scarso)",
+      "base": "core_weapons/Grenade Launcher (Poor)",
+      "page": 341,
+      "desc": "<p>Un lanciagranate ad alto impatto. È possibile utilizzare una varietà di granate. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Arma da Mischia Pesante",
+      "base": "core_weapons/Heavy Melee",
+      "page": 92,
+      "desc": "<p>Arma da Mischia Pesante Generica.</p>"
+    },
+    {
+      "name": "Arma da Mischia Pesante (Eccellente)",
+      "base": "core_weapons/Heavy Melee (Excellent)",
+      "page": 92,
+      "desc": "<p>Arma Generica da Mischia Pesante di qualità eccellente.</p>\n<p>Attacco +1.</p>"
+    },
+    {
+      "name": "Arma da Mischia Pesante (Scarsa)",
+      "base": "core_weapons/Heavy Melee (Poor)",
+      "page": 92,
+      "desc": "<p>Arma da mischia pesante generica di bassa qualità.</p>\n<p>In caso di Fallimento Critico (1 sulla Prova d’Attacco) l'arma subisce un malfunzionamento ed è necessaria un' Azione per sbloccarla.</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "name": "Pistola Pesante",
+      "base": "core_weapons/Heavy Pistol",
+      "page": 341,
+      "desc": "<p>Una pistola pesante occultabile. </p>"
+    },
+    {
+      "name": "Pistola Pesante (Eccellente)",
+      "base": "core_weapons/Heavy Pistol (Excellent)",
+      "page": 341,
+      "desc": "<p>Una pistola pesante occultabile. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Pistola Pesante (Scarso)",
+      "base": "core_weapons/Heavy Pistol (Poor)",
+      "page": 341,
+      "desc": "<p>Una Pistola Pesante occultabile. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede di usare un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Mitra Pesante",
+      "base": "core_weapons/Heavy SMG",
+      "page": 341,
+      "desc": "<p>Un Mitra Pesante. A causa delle sue dimensioni non può essere occultato. </p>"
+    },
+    {
+      "name": "Mitra Pesante (Eccellente)",
+      "base": "core_weapons/Heavy SMG (Excellent)",
+      "page": 341,
+      "desc": "<p>Un Mitra Pesante. A causa della sua dimensione non può essere nascosto. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Mitra Pesante (Scarso)",
+      "base": "core_weapons/Heavy SMG (Poor)",
+      "page": 341,
+      "desc": "<p>Un Mitra Pesante. A causa delle sue dimensioni non può essere occultato. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Pala di Elicottero",
+      "base": "core_weapons/Helicopter Blades",
+      "page": 340,
+      "desc": "<p>Preso da un derelitto, queste lame sono in grado di affettare cose molto facilmente. </p>"
+    },
+    {
+      "name": "Pala di Elicottero (Eccellente)",
+      "base": "core_weapons/Helicopter Blades (Excellent)",
+      "page": 340,
+      "desc": "<p>Preso dal derelitto di un elicottero, queste lame sono in grado di affettare facilmente la maggior parte delle cose. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Pala di Elicottero (Scarso)",
+      "base": "core_weapons/Helicopter Blades (Poor)",
+      "page": 340,
+      "desc": "<p>Preso dal derelitto di un elicottero, queste lame sono in grado di affettare la maggior parte delle cose molto facilmente. Se fai 1 su all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Kendachi Mono-Three",
+      "base": "core_weapons/Kendachi Mono-Three",
+      "page": 348,
+      "desc": "Arma da Mischia Molto Pesante Insolita, di Alta Qualità, a due mani: una katana high-tech che ignora qualsiasi armatura sotto PA 11."
+    },
+    {
+      "name": "Tubo di Piombo",
+      "base": "core_weapons/Lead Pipe",
+      "page": 340,
+      "desc": "<p>Un tubo, tipicamente in metallo o vetroresina. Può aver trasportato fluidi in passato. </p>"
+    },
+    {
+      "name": "Tubo di Piombo (Eccellente)",
+      "base": "core_weapons/Lead Pipe (Excellent)",
+      "page": 340,
+      "desc": "<p>Un tubo, tipicamente in metallo o vetroresina. Può aver trasportato fluidi in passato. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Tubo di Piombo (Scarso)",
+      "base": "core_weapons/Lead Pipe (Poor)",
+      "page": 340,
+      "desc": "<p>Un tubo tipicamente in metallo o vetroresina. Può aver trasportato fluidi. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un' azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Arma da Mischia Leggera",
+      "base": "core_weapons/Light Melee",
+      "page": 92,
+      "desc": "<p>Arma da Mischia Leggera Generica</p>"
+    },
+    {
+      "name": "Arma da Mischia Leggera (Eccellente)",
+      "base": "core_weapons/Light Melee (Excellent)",
+      "page": 92,
+      "desc": "<p>Arma Generica da Mischia Leggera di qualità eccellente.</p>\n<p>Attacco +1.</p>"
+    },
+    {
+      "name": "Arma da Mischia Leggera (Scarsa)",
+      "base": "core_weapons/Light Melee (Poor)",
+      "page": 92,
+      "desc": "<p>Un'Arma da Mischia Leggera di Bassa Qualità.</p> \n<p>Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Machete",
+      "base": "core_weapons/Machete",
+      "page": 340,
+      "desc": "<p>Un coltello a lama lunga per una varietà di usi. Preferito da alcune bande di Night City. </p>"
+    },
+    {
+      "name": "Machete (Eccellente)",
+      "base": "core_weapons/Machete (Excellent)",
+      "page": 340,
+      "desc": "<p>Un coltello a lama lunga con una varietà di usi. Conosciuto per essere molto usato da alcune bande di Night City. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Machete (Scarso)",
+      "base": "core_weapons/Machete (Poor)",
+      "page": 340,
+      "desc": "<p>Un coltello a lama lunga per una varietà di usi, preferito da alcune bande di Night City. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Malorian Arms 3516",
+      "base": "core_weapons/Malorian Arms 3516",
+      "page": 348,
+      "desc": "<p>Una pistola molto pesante insolita, di ottima qualità. Viene fornita con un collegamento Smartgun* che deve essere utilizzato. Consultare la descrizione completa dell'articolo su pg. 348.</p>\n<p><em>*Deve essere aggiunto manualmente dopo l'acquisizione dell'arma</em></p>",
+      "flags": {
+        "cprInstallTree": [
+          {
+            "_id": "pMEy6MOBae9toIxl",
+            "_stats": {
+              "compendiumSource": "Compendium.cyberpunk-red-core.core_upgrades.Item.BC8S1sdK0QGdyHNC",
+              "coreVersion": "12.343",
+              "createdTime": 1767579806551,
+              "duplicateSource": null,
+              "lastModifiedBy": "i2rdYD3qmSTALPAG",
+              "modifiedTime": 1767579806551,
+              "systemId": "cyberpunk-red-core",
+              "systemVersion": "v0.0.0dev"
+            },
+            "effects": [],
+            "flags": {
+              "cyberpunk-red-core": {
+                "_migration": {
+                  "current": 33,
+                  "previous": "24"
+                }
+              }
+            },
+            "folder": null,
+            "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/smartgun_link.svg",
+            "name": "Collegamento Smartgun",
+            "ownership": {
+              "default": 0,
+              "i2rdYD3qmSTALPAG": 3
+            },
+            "sort": 0,
+            "system": {
+              "ammoVariety": [],
+              "attackmod": 0,
+              "brand": "",
+              "canIgnoreArmor": true,
+              "concealable": {
+                "concealable": false,
+                "isConcealed": false
+              },
+              "critFailEffect": "jammed",
+              "damage": "1d6",
+              "description": {
+                "value": "<p>Turns weapon into a \"Smartgun\".</p>"
+              },
+              "dvTable": "",
+              "favorite": false,
+              "fireModes": {
+                "autoFire": 0,
+                "suppressiveFire": false
+              },
+              "handsReq": 0,
+              "ignoreArmorPercent": 50,
+              "ignoreBelowSP": 0,
+              "installLocation": "mall",
+              "installedItems": {
+                "allowed": true,
+                "allowedTypes": [
+                  "itemUpgrade"
+                ],
+                "list": [],
+                "slots": 3,
+                "usedSlots": 0
+              },
+              "isElectronic": true,
+              "isRanged": false,
+              "magazine": {
+                "ammoData": null,
+                "max": 0,
+                "value": 0
+              },
+              "modifiers": {
+                "Wardrobe & Style": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "attackmod": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": 1
+                },
+                "bodySp": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "cool": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "damage": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "headSp": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "magazine": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "rof": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "sdp": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "seats": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "secondaryWeapon": {
+                  "configured": false
+                },
+                "shieldHp": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "slots": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "type": "modifier",
+                  "value": null
+                },
+                "speedCombat": {
+                  "isSituational": false,
+                  "onByDefault": false,
+                  "value": null
+                }
+              },
+              "price": {
+                "market": 500
+              },
+              "providesHardening": false,
+              "revealed": true,
+              "rof": 1,
+              "size": 2,
+              "source": {
+                "book": "Core",
+                "page": 344
+              },
+              "type": "weapon",
+              "unarmedAutomaticCalculation": true,
+              "usage": "toggled",
+              "usesType": "magazine",
+              "weaponSkill": "",
+              "weaponType": ""
+            },
+            "type": "itemUpgrade"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Arti Marziali",
+      "base": "core_weapons/Martial Arts",
+      "page": 178,
+      "desc": "<p>Combattere a mani nude, ignora metà armatura.</p>"
+    },
+    {
+      "name": "Arma da Mischia Media",
+      "base": "core_weapons/Medium Melee",
+      "page": 92,
+      "desc": "<p>Arma da Mischia Media Generica</p>"
+    },
+    {
+      "name": "Arma da Mischia Media (Eccellente)",
+      "base": "core_weapons/Medium Melee (Excellent)",
+      "page": 92,
+      "desc": "<p>Arma Generica da Mischia media di qualità eccellente.</p>\n<p>Attacco +1.</p>"
+    },
+    {
+      "name": "Arma da Mischia Media (Scarsa)",
+      "base": "core_weapons/Medium Melee (Poor)",
+      "page": 92,
+      "desc": "<p>Arma da Mischia Media Generica di Bassa Qualità.</p>\n<p>Se fai 1 sul tiro per colpire (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente</p>"
+    },
+    {
+      "name": "Pistola Media",
+      "base": "core_weapons/Medium Pistol",
+      "page": 341,
+      "desc": "<p>Una pistola di medie dimensioni occultabile. </p>"
+    },
+    {
+      "name": "Pistola Media (Eccellente)",
+      "base": "core_weapons/Medium Pistol (Excellent)",
+      "page": 341,
+      "desc": "<p>Una pistola di medie dimensioni, occultabile. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Pistola Media (Scarso)",
+      "base": "core_weapons/Medium Pistol (Poor)",
+      "page": 341,
+      "desc": "<p>Una Pistola Media occultabile. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Microwaver",
+      "base": "core_weapons/Microwaver",
+      "page": 348,
+      "desc": "<p>Una Pistola Insolita molto pesante. Può rendere i cyberware o i componenti elettrici inutilizzabili per un minuto a meno che il bersaglio non superi una prova di Cybertecnologia VD 15. Fare riferimento alla descrizione completa dell'articolo su pg. 348.</p>"
+    },
+    {
+      "name": "Lanciagranate Militech \"Cowboy\" U-56",
+      "base": "core_weapons/Militech \"Cowboy\" U-56 Grenade Launcher",
+      "page": 349,
+      "desc": "Lanciagranate Insolito con CF 2 e quattro granate. Richiede FIS 11 o più, salvo se montato su un supporto."
+    },
+    {
+      "name": "Naginata",
+      "base": "core_weapons/Naginata",
+      "page": 340,
+      "desc": "<p>Un bastone di legno giapponese con una lama curva alla sua estremità. Preferito dalle squadre tattiche di Arasaka per scontri ravvicinati. + all'Attacco.</p>"
+    },
+    {
+      "name": "Naginata (Eccellente)",
+      "base": "core_weapons/Naginata (Excellent)",
+      "page": 340,
+      "desc": "<p>Un bastone di legno giapponese con una lama curva alla sua estremità. Preferito dalle squadre tattiche di Arasaka per scontri ravvicinati. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Naginata (Scarso)",
+      "base": "core_weapons/Naginata (Poor)",
+      "page": 340,
+      "desc": "<p>Un bastone di legno giapponese con una lama curva all'estremità. Favorito da squadre tattiche Arasaka per scontri ravvicinati. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Rhinemetall EMG-86 Railgun",
+      "base": "core_weapons/Rhinemetall EMG-86 Railgun",
+      "page": 349,
+      "desc": "Fucile d'Assalto Insolito. Non può fare Colpi Mirati né Fuoco Automatico. Richiede FIS 11 o più, salvo se montato su un supporto. Ignora qualsiasi armatura sotto PA 11 (il sistema non lo applica da solo: va gestito a mano sui bersagli corazzati)."
+    },
+    {
+      "name": "Lanciarazzi",
+      "base": "core_weapons/Rocket Launcher",
+      "page": 341,
+      "desc": "<p>Tira fuori l'arsenale. Questo lanciarazzi causerà qualche danno. </p>"
+    },
+    {
+      "name": "Lanciarazzi (Eccellente)",
+      "base": "core_weapons/Rocket Launcher (Excellent)",
+      "page": 341,
+      "desc": "<p>Tira fuori l'arsenale. Questo lanciarazzi causerà qualche danno. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Lanciarazzi (Scarso)",
+      "base": "core_weapons/Rocket Launcher (Poor)",
+      "page": 341,
+      "desc": "<p>Tira fuori l'arsenale. Questo lanciarazzi causerà qualche danno. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Fucile",
+      "base": "core_weapons/Shotgun",
+      "page": 341,
+      "desc": "<p>Un fucile multiuso. </p>"
+    },
+    {
+      "name": "Fucile (Eccellente)",
+      "base": "core_weapons/Shotgun (Excellent)",
+      "page": 341,
+      "desc": "<p>Un fucile multiuso. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Fucile (Scarso)",
+      "base": "core_weapons/Shotgun (Poor)",
+      "page": 341,
+      "desc": "<p>Un fucile multiuso. Se fai 1 all'Attacco (Fallimento Criticoe) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Urlatore",
+      "base": "core_weapons/Shrieker",
+      "page": 349,
+      "desc": "<p>Una Pistola Insolita Molto Pesante. Richiede protezione dell'orecchio per prevenire Ferita Critica: Orecchio Danneggiato. Il bersaglio deve superare una Prova Resistere a Torture/Droghe VD15 o subire la ferita critica. Fare riferimento alla descrizione completa dell'articolo su pg. 349.</p>"
+    },
+    {
+      "name": "Martello da Demolizione",
+      "base": "core_weapons/Sledgehammer",
+      "page": 340,
+      "desc": "<p>Un grande martello con la testa di metallo piatto che distribuisce la forza colpita su una vasta area. </p>"
+    },
+    {
+      "name": "Martello da Demolizione (Eccellente)",
+      "base": "core_weapons/Sledgehammer (Excellent)",
+      "page": 340,
+      "desc": "<p>Un grande martello con la testa di metallo piatto che distribuisce la forza colpita su una vasta area. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Martello da Demolizione (Scarso)",
+      "base": "core_weapons/Sledgehammer (Poor)",
+      "page": 340,
+      "desc": "<p>Un grande martello con la testa di metallo piatto che distribuisce la forza colpita su una vasta area. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Mitra",
+      "base": "core_weapons/SMG",
+      "page": 341,
+      "desc": "<p>Un mitra occultabile. </p>"
+    },
+    {
+      "name": "Mitra (Eccellente)",
+      "base": "core_weapons/SMG (Excellent)",
+      "page": 341,
+      "desc": "<p>Un Mitra occultabile. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Mitra (Scarso)",
+      "base": "core_weapons/SMG (Poor)",
+      "page": 341,
+      "desc": "<p>Un Mitra occultabile. Se fai 1 all'Attacco (Fallimento Criticoe) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Fucile da Cecchino",
+      "base": "core_weapons/Sniper Rifle",
+      "page": 341,
+      "desc": "<p>Un fucile da cecchino a lunga distanza. Contiene 4 proiettili nel caricatore. </p>"
+    },
+    {
+      "name": "Fucile da Cecchino (Eccellente)",
+      "base": "core_weapons/Sniper Rifle (Excellent)",
+      "page": 341,
+      "desc": "<p>Un fucile da cecchino a lunga distanza. Contiene 4 proiettili nel caricatore. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Fucile da Cecchino (Scarso)",
+      "base": "core_weapons/Sniper Rifle (Poor)",
+      "page": 341,
+      "desc": "<p>Un fucile da cecchino a lunga distanza. Contiene 4 proiettili nel caricatore. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Randello Chiodato",
+      "base": "core_weapons/Spiked Bat",
+      "page": 340,
+      "desc": "<p>Un progresso da una mazza regolare. Una manciata di chiodi sono stati martellati dalla punta. </p>"
+    },
+    {
+      "name": "Randello Chiodato (Eccellente)",
+      "base": "core_weapons/Spiked Bat (Excellent)",
+      "page": 340,
+      "desc": "<p>Una mazza regolare chiodata. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Randello Chiodato (Scarso)",
+      "base": "core_weapons/Spiked Bat (Poor)",
+      "page": 340,
+      "desc": "<p>Una mazza regolare chiodata. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Storditore",
+      "base": "core_weapons/Stun Baton",
+      "page": 349,
+      "desc": "<p>Un’Arma da Mischia Media Insolita a Una Mano che, se riduce il bersaglio a meno di 1PF, lo lascia con 1PF\ne Privo di Sensi. Non può causare Colpi Critici né ablare l’armatura. Fare riferimento alla descrizione dell'elemento completo su pg. 349.</p>"
+    },
+    {
+      "name": "Taser",
+      "base": "core_weapons/Stun Gun",
+      "page": 349,
+      "desc": "<p>Una Pistola Pesante Insolita che, se riduce il bersaglio a meno di 1PF, lo lascia con 1PF e Privo di Sensi. Non può causare Colpi Critici né ablare l’ armatura. Non ha bisogno di Munizioni, dato che usa batterie ricaricabili (1 ora), che vanno sostituite dopo 8 colpi. Fare riferimento alla descrizione completa a pag. 349.</p>"
+    },
+    {
+      "name": "Spada",
+      "base": "core_weapons/Sword",
+      "page": 340,
+      "desc": "<p>Un'arma lamata ed elsata. Volutamente progettata per tagliare o perforare. </p>"
+    },
+    {
+      "name": "Spada (Eccellente)",
+      "base": "core_weapons/Sword (Excellent)",
+      "page": 340,
+      "desc": "<p>Un'arma con elsa e lama, volutamente progettata per tagliare o perforare. +1 all'Attacco</p>"
+    },
+    {
+      "name": "Spada (Scarso)",
+      "base": "core_weapons/Sword (Poor)",
+      "page": 340,
+      "desc": "<p>Un'arma con elsa e lama. Volutamente progettata per tagliare o perforare. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Lanciare",
+      "base": "core_weapons/Thrown Weapon",
+      "page": 177,
+      "desc": "<p>Un tiro base o parabolico di un oggetto. Usa un'azione per fare un attacco a distanza fino a 25m. I bersagli possono scegliere di Schivare il tuo tiro se possono Schivare proiettili. Le armi da mischia infliggono i loro danni base, ma non dimezzano la PA.</p>"
+    },
+    {
+      "name": "Tomahawk",
+      "base": "core_weapons/Tomahawk",
+      "page": 340,
+      "desc": "<p>Un'ascia leggera che può essere lanciata. </p>"
+    },
+    {
+      "name": "Tomahawk (Eccellente)",
+      "base": "core_weapons/Tomahawk (Excellent)",
+      "page": 340,
+      "desc": "<p>Un'ascia leggera che può essere lanciata. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Tomahawk (Scarso)",
+      "base": "core_weapons/Tomahawk (Poor)",
+      "page": 340,
+      "desc": "<p>Un'ascia leggera che può essere lanciata. Se fai 1 all'Attacco (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione utilizzarla nuovamente.</p>"
+    },
+    {
+      "name": "Tsunami Arms Helix",
+      "base": "core_weapons/Tsunami Arms Helix",
+      "page": 349,
+      "desc": "Fucile d'Assalto Insolito solo a Fuoco Automatico. 40 colpi, ne usa 20 per attacco, moltiplicatore fino a ×5. Richiede FIS 11 o più, salvo se montato su un supporto."
+    },
+    {
+      "name": "Disarmato",
+      "base": "core_weapons/Unarmed",
+      "page": 176,
+      "desc": "<p>Combattere a mani nude, non ignora metà armatura.</p>"
+    },
+    {
+      "name": "Arma da Mischia Molto Pesante",
+      "base": "core_weapons/Very Heavy Melee",
+      "page": 92,
+      "desc": "<p>Arma da Mischia Molto Pesante Generica</p>"
+    },
+    {
+      "name": "Arma da Mischia Molto Pesante (Eccellente)",
+      "base": "core_weapons/Very Heavy Melee (Excellent)",
+      "page": 92,
+      "desc": "<p>Arma Generica da Mischia Molto Pesante di qualità eccellente.</p>\n<p>Attacco +1.</p>"
+    },
+    {
+      "name": "Arma da Mischia Molto Pesante (Scarsa)",
+      "base": "core_weapons/Very Heavy Melee (Poor)",
+      "page": 92,
+      "desc": "<p>Arma da Mischia Molto Pesante Generica di Bassa Qualità.</p>\n<p>Se fai 1 sul tiro per colpire (Fallimento Critico) l'arma fallisce in qualche modo e richiede un'azione per utilizzarla nuovamente</p>"
+    },
+    {
+      "name": "Pistola Molto Pesante",
+      "base": "core_weapons/Very Heavy Pistol",
+      "page": 341,
+      "desc": "<p>Una Pistola Molto Pesante. Non può essere nascosta. </p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (Eccellente)",
+      "base": "core_weapons/Very Heavy Pistol (Excellent)",
+      "page": 341,
+      "desc": "<p>Una pistola molto pesante. Non può essere occultata. +1 all'Attacco.</p>"
+    },
+    {
+      "name": "Pistola Molto Pesante (Scarso)",
+      "base": "core_weapons/Very Heavy Pistol (Poor)",
+      "page": 341,
+      "desc": "<p>Una pistola molto pesante. Non può essere occultata. Se fai 1 all'Attacco (Fallimento Critico) l'arma si inceppa e richiede l'utilizzo di un'azione per sbloccarla. </p>"
+    },
+    {
+      "name": "Arasaka Minami 10",
+      "base": "core_weapons-branded/Arasaka Minami 10",
+      "page": 341,
+      "desc": "Mitra occultabile. +1 all'Attacco."
+    },
+    {
+      "name": "Arasaka Rapid Assault",
+      "base": "core_weapons-branded/Arasaka Rapid Assault",
+      "page": 341,
+      "desc": "Shotgun per ogni impiego."
+    },
+    {
+      "name": "Arasaka WSSA Sniper System",
+      "base": "core_weapons-branded/Arasaka WSSA Sniper System",
+      "page": 341,
+      "desc": "Fucile di precisione a lunga distanza, caricatore da 4 colpi. +1 all'Attacco."
+    },
+    {
+      "name": "Chadran Arms City Reaper",
+      "base": "core_weapons-branded/Chadran Arms City Reaper",
+      "page": 341,
+      "desc": "Mitra Pesante, troppo grande per essere occultato. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Chadran Arms Jungle Reaper",
+      "base": "core_weapons-branded/Chadran Arms Jungle Reaper",
+      "page": 341,
+      "desc": "Fucile d'Assalto d'ordinanza. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Dai Lung Magnum",
+      "base": "core_weapons-branded/Dai Lung Magnum",
+      "page": 341,
+      "desc": "Pistola Pesante occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+    },
+    {
+      "name": "Dai Lung Streetmaster",
+      "base": "core_weapons-branded/Dai Lung Streetmaster",
+      "page": 341,
+      "desc": "Pistola Media occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+    },
+    {
+      "name": "Eagletech Bearcat",
+      "base": "core_weapons-branded/Eagletech Bearcat",
+      "page": 341,
+      "desc": "Arco pieghevole con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+    },
+    {
+      "name": "Eagletech Scorpion",
+      "base": "core_weapons-branded/Eagletech Scorpion",
+      "page": 341,
+      "desc": "Balestra affusolata con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+    },
+    {
+      "name": "Eagletech Striker",
+      "base": "core_weapons-branded/Eagletech Striker",
+      "page": 341,
+      "desc": "Balestra con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco."
+    },
+    {
+      "name": "Eagletech Tomcat",
+      "base": "core_weapons-branded/Eagletech Tomcat",
+      "page": 341,
+      "desc": "Arco con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco."
+    },
+    {
+      "name": "Federated Arms Super Chief",
+      "base": "core_weapons-branded/Federated Arms Super Chief",
+      "page": 341,
+      "desc": "Pistola Molto Pesante, non occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+    },
+    {
+      "name": "Federated Arms Tech-Assault III",
+      "base": "core_weapons-branded/Federated Arms Tech-Assault III",
+      "page": 341,
+      "desc": "Mitra occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Federated Arms X-9mm",
+      "base": "core_weapons-branded/Federated Arms X-9mm",
+      "page": 341,
+      "desc": "Pistola Media occultabile."
+    },
+    {
+      "name": "GunMart Home Defender",
+      "base": "core_weapons-branded/GunMart Home Defender",
+      "page": 341,
+      "desc": "Shotgun per ogni impiego. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "GunMart Hunter",
+      "base": "core_weapons-branded/GunMart Hunter",
+      "page": 341,
+      "desc": "Balestra di Bassa Qualità con il marchio GunMart; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+    },
+    {
+      "name": "GunMart Sherwood",
+      "base": "core_weapons-branded/GunMart Sherwood",
+      "page": 341,
+      "desc": "Arco di Bassa Qualità con il marchio GunMart; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "GunMart Snipe-Star",
+      "base": "core_weapons-branded/GunMart Snipe-Star",
+      "page": 341,
+      "desc": "Fucile di precisione a lunga distanza, caricatore da 4 colpi. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Militech Avenger",
+      "base": "core_weapons-branded/Militech Avenger",
+      "page": 341,
+      "desc": "Pistola Media occultabile. +1 all'Attacco."
+    },
+    {
+      "name": "Militech Boomer Buster",
+      "base": "core_weapons-branded/Militech Boomer Buster",
+      "page": 341,
+      "desc": "Pistola Molto Pesante, non occultabile. +1 all'Attacco."
+    },
+    {
+      "name": "Militech Bulldog",
+      "base": "core_weapons-branded/Militech Bulldog",
+      "page": 341,
+      "desc": "Shotgun per ogni impiego. +1 all'Attacco."
+    },
+    {
+      "name": "Militech Dragon",
+      "base": "core_weapons-branded/Militech Dragon",
+      "page": 341,
+      "desc": "Fucile d'Assalto d'ordinanza. +1 all'Attacco."
+    },
+    {
+      "name": "Militech Hotshot",
+      "base": "core_weapons-branded/Militech Hotshot",
+      "page": 341,
+      "desc": "Lanciarazzi per quando serve l'artiglieria pesante. +1 all'Attacco."
+    },
+    {
+      "name": "Militech Mini-Gat",
+      "base": "core_weapons-branded/Militech Mini-Gat",
+      "page": 341,
+      "desc": "Mitra occultabile."
+    },
+    {
+      "name": "Militech Mini-Grenade",
+      "base": "core_weapons-branded/Militech Mini-Grenade",
+      "page": 341,
+      "desc": "Lanciagranate ad alto impatto, compatibile con molti tipi di granate."
+    },
+    {
+      "name": "Militech Ronin",
+      "base": "core_weapons-branded/Militech Ronin",
+      "page": 341,
+      "desc": "Fucile d'Assalto d'ordinanza."
+    },
+    {
+      "name": "Militech Urban",
+      "base": "core_weapons-branded/Militech Urban",
+      "page": 341,
+      "desc": "Lanciarazzi per quando serve l'artiglieria pesante."
+    },
+    {
+      "name": "Militech Viper",
+      "base": "core_weapons-branded/Militech Viper",
+      "page": 341,
+      "desc": "Mitra Pesante, troppo grande per essere occultato. +1 all'Attacco."
+    },
+    {
+      "name": "Mustang Arms Mark III",
+      "base": "core_weapons-branded/Mustang Arms Mark III",
+      "page": 341,
+      "desc": "Pistola Pesante occultabile."
+    },
+    {
+      "name": "Nomad Long Rifle",
+      "base": "core_weapons-branded/Nomad Long Rifle",
+      "page": 341,
+      "desc": "Fucile di precisione a lunga distanza, molto usato dai Nomadi. Caricatore da 4 colpi."
+    },
+    {
+      "name": "Nova Cityhunter",
+      "base": "core_weapons-branded/Nova Cityhunter",
+      "page": 341,
+      "desc": "Pistola Pesante occultabile. +1 all'Attacco."
+    },
+    {
+      "name": "Sternmeyer P-35",
+      "base": "core_weapons-branded/Sternmeyer P-35",
+      "page": 341,
+      "desc": "Pistola Molto Pesante, non occultabile."
+    },
+    {
+      "name": "Sternmeyer SMG-21",
+      "base": "core_weapons-branded/Sternmeyer SMG-21",
+      "page": 341,
+      "desc": "Mitra Pesante, troppo grande per essere occultato."
+    },
+    {
+      "name": "Towa Manufacturing Type-G",
+      "base": "core_weapons-branded/Towa Manufacturing Type-G",
+      "page": 341,
+      "desc": "Lanciagranate ad alto impatto, compatibile con molti tipi di granate. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Towa Manufacturing Type-R",
+      "base": "core_weapons-branded/Towa Manufacturing Type-R",
+      "page": 341,
+      "desc": "Lanciarazzi per quando serve l'artiglieria pesante. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+    },
+    {
+      "name": "Tsunami Arms Type-18",
+      "base": "core_weapons-branded/Tsunami Arms Type-18",
+      "page": 341,
+      "desc": "Lanciagranate ad alto impatto, compatibile con molti tipi di granate. +1 all'Attacco."
+    }
+  ]
+}

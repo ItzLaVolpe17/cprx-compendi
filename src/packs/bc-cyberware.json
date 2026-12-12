@@ -1,0 +1,373 @@
+{
+  "label": "Black Chrome — Cyberware",
+  "group": "black-chrome",
+  "book": "Black Chrome",
+  "items": [
+    {
+      "name": "Alveolo Low Cost",
+      "base": "black-chrome_cyberware/Budget Chipware Socket",
+      "page": 17,
+      "price": 100,
+      "folder": "Cyberware",
+      "desc": "Alveolo economico per un solo chip. Un colpo alla testa può farlo schizzare a 30 m, con il rischio di romperlo."
+    },
+    {
+      "name": "Coprocessore Riflessi",
+      "base": "black-chrome_cyberware/Reflex Co-Processor",
+      "page": 17,
+      "price": 500,
+      "folder": "Cyberware",
+      "desc": "Neuralware: permette di schivare i proiettili senza avere RIF 8."
+    },
+    {
+      "name": "Cyberbraccio Neo-Soviet",
+      "base": "black-chrome_cyberware/Neo-Soviet Cyberarm",
+      "page": 17,
+      "price": 100,
+      "folder": "Cyberware",
+      "desc": "Cyberbraccio economico con mano inclusa. Senza FIS 8+ dà -1 alle Prove che richiedono quel braccio."
+    },
+    {
+      "name": "Cybermano Dynalar Modulare per Appassionati",
+      "base": "black-chrome_cyberware/Dynalar Modular Finger Enthusiast Cyberhand",
+      "page": 18,
+      "price": 500,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberware",
+      "desc": "Borgware per Cyberbraccio: una mano con otto Cyberdita (da aggiungere dopo l'installazione)."
+    },
+    {
+      "name": "Cybermano Modulare",
+      "base": "black-chrome_cyberware/Modular Finger Cyberhand",
+      "page": 18,
+      "price": 100,
+      "folder": "Cyberware",
+      "desc": "Mano per Cyberbraccio con cinque attacchi per Cyberdita (da aggiungere dopo l'installazione)."
+    },
+    {
+      "name": "Cyberocchio Sponsorizzato",
+      "base": "black-chrome_cyberware/Sponsored Cybereye",
+      "page": 18,
+      "price": 50,
+      "folder": "Cyberware",
+      "desc": "Cyberocchio economico con Chyron preinstallato (da aggiungere a mano) e pubblicità che compaiono a caso."
+    },
+    {
+      "name": "Flashbulb",
+      "base": "black-chrome_cyberware/Flashbulb",
+      "page": 18,
+      "price": 500,
+      "folder": "Cyberware",
+      "desc": "Opzione per Cyberbraccio: un lampo che può accecare chiunque entro 25 m."
+    },
+    {
+      "name": "Lanciarete Popup",
+      "base": "black-chrome_cyberware/Popup Net Launcher",
+      "page": 19,
+      "price": 500,
+      "brand": "Pursuit Security Inc.",
+      "folder": "Cyberware",
+      "desc": "Lanciarete Insolito occultabile nel Cyberbraccio. Mentre è estratto la mano non regge nulla."
+    },
+    {
+      "name": "Monitor Euristico della Salute",
+      "base": "black-chrome_cyberware/Heuristic Health Monitor",
+      "page": 19,
+      "price": 500,
+      "brand": "Biotechnica",
+      "folder": "Cyberware",
+      "desc": "Fashionware che richiede un Biomonitor: mostra i PF a colpo d'occhio."
+    },
+    {
+      "name": "Nanomatrice di Risposta al Trauma",
+      "base": "black-chrome_cyberware/Trauma Response Nanomatrix",
+      "page": 20,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "Una volta al giorno ripristina tutti i PA persi di Skinweave o Armatura Subdermale."
+    },
+    {
+      "name": "RacerBracer",
+      "base": "black-chrome_cyberware/RacerBracer",
+      "page": 20,
+      "price": 500,
+      "brand": "Rocklin Augmentics",
+      "folder": "Cyberware",
+      "desc": "Implanto interno Rocklin Augmentics: immunità alla Ferita Critica Colpo di Frusta."
+    },
+    {
+      "name": "Schermatura Borgware",
+      "base": "black-chrome_cyberware/Hardened Shielding (Borgware)",
+      "page": 20,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "Protegge dagli effetti EMP il Borgware in cui è installata."
+    },
+    {
+      "name": "Schermatura per Cyberocchio",
+      "base": "black-chrome_cyberware/Hardened Shielding (Cybereye)",
+      "page": 20,
+      "price": 500,
+      "folder": "Cyberware",
+      "desc": "Protegge dagli EMP il cyberocchio e le sue opzioni."
+    },
+    {
+      "name": "Schermatura per Implanti Interni",
+      "base": "black-chrome_cyberware/Hardened Shielding (Internal)",
+      "page": 21,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "Protegge dagli EMP tutti gli implanti interni."
+    },
+    {
+      "name": "Shotgun Popup",
+      "base": "black-chrome_cyberware/Popup Shotgun",
+      "page": 21,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "Opzione per Cyberbraccio da 3 Slot: shotgun da 2 colpi occultabile senza Prove, si estrae e ritira senza Azioni. Accetta solo un Collegamento Smartgun installato nel braccio. Mentre è estratto la mano non regge nulla."
+    },
+    {
+      "name": "Sistema Cyberudito Low Cost",
+      "base": "black-chrome_cyberware/Discount Cyberaudio Suite",
+      "page": 21,
+      "price": 100,
+      "folder": "Cyberware",
+      "desc": "Interfaccia audio economica e ingombrante."
+    },
+    {
+      "name": "Stimolatore di Memoria Esplicita",
+      "base": "black-chrome_cyberware/Explicit Memory Stimulator",
+      "page": 21,
+      "price": 100,
+      "folder": "Cyberware",
+      "desc": "Chipware: +2 alle Prove di Concentrazione per ricordare informazioni.",
+      "keepEffects": true
+    },
+    {
+      "name": "Upgrade per Cyberdeck Integrato",
+      "base": "black-chrome_cyberware/Integrated Cyberdeck Upgrade",
+      "page": 22,
+      "price": 500,
+      "folder": "Cyberware",
+      "desc": "Richiede un Cyberdeck nel Cyberbraccio: gli aggiunge uno Slot."
+    },
+    {
+      "name": "Upgrade Multi-Articolare per Cyberbraccio",
+      "base": "black-chrome_cyberware/Extra-Jointed Cyberarm Upgrade",
+      "page": 22,
+      "price": 500,
+      "brand": "Rocklin Augmentics",
+      "folder": "Cyberware",
+      "desc": "Articolazioni extra: +2 a Contorsionismo.",
+      "keepEffects": true
+    },
+    {
+      "name": "Upgrade Multi-Articolare per Cybergamba",
+      "base": "black-chrome_cyberware/Extra-Jointed Cyberleg Upgrade",
+      "page": 22,
+      "price": 500,
+      "brand": "Rocklin Augmentics",
+      "folder": "Cyberware",
+      "desc": "Articolazioni extra: +2 a Contorsionismo.",
+      "keepEffects": true
+    },
+    {
+      "name": "Upgrade di Rinforzo per Cyberbraccio",
+      "base": "black-chrome_cyberware/Reinforced Cyberarm Upgrade",
+      "page": 22,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "Il Cyberbraccio in cui è installato non può essere rotto."
+    },
+    {
+      "name": "Upgrade di Rinforzo per Cybergamba",
+      "base": "black-chrome_cyberware/Reinforced Cyberleg Upgrade",
+      "page": 22,
+      "price": 1000,
+      "folder": "Cyberware",
+      "desc": "La Cybergamba in cui è installato non può essere rotta."
+    },
+    {
+      "name": "MechaMan Guanto Smart",
+      "base": "black-chrome_gear/MechaMan Smart Glove",
+      "page": 37,
+      "price": 500,
+      "brand": "Tokyo Dynamics",
+      "folder": "Cyberware",
+      "desc": "Guanto da moto con Presa Sottocutanea preinstallata (da aggiungere a mano, occupa uno Slot) e 1 Slot opzioni per Cyberbraccio; serve un Neural Link. Mentre lo si indossa le opzioni della mano sottostante sono inaccessibili."
+    },
+    {
+      "name": "Cyberdito Accendino",
+      "base": "black-chrome_cyberware/Lighter Cyberfinger",
+      "page": 24,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Accendino nascosto nel dito."
+    },
+    {
+      "name": "Cyberdito Aerodermica",
+      "base": "black-chrome_cyberware/Airhypo Cyberfinger",
+      "page": 24,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Aerodermica nascosta nel dito."
+    },
+    {
+      "name": "Cyberdito Aerografo",
+      "base": "black-chrome_cyberware/Spray Paint Cyberfinger",
+      "page": 24,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Il dito funziona da bomboletta spray."
+    },
+    {
+      "name": "Cyberdito Cartuccera",
+      "base": "black-chrome_cyberware/Bullet Storage Cyberfinger",
+      "page": 24,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Nasconde due colpi di qualsiasi tipo."
+    },
+    {
+      "name": "Cyberdito Colpo Singolo",
+      "base": "black-chrome_cyberware/One Shot Special Cyberfinger",
+      "page": 24,
+      "price": 100,
+      "folder": "Cyberdita",
+      "desc": "Pistola Pesante Insolita a un colpo nascosta nel dito."
+    },
+    {
+      "name": "Cyberdito Grimaldello",
+      "base": "black-chrome_cyberware/Lockpick Cyberfinger",
+      "page": 25,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Set da scasso nascosto nel dito."
+    },
+    {
+      "name": "Cyberdito Microfono",
+      "base": "black-chrome_cyberware/Microphone Cyberfinger",
+      "page": 25,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Registratore audio nascosto nel dito."
+    },
+    {
+      "name": "Cyberdito Mini-Riserva d'Aria",
+      "base": "black-chrome_cyberware/Mini Air Supply Cyberfinger",
+      "page": 25,
+      "price": 500,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Piccola bombola d'aria nel dito."
+    },
+    {
+      "name": "Cyberdito Penna a Sfera",
+      "base": "black-chrome_cyberware/Ballpoint Cyberfinger",
+      "page": 25,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Penna a sfera nel dito."
+    },
+    {
+      "name": "Cyberdito Pistola a Dardi",
+      "base": "black-chrome_cyberware/Dartgun Cyberfinger",
+      "page": 25,
+      "price": 500,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Pistola a Dardi nascosta nel dito."
+    },
+    {
+      "name": "Cyberdito Puntatore Laser",
+      "base": "black-chrome_cyberware/Laser Pointer Cyberfinger",
+      "page": 25,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Puntatore laser nel dito."
+    },
+    {
+      "name": "Cyberdito Spruzzatore",
+      "base": "black-chrome_cyberware/Squirt Cyberfinger",
+      "page": 26,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Contiene e spruzza liquidi di vario tipo."
+    },
+    {
+      "name": "Cyberdito Standard",
+      "base": "black-chrome_cyberware/Standard Cyberfinger",
+      "page": 26,
+      "price": 20,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Un semplice cyberdito."
+    },
+    {
+      "name": "Cyberdita Tagliafili/Forbici",
+      "base": "black-chrome_cyberware/Wirecutter/Scissors Cyberfingers",
+      "page": 26,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Coppia di cyberdita che fa da forbici o tagliafili."
+    },
+    {
+      "name": "Cyberdito Torcia",
+      "base": "black-chrome_cyberware/Flashlight Cyberfinger",
+      "page": 26,
+      "price": 100,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Torcia nascosta nel dito."
+    },
+    {
+      "name": "Cyberdito Tracciatore",
+      "base": "black-chrome_cyberware/Homing Tracer Cyberfinger",
+      "page": 26,
+      "price": 500,
+      "brand": "Dynalar Technologies",
+      "folder": "Cyberdita",
+      "desc": "Funziona come un Localizzatore."
+    },
+    {
+      "name": "Telaio Lineare Fūma Kotarō (Impiantato)",
+      "base": "black-chrome_cyberware/Implanted Fūma Kotarō Linear Frame",
+      "page": 52,
+      "price": 5000,
+      "folder": "Telai Lineari",
+      "desc": "Richiede FIS 8, 2 Muscoli e Ossa Innestati e Bone Lace. Porta il FIS a 12 (ricalcola PF, Soglia della Ferita Grave e Tiro della Morte) e dà +2 a Furtività. Le armi del telaio si estraggono senza Azioni e sono occultate senza Prove: due Armi da Mischia Pesanti Insolite di Qualità Eccellente, oppure una Leggera e una Pesante.",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare LF-001 SWAT (Impiantato)",
+      "base": "black-chrome_cyberware/Implanted LF-001 SWAT Linear Frame",
+      "page": 53,
+      "price": 5000,
+      "brand": "Polska CyberTechnologies",
+      "folder": "Telai Lineari",
+      "desc": "Richiede FIS 8, 2 Muscoli e Ossa Innestati e Bone Lace. Porta il FIS a 12 (ricalcola PF, Soglia della Ferita Grave e Tiro della Morte) e ignora la penalità di movimento per arrampicarsi e nuotare.",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare Vermilion (Impiantato)",
+      "base": "black-chrome_cyberware/Implanted Vermilion Linear Frame",
+      "page": 54,
+      "price": 5000,
+      "brand": "Wyzard Technologies",
+      "folder": "Telai Lineari",
+      "desc": "Richiede FIS 8, 2 Muscoli e Ossa Innestati e Bone Lace. Porta il FIS a 12 (ricalcola PF, Soglia della Ferita Grave e Tiro della Morte), nessuna penalità di movimento per saltare e funziona come un paio di Piedi Skate.",
+      "keepEffects": true
+    }
+  ]
+}

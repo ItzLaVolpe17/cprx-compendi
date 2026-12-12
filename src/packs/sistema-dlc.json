@@ -1,0 +1,545 @@
+{
+ "label": "DLC del sistema (non tra i PDF)",
+ "group": "dlc",
+ "items": [
+  {
+   "name": "Big Dreem",
+   "base": "dlc_black-chrome-plus/Big Dreem",
+   "book": "DLC Black Chrome+",
+   "desc": "Mitra Insolito, non occultabile, solo Fuoco Automatico, caricato con blocchi speciali da 30 colpi. Premuto il grilletto continua a sparare per altri 2 Turni anche se cade a terra o chi lo impugna muore: se nessuno usa un'Azione per puntarlo spara con Base di Abilità 10 dove decide il GM.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Blocco di Munizioni Big Dreem",
+   "base": "dlc_black-chrome-plus/Big Dreem Rounds",
+   "book": "DLC Black Chrome+",
+   "desc": "Blocco speciale da 30 colpi per il Big Dreem, 20 E$ (Comune) l'uno.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Adattatore Proiettile-Slug",
+   "base": "dlc_black-chrome-plus/Bullet To Slug Adapter Casings",
+   "book": "DLC Black Chrome+",
+   "desc": "Scatola da 10 adattatori metallici semi-artigianali riutilizzabili: permettono di sparare qualsiasi Proiettile con un'arma che usa Slug, e il proiettile funziona come una Slug. Con la dima inclusa si caricano tutti in un'Azione; a mano un'Azione per proiettile.",
+   "keepEffects": true,
+   "page": 3,
+   "folder": "Equipaggiamento"
+  },
+  {
+   "name": "Pallini Leggeri (Pistola Pesante)",
+   "base": "dlc_black-chrome-plus/Heavy Pistol (Small Game)",
+   "book": "DLC Black Chrome+",
+   "desc": "Munizioni da caccia: a Colpo Singolo infliggono 2d6 danni in meno (minimo 1d6); il valore di Fuoco Automatico dell'arma scende di 1 (minimo 3). Le carica ogni arma che usa Munizioni Base. 10 E$ ogni 100 colpi.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Pallini Leggeri (Pistola Media)",
+   "base": "dlc_black-chrome-plus/Medium Pistol (Small Game)",
+   "book": "DLC Black Chrome+",
+   "desc": "Munizioni da caccia: a Colpo Singolo infliggono 2d6 danni in meno (minimo 1d6); il valore di Fuoco Automatico dell'arma scende di 1 (minimo 3). Le carica ogni arma che usa Munizioni Base. 10 E$ ogni 100 colpi.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Pallini Leggeri (Fucile)",
+   "base": "dlc_black-chrome-plus/Rifle (Small Game)",
+   "book": "DLC Black Chrome+",
+   "desc": "Munizioni da caccia: a Colpo Singolo infliggono 2d6 danni in meno (minimo 1d6); il valore di Fuoco Automatico dell'arma scende di 1 (minimo 3). Le carica ogni arma che usa Munizioni Base. 10 E$ ogni 100 colpi.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Pallini Leggeri (Pistola Molto Pesante)",
+   "base": "dlc_black-chrome-plus/Very Heavy Pistol (Small Game)",
+   "book": "DLC Black Chrome+",
+   "desc": "Munizioni da caccia: a Colpo Singolo infliggono 2d6 danni in meno (minimo 1d6); il valore di Fuoco Automatico dell'arma scende di 1 (minimo 3). Le carica ogni arma che usa Munizioni Base. 10 E$ ogni 100 colpi.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Sanroo Hello Cutie 1TruLuv",
+   "base": "dlc_black-chrome-plus/Hello Cutie 1TruLuv",
+   "book": "DLC Black Chrome+",
+   "desc": "Fucile da Cecchino Insolito che può comunque usare munizioni non Base. Ha Mirino di Precisione combinato con Mirino a Infrarossi (da installare a mano dopo averlo dato al personaggio) e un Agent a scomparsa che non si rimuove senza distruggere arma e circuiti. La pseudo-IA \"fidanzata\" riconosce il proprietario e gli parla; dopo dieci uccisioni si lega a lui e l'arma funziona come di Alta Qualità, ma se la si trascura o la si tradisce (Munizioni Spazzatura, altri fucili da cecchino...) può spegnere le funzioni avanzate finché non si fa ammenda.",
+   "keepEffects": true,
+   "page": 4
+  },
+  {
+   "name": "Bodypillow Solo of Fortune",
+   "base": "dlc_black-chrome-plus/Solo of Fortune Bodypillow",
+   "book": "DLC Black Chrome+",
+   "desc": "Dakimakura da collezione (di solito 51 × 137 cm) con un Solitario famoso del 2020 (Morgan Blackhand, Boa Boa Weyland, Adam Smasher...). Quello di Adam Smasher è così grande da togliere un posto letto comodo all'alloggio.",
+   "keepEffects": true,
+   "page": 5,
+   "folder": "Equipaggiamento"
+  },
+  {
+   "name": "Everest VentureWare SportMaster",
+   "base": "dlc_black-chrome-plus/SportMaster",
+   "book": "DLC Black Chrome+",
+   "desc": "Fucile d'Assalto sportivo: niente Fuoco Automatico né di Soppressione, carica solo Pallini Leggeri. Facile da modificare.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Everest VentureWare SurvivalMaster",
+   "base": "dlc_black-chrome-plus/SurvivalMaster",
+   "book": "DLC Black Chrome+",
+   "desc": "Fucile d'Assalto Insolito: niente Fuoco Automatico né di Soppressione, caricatore interno da 5 colpi, non modificabile da un Tecnico. Si smonta e si ripone nel calcio, e così diventa occultabile; montarlo o smontarlo richiede un minuto.",
+   "keepEffects": true,
+   "page": 3
+  },
+  {
+   "name": "Conversione Fucile-Pistola della Prima Guerra Mondiale",
+   "base": "dlc_black-chrome-plus/Timeless WW1 Rifle to Pistol Conversion",
+   "book": "DLC Black Chrome+",
+   "desc": "Pistola Molto Pesante di Bassa Qualità con caricatore da 5, incompatibile con le modifiche al caricatore. Dopo ogni colpo serve un'Azione per aprire l'otturatore e camerare il successivo.",
+   "keepEffects": true,
+   "page": 4
+  },
+  {
+   "name": "Arredamento \"Un Tocco di Classe\"",
+   "base": "dlc_cargo-containers-and-cube-hotels/A Touch of Luxury Furniture Set",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Set di mobili che fa sembrare quasi una casa il proprio container.",
+   "keepEffects": true,
+   "folder": "Arredo"
+  },
+  {
+   "name": "Arredamento \"Cargo Container Chic\"",
+   "base": "dlc_cargo-containers-and-cube-hotels/Cargo Container Chic Furniture Set",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Mobili economici ma veri: è l'arredamento di partenza della maggior parte dei container.",
+   "keepEffects": true,
+   "folder": "Arredo"
+  },
+  {
+   "name": "Arredamento \"Seconda Mano\"",
+   "base": "dlc_cargo-containers-and-cube-hotels/Second-hand Special Furniture Set",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Brutto ma funziona: il minimo indispensabile per un container.",
+   "keepEffects": true,
+   "folder": "Arredo"
+  },
+  {
+   "name": "Cassaforte Ignifuga",
+   "base": "dlc_cargo-containers-and-cube-hotels/Fire Safe",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Piccola cassetta di acciaio spesso (circa 30 cm), resistente al fuoco. 50 PF. Si scassina con una Prova di Scassinare VD 15.",
+   "keepEffects": true,
+   "folder": "Accessori per la Casa"
+  },
+  {
+   "name": "Continental Brands Koff Popper",
+   "base": "dlc_cargo-containers-and-cube-hotels/Koff Popper",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Thermos da 237 ml con macchinetta per Koff Pop integrata. Si compra solo nei negozi Oasis.",
+   "keepEffects": true,
+   "folder": "Accessori per la Casa"
+  },
+  {
+   "name": "Koff Pop (confezione da 10)",
+   "base": "dlc_cargo-containers-and-cube-hotels/Koff Pops",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Capsule per il Koff Popper. Comprese negli stili di vita Kibble o superiori.",
+   "keepEffects": true,
+   "folder": "Accessori per la Casa"
+  },
+  {
+   "name": "Toeletta Smart",
+   "base": "dlc_cargo-containers-and-cube-hotels/Smart Vanity",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Postazione smart per la cura della persona, fornita di tutti gli attrezzi e i trucchi necessari.",
+   "keepEffects": true,
+   "folder": "Accessori per la Casa"
+  },
+  {
+   "name": "\"Arte\" da Parete",
+   "base": "dlc_cargo-containers-and-cube-hotels/Wall Art",
+   "book": "DLC Cargo Containers & Cube Hotels (solo inglese)",
+   "desc": "Un poster da quattro soldi.",
+   "keepEffects": true,
+   "folder": "Accessori per la Casa"
+  },
+  {
+   "name": "Coda da Combattimento",
+   "base": "dlc_exotics-of-2045/Combat Tail",
+   "book": "Interface RED vol. 2 — Exotics of 2045 (solo inglese)",
+   "desc": "Arma da Mischia Pesante impiantata a forma di coda. Richiede Collegamento Neurale.",
+   "keepEffects": true
+  },
+  {
+   "name": "Snodi Extra per Cyberbraccio",
+   "base": "dlc_exotics-of-2045/Extra-Jointed Cyberarm Upgrade",
+   "book": "Interface RED vol. 2 — Exotics of 2045 (solo inglese)",
+   "desc": "Migliora l'articolazione del cyberbraccio: +2 a Contorsionismo.",
+   "keepEffects": true
+  },
+  {
+   "name": "Snodi Extra per Cybergamba",
+   "base": "dlc_exotics-of-2045/Extra-Jointed Cyberleg Upgrade",
+   "book": "Interface RED vol. 2 — Exotics of 2045 (solo inglese)",
+   "desc": "Migliora l'articolazione della cybergamba: +2 a Contorsionismo.",
+   "keepEffects": true
+  },
+  {
+   "name": "Sputafuoco",
+   "base": "dlc_exotics-of-2045/Firebreather",
+   "book": "Interface RED vol. 2 — Exotics of 2045 (solo inglese)",
+   "desc": "Shotgun Esotico impiantato. Contiene una sola cartuccia a pallini incendiaria.",
+   "keepEffects": true
+  },
+  {
+   "name": "Monitor della Salute Euristico",
+   "base": "dlc_exotics-of-2045/Heuristic Health Monitor",
+   "book": "Interface RED vol. 2 — Exotics of 2045 (solo inglese)",
+   "desc": "Fashionware che mostra a colpo d'occhio i PF di chi lo porta. Richiede Biomonitor.",
+   "keepEffects": true
+  },
+  {
+   "name": "Berserker",
+   "base": "dlc_hornets-pharmacy/Berserker",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Effetto primario (10 minuti): stato di frenesia e aggressività. Non si subiscono Danni Bonus dalle Ferite Critiche e le penalità di Stato di Ferita e di Facedown alle Prove sono dimezzate (da applicare a mano). Effetto secondario (VD 17, quando finisce la dose: VOL + Resistere a Tortura/Droghe + 1d10): -2 Umanità e dipendenza; finché si è dipendenti, +1 alla Penalità Base del Tiro della Morte.",
+   "keepEffects": true
+  },
+  {
+   "name": "Prime Time",
+   "base": "dlc_hornets-pharmacy/Prime Time",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Effetto primario (4 ore): concentrazione e forza di volontà a scapito delle emozioni. -4d6 Umanità finché dura (l'Umanità non scende sotto 0 per questo) e +2 a FRE e VOL (i PF massimi non cambiano). Effetto secondario (VD 17): -1 Umanità; da dipendenti, -2 a FRE quando non si è sotto l'effetto.",
+   "keepEffects": true
+  },
+  {
+   "name": "Sedativo",
+   "base": "dlc_hornets-pharmacy/Sedative",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Farmaco da Meditech. Un bersaglio consenziente resta Privo di Sensi per 4 ore e chi lo opera ha +2 alle Prove di Chirurgia. Un bersaglio non consenziente fa una Prova di Resistere a Tortura/Droghe VD 15: se fallisce sviene per 1 minuto (20 Round). Si sveglia se subisce danni o se qualcuno usa un'Azione per svegliarlo.",
+   "keepEffects": true
+  },
+  {
+   "name": "Sixgun",
+   "base": "dlc_hornets-pharmacy/Sixgun",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Droga per Netrunner. Effetto primario (4 ore): +2 alla Velocità nel Netrunning, -2 a MOV e a RIF (minimo 1); non si subiscono le penalità di una Disconnessione non Sicura, a meno che non sia causata da un Programma; una volta per Turno si può spendere 1 Umanità per un'Azione NET in più. Effetto secondario (VD 17): -2 alla Velocità nel Netrunning quando non si è sotto l'effetto.",
+   "keepEffects": true
+  },
+  {
+   "name": "Timewarp",
+   "base": "dlc_hornets-pharmacy/Timewarp",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Effetto primario (1 minuto): +3 ai tiri di Iniziativa, o all'Iniziativa attuale se si è già in combattimento. Effetto secondario (VD 17): da dipendenti, -2 ai tiri di Iniziativa quando non si è sotto l'effetto.",
+   "keepEffects": true
+  },
+  {
+   "name": "Veritas",
+   "base": "dlc_hornets-pharmacy/Veritas",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Farmaco da Meditech, dura 10 minuti. Il bersaglio fa una Prova di Resistere a Tortura/Droghe VD 17: se fallisce ha -5 a Recitazione, Concentrazione, Conversazione, Deduzione, Sensibilità e Persuasione.",
+   "keepEffects": true
+  },
+  {
+   "name": "Bodyweight AutoIniettore",
+   "base": "dlc_hornets-pharmacy/Bodyweight AutoInjector",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Cyberware interno. Con un'Azione si carica una dose di droga in una sacca sottocutanea. Si può collegare a un Biomonitor perché inietti la dose da solo all'inizio del combattimento, con una Ferita Critica o a uno Stato di Ferita scelto.",
+   "keepEffects": true
+  },
+  {
+   "name": "Getto di Gas",
+   "base": "dlc_hornets-pharmacy/Gas Jet",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Opzione per cyberbraccio da 2 slot. Spruzza 3 dosi di droga o 3 fiale di Veleno/Biotossina in un'area di 3 × 3 quadretti davanti a sé, come una cartuccia a pallini. Si usa con una mano ed è quasi impossibile da notare. Chi ha filtri nasali o maschera antismog non è colpito. Dopo ogni uso va ricaricato con altre 3 dosi.",
+   "keepEffects": true
+  },
+  {
+   "name": "Composto Ritardante",
+   "base": "dlc_hornets-pharmacy/Delaying Compound",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Additivo che ritarda di un minuto o di un'ora l'effetto di una fiala di Veleno o Biotossina. Più dosi non allungano il ritardo.",
+   "keepEffects": true,
+   "folder": "Equipaggiamento"
+  },
+  {
+   "name": "Composto Distillante",
+   "base": "dlc_hornets-pharmacy/Distilling Compound",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Additivo che alza di 2 la VD di Resistere a Tortura/Droghe di una fiala di Veleno o Biotossina. Più dosi non danno oltre +2.",
+   "keepEffects": true,
+   "folder": "Equipaggiamento"
+  },
+  {
+   "name": "Composto Osmotico",
+   "base": "dlc_hornets-pharmacy/Osmosis Compound",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Additivo che rende assorbibile per contatto una fiala di Veleno o Biotossina. Una fiala copre circa 0,2 m² di superficie per un'ora e si toglie con l'acqua. Il primo che tocca la zona con una parte del corpo di carne è avvelenato. Una Prova di Percezione VD 17 la rivela.",
+   "keepEffects": true,
+   "folder": "Equipaggiamento"
+  },
+  {
+   "name": "Drone Assassino Suzumebachi",
+   "base": "dlc_hornets-pharmacy/Suzumebachi Assassin Drone",
+   "book": "DLC Hornet's Pharmacy (solo inglese)",
+   "desc": "Piccolo drone a forma di vespa per omicidi silenziosi. MOV 6, PA 7, 10 PF; si neutralizza in 5 minuti con Elettronica e Sicurezza VD 17. Programma standard: trova il bersaglio con la telecamera, lo attacca con la pistola a dardi finché finisce i colpi o non ne rileva più la traccia infrarossa, poi torna dall'operatore. Di solito si controlla da un'Architettura di Rete (perimetro dell'edificio, o 50 m da un'Architettura portatile). Dotazione: telecamera con bassa luminosità, UV e infrarossi; pistola a dardi con 8 frecce alla Biotossina.",
+   "keepEffects": true,
+   "folder": "Droni"
+  },
+  {
+   "name": "Giacca Superflash",
+   "base": "dlc_micro-chrome/Superflash Jacket",
+   "book": "DLC Micro Chrome (solo inglese)",
+   "desc": "Bella giacca con una sorpresa: con un'Azione chi la indossa consuma una batteria ed emette un lampo accecante.",
+   "keepEffects": true
+  },
+  {
+   "name": "Controllo dell'Appetito",
+   "base": "dlc_must-have-cyberware-deals/Appetite Controller",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Sopprime la fame: si ignorano le perdite di Umanità da trauma per denutrizione, ma si può comunque morire di fame. Dal 7° giorno di fila senza mangiare si fa un Tiro della Morte all'inizio di ogni giorno, con +1 per ogni giorno successivo. Richiede Biomonitor.",
+   "keepEffects": true
+  },
+  {
+   "name": "NeuTongue",
+   "base": "dlc_must-have-cyberware-deals/NeuTongue",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Lingua artificiale che simula i sapori; i profili di gusto si regolano da un Agent collegato. Si disattiva senza Azione (e allora non si sente alcun sapore). Sostituisce la lingua di carne.",
+   "keepEffects": true
+  },
+  {
+   "name": "Cybercuscino",
+   "base": "dlc_must-have-cyberware-deals/Cyberpillow",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Cuscino che esce dal cyberbraccio, per i pisolini in giro.",
+   "keepEffects": true
+  },
+  {
+   "name": "Schermo Video Esterno",
+   "base": "dlc_must-have-cyberware-deals/External Vidscreen",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Schermo flessibile impiantato. Trasmette video da un Chip di Memoria inserito o da un Agent collegato.",
+   "keepEffects": true
+  },
+  {
+   "name": "Proiettore Olografico Palmare",
+   "base": "dlc_must-have-cyberware-deals/Holo Projector Palm",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Proietta un piccolo ologramma dal palmo, con cui si controllano le funzioni di un Agent collegato. Si può installare in un braccio di carne se è l'unico cyberware di quel braccio.",
+   "keepEffects": true
+  },
+  {
+   "name": "Contatore di Uccisioni",
+   "base": "dlc_must-have-cyberware-deals/Kill Display",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Display alfanumerico sottocutaneo che si vede attraverso la pelle, programmabile da un Agent; spesso usato per contare le uccisioni. Vale come Tatuaggio Luminoso (con 3 o più, +2 a Guardaroba e Stile).",
+   "keepEffects": true
+  },
+  {
+   "name": "Occhio dell'Umore",
+   "base": "dlc_must-have-cyberware-deals/Mood Eye",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Lenti che cambiano colore secondo l'umore letto dal Collegamento Neurale (rosso rabbia, blu tristezza, giallo terrore, rosa eccitazione, verde invidia, grigio morto). Si spengono senza Azione; ingannarle richiede Recitazione VD 21. Fashionware, richiede Collegamento Neurale.",
+   "keepEffects": true
+  },
+  {
+   "name": "PersonalPak Scaldakibble",
+   "base": "dlc_must-have-cyberware-deals/PersonalPak KibbleWarmer",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Vano interno con una resistenza potente per scaldare i pasti preconfezionati.",
+   "keepEffects": true
+  },
+  {
+   "name": "Pursuit Security Inc. Distruggidocumenti Personale",
+   "base": "dlc_must-have-cyberware-deals/Pursuit Security Inc. Personal Shredder",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Distruggidocumenti robusto e occultabile, con un vano per i ritagli di carta.",
+   "keepEffects": true
+  },
+  {
+   "name": "Copertura Sponsorizzata (Cyberbraccio)",
+   "base": "dlc_must-have-cyberware-deals/Sponsored Covering (Cyberarm)",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Pubblicità luminosa sul cyberbraccio che rende 20 E$ al mese. L'installazione può essere a carico dell'utente; lo sponsor può revocarla se si viola il contratto (coprirla con i vestiti, comportamenti \"fuori marchio\"). Non si installa su un braccio di carne.",
+   "keepEffects": true
+  },
+  {
+   "name": "Copertura Sponsorizzata (Cybergamba)",
+   "base": "dlc_must-have-cyberware-deals/Sponsored Covering (Cyberleg)",
+   "book": "DLC Must-Have Cyberware Deals (solo inglese)",
+   "desc": "Pubblicità luminosa sulla cybergamba che rende 20 E$ al mese. L'installazione può essere a carico dell'utente; lo sponsor può revocarla se si viola il contratto. Non si installa su una gamba di carne.",
+   "keepEffects": true
+  },
+  {
+   "name": "Cyberbraccio Lanciafulmini Radline Blitzkrieg",
+   "base": "dlc_the-12-days-of-cybermas/Blitzkrieg Arc-Thrower Cyberarm",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Un \"braccio\" solo di nome: un enorme cannone elettrico senza slot per opzioni. È uno Shotgun Esotico di Bassa Qualità a una mano che usa Armi Pesanti e spara una scarica a cartuccia a pallini da 4d6: niente Ferite Critiche, niente ablazione, e chi scende sotto 1 PF resta a 1 PF Privo di Sensi. Ogni colpo consuma una carica del MagnaSlot BatteryBrick (32 colpi, si ricarica in 1 ora; cambiarlo richiede un'Azione).",
+   "keepEffects": true
+  },
+  {
+   "name": "Radline MagnaSlot BatteryBrick",
+   "base": "dlc_the-12-days-of-cybermas/MagnaSlot BatteryBrick",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Batteria che va solo nel Cyberbraccio Lanciafulmini Blitzkrieg. Si ricarica in 1 ora.",
+   "keepEffects": true
+  },
+  {
+   "name": "Occhio d'Insetto",
+   "base": "dlc_the-12-days-of-cybermas/Bug Eye",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Grosso cyberocchio da insetto pieno di slot per opzioni. Borgware.",
+   "keepEffects": true
+  },
+  {
+   "name": "ChainRipp",
+   "base": "dlc_the-12-days-of-cybermas/ChainRipp",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Motosega a scomparsa nel cyberbraccio, con scarico integrato; si estrae e si ritrae senza Azione, ma intanto la mano di quel braccio non si usa. Accesa con un'Azione (resta accesa finché non la si spegne con un'altra Azione) è un'Arma da Mischia Molto Pesante Esotica a una mano di Qualità Eccellente; spenta è una normale Arma da Mischia Molto Pesante a una mano.",
+   "keepEffects": true
+  },
+  {
+   "name": "DeathTrance",
+   "base": "dlc_the-12-days-of-cybermas/DeathTrance",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Con un'Azione rallenta battito e respiro: a un'occhiata si sembra morti, ma si ha -4 a tutte le Azioni. Si disattiva con un'Azione. L'uso ripetuto può rendere la pelle pallida o bluastra. Per capire che non si è morti serve Tecnologia Medica VD 17 oppure Criminologia, Deduzione o Percezione VD 21.",
+   "keepEffects": true
+  },
+  {
+   "name": "Gang Jazzler",
+   "base": "dlc_the-12-days-of-cybermas/Gang Jazzler",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Con un'Azione di Strangolamento si punge il bersaglio afferrato con un ago elettrico a scomparsa: nessun danno, ma Prova di Resistere a Tortura/Droghe VD 13 o sviene per 1 minuto. La batteria (50 E$) va ricaricata per 1 ora dopo ogni uso. Non serve nessuna Prova per nasconderlo. Si può installare in un braccio di carne se è l'unico cyberware di quel braccio.",
+   "keepEffects": true
+  },
+  {
+   "name": "MonoVision",
+   "base": "dlc_the-12-days-of-cybermas/MonoVision",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Visore a ottica singola che sostituisce entrambi gli occhi; troppo grande per un Supporto MultiOttico. Le opzioni contano sempre come accoppiate. Se è l'unica fonte di vista, le penalità della Ferita Critica Occhio Perso raddoppiano. Borgware.",
+   "keepEffects": true
+  },
+  {
+   "name": "Chip Poser",
+   "base": "dlc_the-12-days-of-cybermas/Poser Chip",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Chipware che fa imitare voce e modi di una personalità programmata; dotazione standard delle gang di Poser. +4 a Recitazione quando si imita quella persona, +5 se lo si interpreta in modo convincente. 500 E$ per una celebrità; 1.000 E$ per una persona privata (servono almeno 10 ore di filmati).",
+   "keepEffects": true
+  },
+  {
+   "name": "Cybergambe Romanova",
+   "base": "dlc_the-12-days-of-cybermas/Romanova Cyberlegs",
+   "book": "DLC The 12 Days of Cybermas (solo inglese)",
+   "desc": "Cybergambe d'alta moda con una lama Artiglio nel tacco di ognuna (non si toglie). Il prezzo vale per la coppia; ogni gamba ha 3 slot per opzioni. La perdita di Umanità si tira una volta per la coppia, ma ogni gamba subisce Ferite Critiche e si ripara per conto suo.",
+   "keepEffects": true
+  },
+  {
+   "name": "Mitra ARS-5",
+   "base": "dlc_the-12-days-of-gunmas/ARS-5 Submachine Gun",
+   "book": "DLC The 12 Days of Gunmas (solo inglese)",
+   "desc": "Mitra completo di tutto: Collegamento Smartgun, Mirino a Visione Notturna a Infrarossi e Mirino da Cecchino (da aggiungere a mano dopo averlo dato al personaggio). Questi accessori non si possono smontare. (Errata Weapon Rebalance, 2026: non è più Insolito.)",
+   "keepEffects": true
+  },
+  {
+   "name": "Malorian Arms Sub-Flechette",
+   "base": "dlc_the-12-days-of-gunmas/Sub-Flechette Gun",
+   "book": "DLC The 12 Days of Gunmas (solo inglese)",
+   "desc": "Mitra che spara solo le sue munizioni Perforanti, che però ablano l'armatura di 4 quando infliggono danni. Ha un Collegamento Smartgun (da aggiungere a mano).",
+   "keepEffects": true
+  },
+  {
+   "name": "Munizioni Sub-Flechette",
+   "base": "dlc_the-12-days-of-gunmas/Sub-Flechette Rounds",
+   "book": "DLC The 12 Days of Gunmas (solo inglese)",
+   "desc": "Munizioni speciali solo per il Malorian Arms Sub-Flechette: ablano l'armatura di 4 PA per colpo.",
+   "keepEffects": true
+  },
+  {
+   "name": "Aegis",
+   "base": "dlc_woodchippers-garage/Aegis",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Non causa Ferite Critiche né ablazione; se ridurrebbe il bersaglio sotto 1 PF, lo lascia invece a 1 PF Privo di Sensi.",
+   "keepEffects": true
+  },
+  {
+   "name": "Archimedes",
+   "base": "dlc_woodchippers-garage/Archimedes",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Lanciarazzi che si usa con Pilotare Veicoli Aerei invece di Armi Pesanti, richiede il cyberware Mirino di Puntamento e spara solo Razzi Smart (uno incluso).",
+   "keepEffects": true
+  },
+  {
+   "name": "Lanciafiamme a Raffica",
+   "base": "dlc_woodchippers-garage/Burst Flamethrower",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Spara solo cartucce a pallini incendiarie, ma chi prende fuoco brucia per 4 PF a Turno. Può consumare tutte le munizioni rimaste per una palla di fuoco che esplode come una granata incendiaria; anche chi spara finisce in fiamme (Fuoco Mortale, da applicare a mano).",
+   "keepEffects": true
+  },
+  {
+   "name": "Lanciarazzi Ecologico",
+   "base": "dlc_woodchippers-garage/Enviro-launcher",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Lanciarazzi monouso. Dopo il colpo, con un'Azione si rompe una fiala che rilascia un enzima e distrugge del tutto l'arma entro un'ora.",
+   "keepEffects": true
+  },
+  {
+   "name": "Pistola Lanciarazzi di Segnalazione",
+   "base": "dlc_woodchippers-garage/Flare Gun",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Oltre alle normali granate spara razzi di segnalazione: nessun danno, ma sparati in aria si vedono da circa 5 km. Non si installa in un'Arma a Scomparsa. Il razzo usato va tolto a mano dall'inventario.",
+   "keepEffects": true
+  },
+  {
+   "name": "Sternmeyer M-02 Fucile Pesante",
+   "base": "dlc_woodchippers-garage/M-02 Heavy Rifle",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Arma Insolita. Spara solo le sue munizioni Perforanti (500 E$ per un tamburo da 80 colpi). Pur essendo Insolita ha 2 slot per accessori, utilizzabili solo per mirini (Errata Weapon Rebalance, 2026).",
+   "keepEffects": true,
+   "system": {
+    "installedItems": {
+     "allowedTypes": [
+      "itemUpgrade",
+      "ammo"
+     ],
+     "slots": 2
+    }
+   }
+  },
+  {
+   "name": "Munizioni M-02",
+   "base": "dlc_woodchippers-garage/M-02 Rounds",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Munizioni Perforanti solo per lo Sternmeyer M-02, in tamburi da 80 colpi.",
+   "keepEffects": true
+  },
+  {
+   "name": "Paintball (Biotossina)",
+   "base": "dlc_woodchippers-garage/Paintball (Biotoxin)",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Fatta legando insieme 3 fiale di Biotossina. Non infligge danni diretti quando colpisce.",
+   "keepEffects": true
+  },
+  {
+   "name": "Paintball (Veleno)",
+   "base": "dlc_woodchippers-garage/Paintball (Poison)",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Fatta legando insieme 3 fiale di Veleno. Non infligge danni diretti quando colpisce.",
+   "keepEffects": true
+  },
+  {
+   "name": "Lanciarazzi Tascabile",
+   "base": "dlc_woodchippers-garage/Pocket Launcher",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Quando è scarico si può occultare.",
+   "keepEffects": true
+  },
+  {
+   "name": "BudgetArms Triple Treat",
+   "base": "dlc_woodchippers-garage/Triple Treat",
+   "book": "DLC Woodchipper's Garage (solo inglese)",
+   "desc": "Lanciarazzi con un Lanciagranate Sottocanna Esotico fisso (da aggiungere a mano) che, come l'arma principale, è di Bassa Qualità. Entrambi possono sparare munizioni non base.",
+   "keepEffects": true
+  }
+ ]
+}

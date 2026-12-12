@@ -1,0 +1,377 @@
+{
+ "_nota": "Nomi e descrizioni italiane degli oggetti del Manuale Base che le traduzioni del sistema (babele/it) non coprono o lasciano in inglese. Chiave: nome inglese nel sistema. I nomi propri (marche, programmi, droghe) restano come nel Manuale Base italiano. Una chiave \"<pack>/<nome>\" vale solo per quel pack.",
+ "Kevlar® (Body)": {
+  "desc": "Abbigliamento standard in Kevlar®. Nessuna penalità."
+ },
+ "Kevlar® (Head)": {
+  "desc": "Kevlar® standard per la testa. Nessuna penalità."
+ },
+ "Metalgear® (Body)": {
+  "desc": "L'armatura più pesante e potente in circolazione. -4 a RIF, DES e VEL."
+ },
+ "Metalgear® (Head)": {
+  "desc": "L'armatura più pesante e potente in circolazione, per la testa. -4 a RIF, DES e VEL."
+ },
+ "Bow": {
+  "desc": "Arco standard; si ricarica come parte dell'Azione di Attacco."
+ },
+ "Bow (Excellent)": {
+  "desc": "Arco di Alta Qualità; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+ },
+ "Bow (Poor)": {
+  "desc": "Arco di Bassa Qualità; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Crossbow": {
+  "desc": "Balestra standard; si ricarica come parte dell'Azione di Attacco."
+ },
+ "Crossbow (Excellent)": {
+  "desc": "Balestra di Alta Qualità; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+ },
+ "Crossbow (Poor)": {
+  "desc": "Balestra di Bassa Qualità; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+ },
+ "Constitutional Arms Hurricane Assault Weapon": {
+  "name": "Arma d'Assalto Constitutional Arms Hurricane",
+  "desc": "Shotgun Insolito con CF 2. Non può fare Colpi Mirati e richiede FIS 11 o più, salvo se montato su un supporto."
+ },
+ "Kendachi Mono-Three": {
+  "desc": "Arma da Mischia Molto Pesante Insolita, di Alta Qualità, a due mani: una katana high-tech che ignora qualsiasi armatura sotto PA 11."
+ },
+ "Militech \"Cowboy\" U-56 Grenade Launcher": {
+  "name": "Lanciagranate Militech \"Cowboy\" U-56",
+  "desc": "Lanciagranate Insolito con CF 2 e quattro granate. Richiede FIS 11 o più, salvo se montato su un supporto."
+ },
+ "Rhinemetall EMG-86 Railgun": {
+  "desc": "Fucile d'Assalto Insolito. Non può fare Colpi Mirati né Fuoco Automatico. Richiede FIS 11 o più, salvo se montato su un supporto. Ignora qualsiasi armatura sotto PA 11 (il sistema non lo applica da solo: va gestito a mano sui bersagli corazzati)."
+ },
+ "Tsunami Arms Helix": {
+  "desc": "Fucile d'Assalto Insolito solo a Fuoco Automatico. 40 colpi, ne usa 20 per attacco, moltiplicatore fino a ×5. Richiede FIS 11 o più, salvo se montato su un supporto."
+ },
+ "Arasaka Minami 10": {
+  "desc": "Mitra occultabile. +1 all'Attacco."
+ },
+ "Arasaka Rapid Assault": {
+  "desc": "Shotgun per ogni impiego."
+ },
+ "Arasaka WSSA Sniper System": {
+  "desc": "Fucile di precisione a lunga distanza, caricatore da 4 colpi. +1 all'Attacco."
+ },
+ "Chadran Arms City Reaper": {
+  "desc": "Mitra Pesante, troppo grande per essere occultato. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Chadran Arms Jungle Reaper": {
+  "desc": "Fucile d'Assalto d'ordinanza. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Dai Lung Magnum": {
+  "desc": "Pistola Pesante occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+ },
+ "Dai Lung Streetmaster": {
+  "desc": "Pistola Media occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+ },
+ "Eagletech Bearcat": {
+  "desc": "Arco pieghevole con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+ },
+ "Eagletech Scorpion": {
+  "desc": "Balestra affusolata con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco. +1 alla Prova di Attacco."
+ },
+ "Eagletech Striker": {
+  "desc": "Balestra con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco."
+ },
+ "Eagletech Tomcat": {
+  "desc": "Arco con il marchio Eagletech; si ricarica come parte dell'Azione di Attacco."
+ },
+ "Federated Arms Super Chief": {
+  "desc": "Pistola Molto Pesante, non occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+ },
+ "Federated Arms Tech-Assault III": {
+  "desc": "Mitra occultabile. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Federated Arms X-9mm": {
+  "desc": "Pistola Media occultabile."
+ },
+ "GunMart Home Defender": {
+  "desc": "Shotgun per ogni impiego. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "GunMart Hunter": {
+  "desc": "Balestra di Bassa Qualità con il marchio GunMart; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarla."
+ },
+ "GunMart Sherwood": {
+  "desc": "Arco di Bassa Qualità con il marchio GunMart; si ricarica come parte dell'Azione di Attacco. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "GunMart Snipe-Star": {
+  "desc": "Fucile di precisione a lunga distanza, caricatore da 4 colpi. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Militech Avenger": {
+  "desc": "Pistola Media occultabile. +1 all'Attacco."
+ },
+ "Militech Boomer Buster": {
+  "desc": "Pistola Molto Pesante, non occultabile. +1 all'Attacco."
+ },
+ "Militech Bulldog": {
+  "desc": "Shotgun per ogni impiego. +1 all'Attacco."
+ },
+ "Militech Dragon": {
+  "desc": "Fucile d'Assalto d'ordinanza. +1 all'Attacco."
+ },
+ "Militech Hotshot": {
+  "desc": "Lanciarazzi per quando serve l'artiglieria pesante. +1 all'Attacco."
+ },
+ "Militech Mini-Gat": {
+  "desc": "Mitra occultabile."
+ },
+ "Militech Mini-Grenade": {
+  "desc": "Lanciagranate ad alto impatto, compatibile con molti tipi di granate."
+ },
+ "Militech Ronin": {
+  "desc": "Fucile d'Assalto d'ordinanza."
+ },
+ "Militech Urban": {
+  "desc": "Lanciarazzi per quando serve l'artiglieria pesante."
+ },
+ "Militech Viper": {
+  "desc": "Mitra Pesante, troppo grande per essere occultato. +1 all'Attacco."
+ },
+ "Mustang Arms Mark III": {
+  "desc": "Pistola Pesante occultabile."
+ },
+ "Nomad Long Rifle": {
+  "desc": "Fucile di precisione a lunga distanza, molto usato dai Nomadi. Caricatore da 4 colpi."
+ },
+ "Nova Cityhunter": {
+  "desc": "Pistola Pesante occultabile. +1 all'Attacco."
+ },
+ "Sternmeyer P-35": {
+  "desc": "Pistola Molto Pesante, non occultabile."
+ },
+ "Sternmeyer SMG-21": {
+  "desc": "Mitra Pesante, troppo grande per essere occultato."
+ },
+ "Towa Manufacturing Type-G": {
+  "desc": "Lanciagranate ad alto impatto, compatibile con molti tipi di granate. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Towa Manufacturing Type-R": {
+  "desc": "Lanciarazzi per quando serve l'artiglieria pesante. Con un 1 sull'Attacco (Fallimento Critico) si inceppa e serve un'Azione per sbloccarlo."
+ },
+ "Tsunami Arms Type-18": {
+  "desc": "Lanciagranate ad alto impatto, compatibile con molti tipi di granate. +1 all'Attacco."
+ },
+ "Light Tattoo": {
+  "desc": "Tatuaggi luminosi. +2 a Guardaroba e Stile con almeno tre installati."
+ },
+ "Superchrome® Covering (Cyber Arm)": {
+  "name": "Copertura Superchrome® (Cyberbraccio)",
+  "desc": "Rivestimento metallico per il cyberbraccio. +2 a Guardaroba e Stile. Gli effetti di più coperture Superchrome® non si sommano: con più di una installata vanno gestiti a mano nella scheda Effetti."
+ },
+ "Superchrome® Covering (Cyber Leg)": {
+  "name": "Copertura Superchrome® (Cybergamba)",
+  "desc": "Rivestimento metallico per la cybergamba. +2 a Guardaroba e Stile. Gli effetti di più coperture Superchrome® non si sommano: con più di una installata vanno gestiti a mano nella scheda Effetti."
+ },
+ "Armored Chassis": {
+  "name": "Telaio Corazzato",
+  "desc": "Per tutti i veicoli. Porta la corazza del veicolo a PA 13; non riguarda i vetri."
+ },
+ "AV-4 Engine Upgrade": {
+  "name": "Motore da AV-4",
+  "desc": "Per tutti i veicoli terrestri. Aggiunge i propulsori di un aerodyne e permette di volare: in volo Velocità Narrativa 322 km/h e Velocità in Combattimento 40. In aria si guida con Pilotare Veicoli Aerei."
+ },
+ "Backup Drive": {
+  "name": "Unità di Backup",
+  "desc": "Salva i Programmi non Black ICE quando vengono distrutti; il Netrunner può reinstallarli con un'Azione nel mondo reale."
+ },
+ "Bayonet": {
+  "name": "Baionetta",
+  "desc": "Un'idea vecchia che funziona ancora: l'arma si può usare come Arma da Mischia Leggera. Con la baionetta montata l'arma non si può occultare sotto i vestiti."
+ },
+ "Bulletproof Glass": {
+  "name": "Vetri Antiproiettile",
+  "desc": "Per tutti i veicoli. Tutti i vetri contano come copertura da 15 PF; preso una seconda volta, 30 PF. Ogni finestrino subisce danni separatamente."
+ },
+ "Combat Plow": {
+  "name": "Rostro",
+  "desc": "Per tutti i veicoli terrestri e marini, tranne moto e moto d'acqua. Speronando con il muso il veicolo non subisce danni e nessuno a bordo subisce la Ferita Critica Colpo di Frusta. Se nello stesso Turno si è usato il NOS si infliggono 2d6 danni da speronamento in più."
+ },
+ "Communications Center": {
+  "name": "Centro Comunicazioni",
+  "desc": "Per tutti i veicoli. Console touchscreen che funziona da Agent, con un vano che contiene 6 Radiocomunicatori, 6 Codificatori/Decodificatori, un Radio Scanner/Lettore Musicale, un Localizzatore con 6 traccianti e un Registratore Audio."
+ },
+ "Deployable Spike Strip": {
+  "name": "Striscia Chiodata Estraibile",
+  "desc": "Per tutte le auto. Con un'Azione il conducente stende una striscia chiodata: i veicoli con pneumatici che lo seguono da vicino fanno una Prova di Guidare Veicoli Terrestri VD 17 o subiscono 4d6 danni come su un punto debole. Una striscia di ricambio costa 10 €$."
+ },
+ "Drum Magazine (Assault Rifle)": {
+  "name": "Caricatore a Tamburo (Fucile d'Assalto)",
+  "desc": "Porta il caricatore a 45 colpi."
+ },
+ "Drum Magazine (Grenade Launcher)": {
+  "name": "Caricatore a Tamburo (Lanciagranate)",
+  "desc": "Porta il caricatore a 6 granate."
+ },
+ "Drum Magazine (Heavy Pistol)": {
+  "name": "Caricatore a Tamburo (Pistola Pesante)",
+  "desc": "Porta il caricatore a 28 colpi."
+ },
+ "Drum Magazine (Heavy SMG)": {
+  "name": "Caricatore a Tamburo (Mitra Pesante)",
+  "desc": "Porta il caricatore a 60 colpi."
+ },
+ "Drum Magazine (Medium Pistol)": {
+  "name": "Caricatore a Tamburo (Pistola Media)",
+  "desc": "Porta il caricatore a 36 colpi."
+ },
+ "Drum Magazine (Rocket Launcher)": {
+  "name": "Caricatore a Tamburo (Lanciarazzi)",
+  "desc": "Porta il caricatore a 3 razzi."
+ },
+ "Drum Magazine (Shotgun)": {
+  "name": "Caricatore a Tamburo (Shotgun)",
+  "desc": "Porta il caricatore a 16 colpi."
+ },
+ "Drum Magazine (SMG)": {
+  "name": "Caricatore a Tamburo (Mitra)",
+  "desc": "Porta il caricatore a 50 colpi."
+ },
+ "Drum Magazine (Sniper Rifle)": {
+  "name": "Caricatore a Tamburo (Fucile di Precisione)",
+  "desc": "Porta il caricatore a 12 colpi."
+ },
+ "Drum Magazine (Very Heavy Pistol)": {
+  "name": "Caricatore a Tamburo (Pistola Molto Pesante)",
+  "desc": "Porta il caricatore a 28 colpi."
+ },
+ "Enhanced Interface Plug Integration": {
+  "name": "Integrazione Migliorata dei Connettori di Interfaccia",
+  "desc": "Per tutte le moto. Guidando con i Connettori di Interfaccia, chi ha RIF 8 o più può schivare come a piedi quando lui, un passeggero o la moto sono attaccati; se schiva per un passeggero, quella diventa la sua difesa."
+ },
+ "Extended Magazine (Assault Rifle)": {
+  "name": "Caricatore Esteso (Fucile d'Assalto)",
+  "desc": "Porta il caricatore a 35 colpi."
+ },
+ "Extended Magazine (Grenade Launcher)": {
+  "name": "Caricatore Esteso (Lanciagranate)",
+  "desc": "Porta il caricatore a 4 granate."
+ },
+ "Extended Magazine (Heavy Pistol)": {
+  "name": "Caricatore Esteso (Pistola Pesante)",
+  "desc": "Porta il caricatore a 14 colpi."
+ },
+ "Extended Magazine (Heavy SMG)": {
+  "name": "Caricatore Esteso (Mitra Pesante)",
+  "desc": "Porta il caricatore a 50 colpi."
+ },
+ "Extended Magazine (Medium Pistol)": {
+  "name": "Caricatore Esteso (Pistola Media)",
+  "desc": "Porta il caricatore a 18 colpi."
+ },
+ "Extended Magazine (Rocket Launcher)": {
+  "name": "Caricatore Esteso (Lanciarazzi)",
+  "desc": "Porta il caricatore a 2 razzi."
+ },
+ "Extended Magazine (Shotgun)": {
+  "name": "Caricatore Esteso (Shotgun)",
+  "desc": "Porta il caricatore a 8 colpi."
+ },
+ "Extended Magazine (SMG)": {
+  "name": "Caricatore Esteso (Mitra)",
+  "desc": "Porta il caricatore a 40 colpi."
+ },
+ "Extended Magazine (Sniper Rifle)": {
+  "name": "Caricatore Esteso (Fucile di Precisione)",
+  "desc": "Porta il caricatore a 8 colpi."
+ },
+ "Extended Magazine (Very Heavy Pistol)": {
+  "name": "Caricatore Esteso (Pistola Molto Pesante)",
+  "desc": "Porta il caricatore a 14 colpi."
+ },
+ "Grenade Launcher Underbarrel": {
+  "name": "Lanciagranate Sottocanna",
+  "desc": "Funziona come un Lanciagranate standard con caricatore da 1. Si usa a due mani e occupa 2 slot per accessori; montato, l'arma non si può occultare sotto i vestiti. Eredita i modificatori dell'arma su cui è montato, come altri accessori e qualità."
+ },
+ "Heavy Chassis": {
+  "name": "Telaio Pesante",
+  "desc": "Per tutti i veicoli tranne moto, moto d'acqua e girocotteri. +20 PS al veicolo (non ai vetri) e capacità di traino fino a 10 tonnellate."
+ },
+ "Housing Capacity": {
+  "name": "Alloggio",
+  "desc": "Per Aerozep, AV-4, Cabinati, Auto e Yacht. Su un'auto o un AV-4 aggiunge una zona notte con un letto, bagno con doccia e un cucinino; su Cabinato, Yacht o Aerozep aggiunge una stanza."
+ },
+ "Hover Upgrade": {
+  "name": "Hovercraft",
+  "desc": "Per tutti i veicoli terrestri. Aggiunge ventole che permettono di attraversare l'acqua a 24 km/h di Velocità Narrativa e 10 di Velocità in Combattimento."
+ },
+ "KRASH Barrier": {
+  "name": "Barriera KRASH",
+  "desc": "Il Cyberdeck è immune agli effetti che costringono il Netrunner a Scollegarsi, in modo sicuro o no."
+ },
+ "NOS": {
+  "desc": "Per tutti i veicoli. Una bombola di protossido d'azoto: guidando si può usare l'Azione per un Movimento in più. Installabile più volte; ogni bombola si usa una volta al giorno."
+ },
+ "Onboard Flamethrower": {
+  "name": "Lanciafiamme di Bordo",
+  "desc": "Per tutti i veicoli. Lanciafiamme montato davanti, di lato o dietro; il conducente spara con un'Azione. Non si ricarica guidando e non accetta accessori. Installabile più volte."
+ },
+ "Onboard Machine Gun": {
+  "name": "Mitragliatrice di Bordo",
+  "desc": "Per tutti i veicoli. Fucile d'Assalto da 30 colpi solo a Fuoco Automatico, montato davanti; il conducente spara con un'Azione. Non si ricarica guidando e non accetta accessori. Installabile più volte."
+ },
+ "Onboard Melee Weapon": {
+  "name": "Arma da Mischia di Bordo",
+  "desc": "Per tutti i veicoli terrestri e marini. Arma da Mischia Molto Pesante montata davanti, di lato o dietro; il conducente attacca con un'Azione. Non si può smontare. Installabile più volte."
+ },
+ "Onboard Rocket Pod": {
+  "name": "Lanciarazzi di Bordo",
+  "desc": "Per tutti i veicoli tranne moto, moto d'acqua e girocotteri. Lanciarazzi con tamburo da tre razzi montato davanti; il conducente spara con un'Azione. Non si ricarica guidando e non accetta accessori. Installabile più volte."
+ },
+ "Seating Upgrade": {
+  "name": "Sedili Aggiuntivi",
+  "desc": "Per tutti i veicoli. Due posti in più, anche come sidecar esterno o come sedili eiettabili con paracadute. Installabile più volte, tranne su moto, moto d'acqua e girocotteri."
+ },
+ "Security Upgrade": {
+  "name": "Sicurezza Migliorata",
+  "desc": "Per tutti i veicoli. Serrature a DNA: si aprono con i dati biometrici giusti o con Elettronica e Sicurezza VD 17; chi fallisce subisce danni come da un Manganello Elettrico. Da fermo il veicolo è mimetizzato: notarlo richiede Percezione VD 17."
+ },
+ "Shotgun Underbarrel": {
+  "name": "Shotgun Sottocanna",
+  "desc": "Funziona come uno Shotgun standard con caricatore da 2. Si usa a due mani e occupa 2 slot per accessori; montato, l'arma non si può occultare sotto i vestiti. Eredita i modificatori dell'arma su cui è montato, come altri accessori e qualità."
+ },
+ "Smuggling Upgrade": {
+  "name": "Upgrade da Contrabbandiere",
+  "desc": "Per tutti i veicoli. Due Fondine Nascoste e un ampio scomparto segreto, che si scoprono con Nascondere/Trovare Oggetti VD 17. Installabile più volte, tranne su moto, moto d'acqua e girocotteri."
+ },
+ "Sniping Scope": {
+  "name": "Mirino di Precisione",
+  "desc": "Permette di vedere dettagli fino a 800 m. +1 ai Colpi Singoli e ai Colpi Mirati contro bersagli oltre 50 m."
+ },
+ "Vehicle Heavy Weapon Mount": {
+  "name": "Supporto per Arma Pesante",
+  "desc": "Per tutti i veicoli tranne moto, moto d'acqua e girocotteri. Uno dei sedili diventa un supporto girevole per qualsiasi arma a distanza a due mani; un passeggero spara e ricarica con un'Azione. L'arma si monta o smonta con un'Azione."
+ },
+ "Rocket Launcher (Excellent)": {
+  "name": "Lanciarazzi (Eccellente)"
+ },
+ "Foreign Object (H)": {
+  "name": "Corpo Estraneo (Testa)"
+ },
+ "Difficult Skill Chip": {
+  "name": "Chip Abilità (Difficile)"
+ },
+ "Shoulder Cam": {
+  "name": "Videocamera da Spalla"
+ },
+ "core_programs/Sword": {
+  "name": "Sword"
+ },
+ "Brain Injury": {
+  "name": "Trauma Cranico",
+  "desc": "-2 a tutte le Azioni. La Penalità Base al Tiro della Morte aumenta di 1."
+ },
+ "Concussion": {
+  "name": "Commozione Cerebrale",
+  "desc": "-2 a tutte le Azioni. Il Rimedio Rapido ne annulla subito gli effetti."
+ },
+ "Lost Eye": {
+  "name": "Occhio Perso"
+ },
+ "Lost Ear": {
+  "name": "Orecchio Perso"
+ }
+}

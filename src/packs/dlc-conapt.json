@@ -1,0 +1,23 @@
+{
+  "label": "Conapt Corporativi e Monolocali",
+  "group": "dlc",
+  "book": "DLC Conapt Corporativi e Monolocali",
+  "items": [
+    { "name": "Arredo: Couture Creativa", "type": "gear", "page": 7, "price": 100, "folder": "Arredo",
+      "desc": "Arredamento minimo di recupero per una stanza (prezzo per stanza): letti surplus militari, scrivania da mercatino, scaffali fatti con casse di Kibble. Funziona, ma non fa bella impressione." },
+    { "name": "Arredo: Appartamento Affabile", "type": "gear", "page": 7, "price": 500, "folder": "Arredo",
+      "desc": "Mobili da montare per una stanza (prezzo per stanza): letto, comò, scrivania o poltrona-letto. È il mobilio base di molti Conapt Corporativi e Monolocali; il padrone di casa non sostituisce i pezzi rotti e fa pagare quelli venduti." },
+    { "name": "Arredo: Decorazione Desiderabile", "type": "gear", "page": 7, "price": 1000, "folder": "Arredo",
+      "desc": "Arredamento di buon livello per una stanza (prezzo per stanza): testata del letto, un vero divano, elettrodomestici affidabili e qualche opera originale di artisti locali, che con un po' di fortuna è anche un investimento." },
+    { "name": "Continental Brands Real Instant Coffee™", "type": "gear", "page": 7, "price": 100, "brand": "Continental Brands", "folder": "Accessori per la Casa",
+      "desc": "Mezzo chilo di caffè istantaneo fatto con chicchi veri: ventiquattro tazzine a pacchetto." },
+    { "name": "Continental Brands SmartOven", "type": "gear", "page": 8, "price": 1000, "brand": "Continental Brands", "folder": "Accessori per la Casa",
+      "desc": "Forno robotizzato che sforna pasti caldi premendo un tasto. Va ricaricato di Kibble una volta al mese (costo compreso nello Stile di Vita Kibble). Rende il Kibble un po' più mangiabile ma non migliora gli effetti dello Stile di Vita. La visita mensile del tecnico per la ricarica è inclusa negli Stili di Vita superiori al Kibble." },
+    { "name": "K-Tech Soluzione Insonorizzante Universale", "type": "gear", "page": 8, "price": 1000, "brand": "K-Tech", "folder": "Accessori per la Casa",
+      "desc": "Pannelli insonorizzanti quasi invisibili, prezzo per stanza. Impossibile origliare attraverso di essi senza Udito Amplificato o un dispositivo analogo. I tecnici arrivano sempre in ritardo e pretendono una mancia di almeno 20 E$." },
+    { "name": "Kendachi Doccia PressureTech", "type": "gear", "page": 8, "price": 500, "brand": "Kendachi", "folder": "Accessori per la Casa",
+      "desc": "Doccia ad altissima pressione: ogni 20 minuti alla massima potenza infligge 1 danno a chi non ha protezioni. Chi indossa un'armatura o ha Skin Weave, Armatura Subdermale o simili non subisce danni." },
+    { "name": "Segotari Virtual Barbeque", "type": "gear", "page": 8, "price": 500, "brand": "Segotari", "folder": "Accessori per la Casa",
+      "desc": "Videogioco multiplayer di barbecue virtuale con lezioni ed app di progressi. Non insegna davvero a grigliare, ma è un buon modo per stringere amicizie, soprattutto fra Corporativi." }
+  ]
+}

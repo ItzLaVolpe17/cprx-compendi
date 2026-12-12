@@ -1,0 +1,14 @@
+{
+  "name": "cprx-compendi-tools",
+  "private": true,
+  "type": "module",
+  "description": "Build and check tools for the cprx-compendi Foundry module",
+  "scripts": {
+    "check": "node check.mjs",
+    "build": "node build.mjs",
+    "extract-system": "node extract-system.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.3"
+  }
+}

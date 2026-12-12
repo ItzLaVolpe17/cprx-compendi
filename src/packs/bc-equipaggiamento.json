@@ -1,0 +1,292 @@
+{
+  "label": "Black Chrome — Equipaggiamento, App e Telai Lineari",
+  "group": "black-chrome",
+  "book": "Black Chrome",
+  "items": [
+    {
+      "name": "4Tify",
+      "base": "black-chrome_upgrades/4Tify",
+      "page": 13,
+      "price": 100,
+      "brand": "SecSystems",
+      "folder": "App",
+      "desc": "App per Agent: scansiona una copertura per trovarne i punti deboli; il prossimo attacco contro di essa infligge +1d6."
+    },
+    {
+      "name": "Digital Gladiator",
+      "base": "black-chrome_upgrades/Digital Gladiator",
+      "page": 12,
+      "price": 20,
+      "brand": "Segotari",
+      "folder": "App",
+      "desc": "App per Agent: duelli tra Solitari virtuali. Regole di creazione e combattimento nel manuale."
+    },
+    {
+      "name": "NCPD Database Criminale",
+      "base": "black-chrome_upgrades/NCPD Crime Database",
+      "page": 13,
+      "price": 500,
+      "brand": "NCPD",
+      "folder": "App",
+      "desc": "App per Agent (serve la CitiNet di Night City): consulta le fedine penali."
+    },
+    {
+      "name": "Trauma Team Medscan",
+      "base": "black-chrome_upgrades/Trauma Team MedScan",
+      "page": 14,
+      "price": 20,
+      "brand": "Trauma Team North America",
+      "folder": "App",
+      "desc": "App per Agent (serve la CitiNet): mette in contatto con uno specialista remoto del Trauma Team; la consulenza si paga a parte, e a prezzo maggiore guida un intervento completo di 4 ore. Costi e procedure nel manuale."
+    },
+    {
+      "name": "Ziggurat Database Urbano",
+      "base": "black-chrome_upgrades/Ziggurat City Database",
+      "page": 14,
+      "price": 100,
+      "brand": "Ziggurat",
+      "folder": "App",
+      "desc": "App per Agent: guida completa a una città, +1 alle Prove di Conoscenza della Zona sui suoi quartieri e comunità."
+    },
+    {
+      "name": "Altoparlante KillStrom Typhoid",
+      "base": "black-chrome_gear/KillStrom Typhoid Speaker",
+      "page": 41,
+      "price": 500,
+      "brand": "KillStrom Music",
+      "folder": "Equipaggiamento",
+      "desc": "Collegato all'Amplificatore Sonic Boom ne aumenta potenza e portata: sale la VD della Prova di Resistere a Tortura/Droghe."
+    },
+    {
+      "name": "Amplificatore KillStrom Sonic Boom",
+      "base": "black-chrome_gear/KillStrom Sonic Boom Amp",
+      "page": 40,
+      "price": 1000,
+      "brand": "KillStrom Music",
+      "folder": "Equipaggiamento",
+      "desc": "Collegato a uno strumento, con un'Azione costringe tutti i vicini a una Prova di Resistere a Tortura/Droghe. Spacca i timpani, letteralmente."
+    },
+    {
+      "name": "ChipVault",
+      "base": "black-chrome_gear/ChipVault by SecSystems",
+      "page": 44,
+      "price": 100,
+      "brand": "SecSystems",
+      "folder": "Equipaggiamento",
+      "desc": "Custodia SecSystems per 8 chip, immuni agli EMP finché sono dentro."
+    },
+    {
+      "name": "Chitarra Elettrica Laser Light",
+      "base": "black-chrome_gear/Laser Light Electric Guitar",
+      "page": 41,
+      "price": 1000,
+      "brand": "Laser Light",
+      "folder": "Equipaggiamento",
+      "desc": "+1 alle Prove di Musica (Chitarra); imbracciata conta come un Tatuaggio Luminoso.",
+      "keepEffects": true
+    },
+    {
+      "name": "Drink Master 3000",
+      "base": "black-chrome_gear/Drink Master 3000",
+      "page": 42,
+      "price": 1000,
+      "brand": "Hammered Industries",
+      "folder": "Equipaggiamento",
+      "desc": "Prepara 10 bevande scelte da una libreria di 3.000 prima di doverlo ricaricare. Sa fare anche lo Smash."
+    },
+    {
+      "name": "Everest VentureWare AirWell 50",
+      "base": "black-chrome_gear/Everest VentureWare AirWell 50",
+      "page": 48,
+      "price": 100,
+      "brand": "Everest VentureWare",
+      "folder": "Equipaggiamento",
+      "desc": "Estrae dall'aria abbastanza acqua per una persona."
+    },
+    {
+      "name": "Everest VentureWare One Touch Habitat",
+      "base": "black-chrome_gear/Everest VentureWare One Touch Habitat",
+      "page": 48,
+      "price": 100,
+      "brand": "Everest VentureWare",
+      "folder": "Equipaggiamento",
+      "desc": "Tenda che si monta da sola: protegge dall'esposizione e conta come dormire all'aperto o per strada."
+    },
+    {
+      "name": "Fondina RapiDeploy",
+      "base": "black-chrome_gear/RapiDeploy Sheath",
+      "page": 47,
+      "price": 500,
+      "brand": "Gambler Workshop",
+      "folder": "Equipaggiamento",
+      "desc": "+2 a Nascondere/Trovare Oggetti per occultare un'arma già occultabile.",
+      "keepEffects": true
+    },
+    {
+      "name": "Jeeves Custodia per Abiti",
+      "base": "black-chrome_gear/Jeeves Executive Garment Bag",
+      "page": 43,
+      "price": 1000,
+      "brand": "Nu-Tek",
+      "folder": "Equipaggiamento",
+      "desc": "Custodia che protegge, pulisce e ripara un capo d'abbigliamento o un'armatura alla volta."
+    },
+    {
+      "name": "KTech Doberman 500",
+      "base": "black-chrome_gear/KTech Doberman 500",
+      "page": 45,
+      "price": 5000,
+      "brand": "KTech",
+      "folder": "Equipaggiamento",
+      "desc": "Drone personale a forma di cane collegabile a un Agent. Sì, si può accarezzare."
+    },
+    {
+      "name": "Lubrificante SovOil Industriale",
+      "base": "black-chrome_gear/SovOil Industrial Lubricant",
+      "page": 56,
+      "price": 10,
+      "brand": "SovOil",
+      "folder": "Equipaggiamento",
+      "desc": "Lubrificante industriale in una lattina di formato comodo."
+    },
+    {
+      "name": "Lubrificante SovOil Medico",
+      "base": "black-chrome_gear/SovOil Medical Lubricant",
+      "page": 56,
+      "price": 10,
+      "brand": "SovOil",
+      "folder": "Equipaggiamento",
+      "desc": "Lubrificante medico in una lattina di formato comodo."
+    },
+    {
+      "name": "Lubrificante SovOil Personale",
+      "base": "black-chrome_gear/SovOil Personal Lubricant",
+      "page": 56,
+      "price": 10,
+      "brand": "SovOil",
+      "folder": "Equipaggiamento",
+      "desc": "Lubrificante personale in una lattina di formato comodo."
+    },
+    {
+      "name": "Microfono KillStrom Banshee",
+      "base": "black-chrome_gear/KillStrom Banshee Microphone",
+      "page": 40,
+      "price": 1000,
+      "brand": "KillStrom Music",
+      "folder": "Equipaggiamento",
+      "desc": "Microfono a cuffia senza fili: +2 a Musica (Canto), non cumulabile con altri bonus a Musica.",
+      "keepEffects": true
+    },
+    {
+      "name": "Multi-Mixer Mr. Biscuit",
+      "base": "black-chrome_gear/Mr. Biscuit Multi-Food Processor",
+      "page": 49,
+      "price": 500,
+      "brand": "Everest VentureWare",
+      "folder": "Equipaggiamento",
+      "desc": "Nutre fino a 10 persone fuori città."
+    },
+    {
+      "name": "Petrochem Nitro Ultra9",
+      "base": "black-chrome_gear/Petrochem Nitro Ultra9",
+      "page": 49,
+      "price": 100,
+      "brand": "Petrochem",
+      "folder": "Equipaggiamento",
+      "desc": "Si versa nel serbatoio di un veicolo con un'Azione: più prestazioni a scapito della sicurezza."
+    },
+    {
+      "name": "Respiratore Hydrosubsidium Aqualung",
+      "base": "black-chrome_gear/Hydrosubsidium Universal Aqualung",
+      "page": 42,
+      "price": 5000,
+      "brand": "Hydrosubsidium Inc.",
+      "folder": "Equipaggiamento",
+      "desc": "Permette di respirare sott'acqua entro 10 m dalla superficie."
+    },
+    {
+      "name": "Shower•in•a•Can",
+      "base": "black-chrome_gear/Shower•in•a•Can",
+      "page": 38,
+      "price": 10,
+      "brand": "Biotechnica",
+      "folder": "Equipaggiamento",
+      "desc": "Deodorante spray che disinfetta e deodora. Un uso per bomboletta."
+    },
+    {
+      "name": "Streetcase della SecSystem",
+      "base": "black-chrome_gear/Streetcase by SecSystems",
+      "page": 47,
+      "price": 500,
+      "brand": "SecSystems",
+      "folder": "Equipaggiamento",
+      "desc": "Valigetta con tanti scomparti di facile accesso per tutto quello che serve a restare al sicuro."
+    },
+    {
+      "name": "Triti-Fizz",
+      "base": "black-chrome_gear/Triti-Fizz",
+      "page": 124,
+      "price": 10,
+      "brand": "Continental Brands",
+      "folder": "Equipaggiamento",
+      "desc": "La bibita gassata preferita del Nord America."
+    },
+    {
+      "name": "WorldSat Aerial Sphere",
+      "base": "black-chrome_gear/WorldSat Aerial Sphere",
+      "page": 50,
+      "price": 1000,
+      "brand": "WorldSat",
+      "folder": "Equipaggiamento",
+      "desc": "Una volta montata dà accesso alla CitiNet entro 80 km dalla città o da un'altra Sphere già collegata."
+    },
+    {
+      "name": "Zetatech Porta-Printer",
+      "base": "black-chrome_gear/Zetatech Porta-Printer",
+      "page": 43,
+      "price": 1000,
+      "brand": "Zetatech",
+      "folder": "Equipaggiamento",
+      "desc": "Officina in miniatura: un Tecnico con gli attrezzi può usare le specializzazioni Upgrade e Fabbricare ovunque."
+    },
+    {
+      "name": "Telaio Lineare EL-F4-NT",
+      "base": "black-chrome_gear/EL-F4-NT Linear Frame",
+      "page": 55,
+      "price": 5000,
+      "brand": "Zhirafa",
+      "folder": "Telai Lineari",
+      "desc": "Esoscheletro da edilizia, solo esterno: porta il FIS a 12 finché è indossato (senza cambiare PF e Tiro della Morte). Ha un paio di Attrezzi da Tecnico integrati.",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare Fūma Kotarō",
+      "base": "black-chrome_gear/Fūma Kotarō Linear Frame",
+      "page": 52,
+      "price": 5000,
+      "folder": "Telai Lineari",
+      "desc": "Esoscheletro che richiede 2 Connettori d'Interfaccia: porta il FIS a 12 finché è collegato (senza cambiare PF e Tiro della Morte) e dà +2 a Furtività. Armi integrate estraibili senza Azioni e occultate senza Prove: due Armi da Mischia Pesanti Insolite di Qualità Eccellente, oppure una Leggera e una Pesante.",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare LF-001 SWAT",
+      "base": "black-chrome_gear/LF-001 SWAT Linear Frame",
+      "page": 53,
+      "price": 5000,
+      "brand": "Polska CyberTechnologies",
+      "folder": "Telai Lineari",
+      "desc": "Esoscheletro che richiede 2 Connettori d'Interfaccia: porta il FIS a 12 finché è collegato (senza cambiare PF e Tiro della Morte) e ignora la penalità di movimento per arrampicarsi e nuotare.",
+      "keepEffects": true
+    },
+    {
+      "name": "Telaio Lineare Vermilion",
+      "base": "black-chrome_gear/Vermilion Linear Frame",
+      "page": 54,
+      "price": 5000,
+      "brand": "Wyzard Technologies",
+      "folder": "Telai Lineari",
+      "desc": "Esoscheletro che richiede 2 Connettori d'Interfaccia: porta il FIS a 12 finché è collegato (senza cambiare PF e Tiro della Morte), nessuna penalità per saltare e funziona come un paio di Piedi Skate.",
+      "keepEffects": true
+    }
+  ]
+}

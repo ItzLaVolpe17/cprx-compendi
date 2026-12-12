@@ -1,0 +1,17 @@
+{
+  "label": "DLC — Meteo di Night City",
+  "group": "dlc",
+  "book": "DLC Meteo di Night City",
+  "items": [
+    { "name": "Fodera Refrigerante per Giacca", "base": "dlc_night-city-weather/Hot-Weather Jacket Lining", "page": 6, "price": 500, "folder": "Equipaggiamento",
+      "desc": "Fodera per giacca (CPRED pag. 356) con ventole che smaltiscono calore e sudore. Conta come protezione adeguata contro l'esposizione al Clima (CPRED pag. 180) per il caldo estremo e riduce di 1 la penalità aggiuntiva di Caldo e Ondata di Caldo." },
+    { "name": "Fodera Riscaldante per Giacca", "base": "dlc_night-city-weather/Cold-Weather Jacket Lining", "page": 6, "price": 500, "folder": "Equipaggiamento",
+      "desc": "Fodera isolante per giacca (CPRED pag. 356). Conta come protezione adeguata contro l'esposizione al Clima (CPRED pag. 180) per il freddo estremo." },
+    { "name": "Rivestimento Impermeabile per Giacca", "base": "dlc_night-city-weather/Waterproof Jacket Lining", "page": 6, "price": 500, "folder": "Equipaggiamento",
+      "desc": "Trattamento chimico per giacca (CPRED pag. 356). Annulla l'ablazione dell'armatura causata dalla Pioggia Acida e dà +2 a Resistere a Tortura/Droghe contro la Pioggia di Sangue. Non tiene asciutti se ci si immerge." },
+    { "name": "Ombrello", "base": "dlc_night-city-weather/Umbrella", "page": 6, "price": 10, "folder": "Equipaggiamento",
+      "desc": "Ombrello costruito per il clima di Night City. Ripararsi sotto annulla l'ablazione della Pioggia Acida e dà +2 a Resistere a Tortura/Droghe contro la Pioggia di Sangue. La mano che lo regge non può impugnare altro." },
+    { "name": "Militech Ombrello Tattico", "base": "dlc_night-city-weather/Tactical Umbrella", "page": 6, "price": 1000, "brand": "Militech", "folder": "Armi",
+      "desc": "Protegge da Pioggia Acida e Pioggia di Sangue come un ombrello normale, ed è anche due armi: un'Arma da Mischia Pesante Insolita di Qualità Eccellente e una Pistola Pesante Insolita di Qualità Scadente che spara solo Munizioni Base. Il caricatore tiene due colpi e si ricarica come una Pistola Pesante." }
+  ]
+}

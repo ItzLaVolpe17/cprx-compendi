@@ -1,0 +1,212 @@
+{
+  "label": "I 12 Giorni di Veiconatale",
+  "group": "dlc",
+  "book": "DLC I 12 Giorni di Veiconatale",
+  "items": [
+    {
+      "name": "AmeriCar Armadillo",
+      "type": "vehicle",
+      "page": 3,
+      "price": 41000,
+      "brand": "AmeriCar",
+      "folder": "Veicoli Terrestri",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Camper corazzato. Utilitaria con Alloggio, Pneumatici Rinforzati, Sedili Migliorati, Telaio Corazzato, Telaio Pesante e Vetri Antiproiettile (×2). PA 13. Accesso Nomade: 6.",
+      "system": { "sdp": 70, "seats": 6, "speedCombat": 20, "speedNarrative": "100 MPH / 161 km/h" }
+    },
+    {
+      "name": "New American Motors Ambunaught m2",
+      "type": "vehicle",
+      "page": 4,
+      "price": 56000,
+      "brand": "New American Motors",
+      "folder": "Veicoli Terrestri",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Vecchia ambulanza corazzata della REO Meatwagon. Utilitaria a due posti con Cabina Sigillata, Hovercraft, Pneumatici Rinforzati, Telaio Corazzato, Telaio Pesante e Vetri Antiproiettile. PA 13. Accesso Nomade: 7.\n\nNel retro: quattro barelle, due sedie per paramedici e attrezzatura pari a Borsa da Meditech, Borsa da Tecnico, Criopompe (×2), Medscanner e Tecnoscanner.",
+      "system": { "sdp": 70, "seats": 2, "speedCombat": 20, "speedNarrative": "100 MPH / 161 km/h" }
+    },
+    {
+      "name": "TetraCorp America Luxus 15",
+      "type": "vehicle",
+      "page": 5,
+      "price": 45000,
+      "brand": "TetraCorp America",
+      "folder": "Veicoli Terrestri",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Limousine corporativa. Utilitaria a otto posti con Cabina Sigillata, Telaio Corazzato, Vetri Antiproiettile ×2 e Sicurezza Migliorata, senza sistema di mascheramento. Di serie un Hammered Industries Drink Master 3000 (Black Chrome pag. 42). PA 13. Accesso Nomade: 6.",
+      "system": { "sdp": 50, "seats": 8, "speedCombat": 20, "speedNarrative": "100 MPH / 161 km/h" }
+    },
+    {
+      "name": "Zonda R400 Trail",
+      "type": "vehicle",
+      "page": 6,
+      "price": 850,
+      "brand": "Zonda",
+      "folder": "Veicoli Terrestri",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/motorbike.svg",
+      "desc": "Motocicletta monoposto essenziale. Incompatibile con Sedili Migliorati; con Motore AV-4 vola, ma alla stessa velocità. La Velocità non si può aumentare con Upgrade da Tecnico. PA 0. Accesso Nomade: 1.",
+      "system": { "sdp": 16, "seats": 1, "speedCombat": 10, "speedNarrative": "30 MPH / 48 km/h" }
+    },
+    {
+      "name": "Dayton M405 AdZep",
+      "type": "vehicle",
+      "page": 7,
+      "price": 26000,
+      "brand": "Dayton Aeronautics",
+      "folder": "Aeromobili",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/blimp.svg",
+      "desc": "Cartellone pubblicitario volante: Aerozep con una stanza e Centro Comunicazioni. PA 0. Accesso Nomade: 5.",
+      "system": { "sdp": 35, "seats": 2, "speedCombat": 15, "speedNarrative": "60 MPH / 97 km/h" }
+    },
+    {
+      "name": "Dayton Sky Queen",
+      "type": "vehicle",
+      "page": 8,
+      "price": 4961000,
+      "brand": "Dayton Aeronautics",
+      "folder": "Aeromobili",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/blimp.svg",
+      "desc": "Dirigibile transcontinentale di lusso. Aerozep con Abitacolo Sigillato, Lanciarazzi ×4, Pallone Autosigillante, Scafo Titanico, Supporti per Arma Pesante ×2 (con Rhinemetall EMG-86 Railgun ×2), Telaio Corazzato e Vetri Antiproiettile ×2. PA 13. Accesso Nomade: N/A.\n\nCabine: 50 standard, 26 di lusso (25 più quella del capitano), 14 complesse (3 bar, 2 ristoranti, centro conferenze, nightclub, palestra, zona ricreativa, piscina, ponte comando, stiva, 3 camerate equipaggio).\n\nDue Hangar: una TetraCorp America Luxus 15 con Motore AV-4 e un Elicottero con Lanciarazzi, Mitragliatrice, NOS, Supporto per Arma Pesante (Railgun), Telaio Corazzato e Telaio Pesante.\n\nCon le regole di Non c'è Posto Come Casa può diventare un Quartier Generale senza cambiarne il costo.",
+      "system": { "sdp": 500, "seats": 216, "speedCombat": 20, "speedNarrative": "100 MPH / 161 km/h" }
+    },
+    {
+      "name": "Militech F-152 Autogiro",
+      "type": "vehicle",
+      "page": 10,
+      "price": 31000,
+      "brand": "Militech",
+      "folder": "Aeromobili",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/helicopter.svg",
+      "desc": "Elicottero monoposto con Mitragliatrice e abitacolo aperto: incompatibile con Cabina Sigillata, Sedili Migliorati, Sicurezza Migliorata e Vetri Antiproiettile. PA 0. Accesso Nomade: 4.",
+      "system": { "sdp": 35, "seats": 1, "speedCombat": 40, "speedNarrative": "200 MPH / 322 km/h" }
+    },
+    {
+      "name": "VMW Aerojeep",
+      "type": "vehicle",
+      "page": 11,
+      "price": 44000,
+      "brand": "VMW",
+      "folder": "Aeromobili",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/airplane.svg",
+      "desc": "Utilitaria con Motore AV-4, Sedili Migliorati, Supporto per Arma Pesante (vuoto) e Telaio Pesante; abitacolo aperto, quindi niente Cabina Sigillata, Sicurezza Migliorata e Vetri Antiproiettile. PA 0. Accesso Nomade: 6.\n\nA terra VEL 20 (161 km/h); in volo VEL 40 (322 km/h). La scheda riporta i valori di volo.",
+      "system": { "sdp": 70, "seats": 6, "speedCombat": 40, "speedNarrative": "200 MPH / 322 km/h (a terra 100 MPH / 161 km/h)" }
+    },
+    {
+      "name": "Hydrosubsidium Bimac",
+      "type": "vehicle",
+      "page": 12,
+      "price": 32000,
+      "brand": "Hydrosubsidium Inc.",
+      "folder": "Imbarcazioni",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/speed_boat.svg",
+      "desc": "Moto d'acqua biposto con propulsori magnetici, per operazioni segrete: Interfaccia per Connettori Migliorata, Mitragliatrice, NOS e Sicurezza Migliorata. PA 0. Accesso Nomade: 4.",
+      "system": { "sdp": 35, "seats": 2, "speedCombat": 20, "speedNarrative": "60 MPH / 97 km/h" }
+    },
+    {
+      "name": "Highland Defense Ullapool Raider",
+      "type": "vehicle",
+      "page": 13,
+      "price": 32000,
+      "brand": "Highland Defense Co.",
+      "folder": "Imbarcazioni",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/speed_boat.svg",
+      "desc": "Motoscafo a cinque posti con Lanciarazzi e Telaio Corazzato. Incompatibile con Cabina Sigillata, Modalità Sommergibile, Telaio Pesante e Vetri Antiproiettile. PA 13. Accesso Nomade: 6.",
+      "system": { "sdp": 35, "seats": 5, "speedCombat": 20, "speedNarrative": "60 MPH / 97 km/h" }
+    },
+    {
+      "name": "Thelas Tríaina",
+      "type": "vehicle",
+      "page": 14,
+      "price": 42000,
+      "brand": "Nazione Thelas",
+      "folder": "Imbarcazioni",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/speed_boat.svg",
+      "desc": "Pattugliatore dei Marines Thelas. Motoscafo con Cabina Sigillata, Mitragliatrice ×2, Rostro, Scafo Rinforzato, Sedili Migliorati, Telaio Corazzato e Vetri Antiproiettile; incompatibile con Modalità Sommergibile. Alcuni hanno anche un lanciasiluri (Lanciarazzi). PA 13. Accesso Nomade: 6.",
+      "system": { "sdp": 50, "seats": 6, "speedCombat": 20, "speedNarrative": "60 MPH / 97 km/h" }
+    },
+    {
+      "name": "Zetatech Moray",
+      "type": "vehicle",
+      "page": 15,
+      "price": 42000,
+      "brand": "Zetatech",
+      "folder": "Imbarcazioni",
+      "img": "systems/cyberpunk-red-core/icons/compendium/vehicles/ship.svg",
+      "desc": "Sommergibile-caccia (fino a 300 m di profondità). Motoscafo con Lanciarazzi (siluri), Modalità Sommergibile, NOS e Telaio Pesante. Stesse statistiche in superficie e in immersione. PA 0. Accesso Nomade: 6.",
+      "system": { "sdp": 70, "seats": 4, "speedCombat": 20, "speedNarrative": "60 MPH / 97 km/h" }
+    },
+    {
+      "name": "Cabina Sigillata",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Grado di Garage: 1. Tutti i veicoli. Sigilla l'abitacolo contro gas, fumi e tossine esterne. Se si rompe un finestrino il beneficio è perso fino alla riparazione."
+    },
+    {
+      "name": "Hangar",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Grado di Garage: 7. Aerozep e Yacht. Spazio per un veicolo secondario (non yacht né aerozep): hangar, piattaforma o gru. I passeggeri autorizzati entrano ed escono dal veicolo parcheggiato senza Azioni. Si può prendere più volte."
+    },
+    {
+      "name": "Modalità Sommergibile",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Grado di Garage: 5. Veicoli terrestri e marittimi, esclusi moto e moto d'acqua. Pressurizzazione e motore subacqueo: si muove sott'acqua alla velocità di un motoscafo. In immersione serve Pilotare Imbarcazioni."
+    },
+    {
+      "name": "Pallone Autosigillante",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Grado di Garage: 7. Solo Aerozep. I punti deboli sono rinforzati: non si possono bersagliare con Colpi Mirati."
+    },
+    {
+      "name": "Scafo/Pneumatici Rinforzati",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Grado di Garage: 1. Veicoli terrestri e marittimi. I punti deboli sono rinforzati: non si possono bersagliare con Colpi Mirati."
+    },
+    {
+      "name": "Scafo Titanico",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Grado di Garage: 7. Aerozep e Yacht. PS aggiuntivi in base alle cabine: 1-4 cabine +100, 5-8 +180, 9-12 +250, 13 o più +380. Imposta il valore giusto nel campo PS dell'upgrade.",
+      "system": { "modifiers": { "sdp": { "type": "modifier", "value": 100 } } }
+    },
+    {
+      "name": "Cabina di Lusso",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Costa il doppio di una cabina normale durante la costruzione del veicolo. Cambia l'aspetto: alloggi da sovrani o dirigenti; se affittata, il GM sceglie la categoria di alloggio.\n\nUn Nomade con Garage 5 o più che prende l'upgrade Alloggio (o lo paga 5.000 E$) può trasformare una cabina esistente in una di Lusso invece di aggiungerne una. Ripetibile."
+    },
+    {
+      "name": "Cabina Complessa",
+      "base": "dlc_spinning-your-wheels/Gun Mount",
+      "page": 16,
+      "price": 0,
+      "folder": "Upgrade per Veicoli",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg",
+      "desc": "Costa il triplo di una cabina normale durante la costruzione. Spazio grande e polivalente con il triplo dei sedili (6 su Aerozep e Cabinati, 12 sugli Yacht): ristorante, palestra, prigione, stiva, dormitorio, ecc.\n\nUn Nomade con Garage 7 o più che prende l'upgrade Alloggio (o lo paga 5.000 E$) può trasformare una cabina esistente in una Complessa. Ripetibile."
+    }
+  ]
+}

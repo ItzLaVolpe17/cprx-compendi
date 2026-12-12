@@ -1,0 +1,372 @@
+{
+  "label": "12 Giorni di San Valentino",
+  "group": "dlc",
+  "book": "DLC 12 Giorni di San Valentino",
+  "items": [
+    {
+      "name": "Captain Cuddlefish Ultra Snag-em",
+      "base": "core_weapons/Light Melee",
+      "page": 3,
+      "price": 200,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Peluche-arma: Arma da Mischia Leggera Insolita a Una Mano, occultabile, che lancia una catena appiccicosa fino a 10 m (5 quadretti).\n\nNei Colpi Mirati contro un Oggetto Impugnato (CPRED pag. 170) la penalità è -6 invece di -8 e non serve infliggere danno: l'oggetto finisce in mano a chi attacca. Non installabile come cyberware.\n\nCompletini aggiuntivi: da 20 E$ (Comune) a 50 E$ (Costoso).",
+      "system": {
+        "damage": "1d6",
+        "rof": 2,
+        "handsReq": 1,
+        "concealable": {
+          "concealable": true
+        },
+        "quality": "standard"
+      }
+    },
+    {
+      "name": "Hello Cutie Fisher Kitty",
+      "base": "core_weapons/Heavy Pistol",
+      "page": 3,
+      "price": 500,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Pistola Pesante Insolita a 4 colpi che si usa con Tiro con l'Arco, gittata massima 50 m. Spara mini-arpioni da 2d6 che non causano Ferite Critiche e restano conficcati nel bersaglio se colpiscono (anche senza superare l'armatura). Toglierne uno richiede un'Azione, oppure allontanarsi di oltre 50 m; ricaricando si ritraggono tutti. Niente accessori al caricatore.\n\n<strong>Scarica:</strong> come Azione colpisce chi ha almeno 2 arpioni in corpo: 2d6 danni diretti ai PF, 3d6 con 3 o più arpioni.",
+      "system": {
+        "damage": "2d6",
+        "rof": 2,
+        "handsReq": 1,
+        "weaponSkill": "Archery",
+        "magazine": {
+          "max": 4
+        },
+        "ammoVariety": [
+          "custom"
+        ],
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 0
+        }
+      }
+    },
+    {
+      "name": "Mini-Arpioni Fisher Kitty",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 3,
+      "price": 0,
+      "brand": "Sanroo",
+      "folder": "Munizioni",
+      "desc": "Ricarica di mini-arpioni per la Hello Cutie Fisher Kitty (si ritraggono a ogni ricarica). Il DLC non indica un prezzo separato.",
+      "system": {
+        "variety": "custom",
+        "type": "special",
+        "amount": 4
+      }
+    },
+    {
+      "name": "Hello Cutie Granata Chromatic Rave",
+      "base": "core_ammo/Grenade (Smoke)",
+      "page": 4,
+      "price": 50,
+      "brand": "Sanroo",
+      "folder": "Munizioni",
+      "desc": "Granata da lancio (Atletica), non utilizzabile con un Lanciagranate. Si attacca a una superficie e per 2 Round fa bassi e luci (musica dal chip inserito): chi inizia il Turno in un'area di 10 m di lato deve superare Concentrazione VD 13 o subisce -2 a tutte le Prove fino a fine Turno.\n\nAll'inizio del 3° Round esplode come una Granata Fumogena (CPRED pag. 346) piena di glitter; il Chip di Memoria inserito si distrugge.",
+      "system": {
+        "type": "special"
+      }
+    },
+    {
+      "name": "Hello Cutie Gun-Gun Friend-Friend",
+      "base": "core_weapons/Assault Rifle (Excellent)",
+      "page": 4,
+      "price": 1000,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Fucile d'Assalto d'Alta Qualità (25 colpi, 2 Slot), Fuoco Automatico (×4) e di Soppressione.\n\nCome Azione si monta o smonta dentro il fucile un'Arma a Distanza a Una Mano (anche non occultabile): resta nascosta, si estrae e si rinfodera senza Azioni e si spara col grilletto del fucile. Le due armi non condividono accessori e si ricaricano a parte.",
+      "system": {
+        "damage": "5d6",
+        "rof": 1,
+        "handsReq": 2,
+        "magazine": {
+          "max": 25
+        },
+        "fireModes": {
+          "autoFire": 4,
+          "suppressiveFire": true
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Hello Cutie Hypurr-Hammer",
+      "base": "core_weapons/Very Heavy Melee",
+      "page": 4,
+      "price": 1000,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Arma da Mischia Molto Pesante a due mani che <strong>non</strong> dimezza i PA. Con FIS 9 o più infligge 5d6 invece di 4d6 e, quando causa una Ferita Critica, si tira due volte e si sceglie. Con FIS 8 o meno insulta chi la usa dopo ogni attacco.\n\nQuattro versioni: Bengala, Mau egiziano, Sphinx, Ussuri.",
+      "system": {
+        "damage": "4d6",
+        "rof": 1,
+        "handsReq": 2,
+        "canIgnoreArmor": false,
+        "ignoreArmorPercent": 0
+      }
+    },
+    {
+      "name": "Hello Cutie Janus Hex",
+      "base": "core_weapons/Very Heavy Pistol (Excellent)",
+      "page": 4,
+      "price": 500,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Pistola Molto Pesante d'Alta Qualità a 2 colpi, occultabile, 2 Slot. Spara solo Proiettili Odorosi (1d6). Niente accessori al caricatore.\n\nChi ha occhi organici deve superare Resistere a Tortura/Droghe VD 15: se fallisce ha -3 agli attacchi a distanza e in mischia e alla Percezione visiva, se riesce -1. Dura 1 ora o finché non si lava il viso per 10 minuti.",
+      "system": {
+        "damage": "1d6",
+        "rof": 1,
+        "magazine": {
+          "max": 2
+        },
+        "ammoVariety": [
+          "custom"
+        ],
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 2
+        }
+      }
+    },
+    {
+      "name": "Proiettili Odorosi Janus Hex",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 5,
+      "price": 20,
+      "brand": "Sanroo",
+      "folder": "Munizioni",
+      "desc": "Pacchetto da 4 per la Hello Cutie Janus Hex, ognuno col volto di un membro dei Take Your Best Shot. Un Tecnico può modificarli o replicarli solo con Creatore 6 o più.",
+      "system": {
+        "variety": "custom",
+        "type": "special",
+        "amount": 4
+      }
+    },
+    {
+      "name": "Hello Cutie Mazza Thundercat",
+      "base": "core_weapons/Stun Baton",
+      "page": 5,
+      "price": 750,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Storditore a Due Mani d'Alta Qualità (CPRED pag. 349). Chi viene colpito supera Resistere a Tortura/Droghe VD 15 o subisce la Ferita Critica Orecchio Danneggiato (senza danno aggiuntivo). Senza protezioni auricolari rischia lo stesso anche chi la impugna.",
+      "system": {
+        "damage": "2d6",
+        "rof": 2,
+        "handsReq": 2,
+        "quality": "excellent",
+        "attackmod": 1
+      }
+    },
+    {
+      "name": "Hello Cutie Mono-Zampa",
+      "base": "core_cyberware/Big Knucks",
+      "page": 5,
+      "price": 500,
+      "brand": "Sanroo / Kendachi",
+      "folder": "Cyberware",
+      "desc": "Opzione per Cyberbraccio. Artigli retrattili monomolecolari: Arma da Mischia Media d'Alta Qualità da 1d6, occultabile senza Prove. Ignora le armature con meno di PA 11 (quelle da 11 in su funzionano normalmente). Mentre è estratta la mano non impugna nulla.",
+      "system": {
+        "installLocation": "clinic",
+        "humanityLoss": {
+          "static": 7,
+          "roll": "2d6"
+        },
+        "isWeapon": true,
+        "weaponType": "medMelee",
+        "weaponSkill": "Melee Weapon",
+        "damage": "1d6",
+        "rof": 2,
+        "canIgnoreArmor": true,
+        "ignoreArmorPercent": 100,
+        "ignoreBelowSP": 11,
+        "attackmod": 1
+      }
+    },
+    {
+      "name": "Hello Cutie My Friend The Ocelot",
+      "base": "core_weapons/Shotgun (Excellent)",
+      "page": 5,
+      "price": 1500,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Shotgun d'Alta Qualità da 12 colpi che spara solo Slug, 1 Slot. Fuoco Automatico (×4) con la Tabella dei Mitra (CPRED pag. 173) consumando 4 Slug invece di 10; Fuoco di Soppressione.\n\nSi ricarica solo con la sua chiave biometrica: inserirla richiede un'Azione e apre il caricatore per 9 secondi. Niente accessori al caricatore.",
+      "system": {
+        "damage": "5d6",
+        "rof": 1,
+        "magazine": {
+          "max": 12
+        },
+        "ammoVariety": [
+          "shotgunSlug"
+        ],
+        "fireModes": {
+          "autoFire": 4,
+          "suppressiveFire": true
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Hello Cutie Pistola ModBall",
+      "base": "core_weapons/Medium Pistol",
+      "page": 5,
+      "price": 500,
+      "brand": "Sanroo",
+      "folder": "Armi",
+      "desc": "Revolver Medio a 5 colpi, occultabile, 1 Slot. Usa solo munizioni ModBall, anche miste: a ogni colpo si sceglie quale sparare. Niente accessori al caricatore. L'arma non fa danno da sé: effetto e danno dipendono dalla ModBall.",
+      "system": {
+        "damage": "0",
+        "rof": 2,
+        "magazine": {
+          "max": 5
+        },
+        "ammoVariety": [
+          "custom"
+        ],
+        "concealable": {
+          "concealable": true
+        },
+        "installedItems": {
+          "slots": 1
+        }
+      }
+    },
+    {
+      "name": "Kit di Costruzione ModBall",
+      "type": "gear",
+      "page": 5,
+      "price": 100,
+      "brand": "Sanroo",
+      "folder": "Munizioni",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Gear.svg",
+      "desc": "Permette a chiunque di fabbricare ModBall come un Tecnico con Fabbricare 2, un'ora per munizione. Costo di fabbricazione e VD: Dazzle Dazzle 9 E$/VD 13, Mega Ouchie 19 E$/VD 15, Ouchie 9 E$/VD 13, Slippy 4 E$/VD 9, Splashie 4 E$/VD 9. I Tecnici seguono le regole normali (CPRED pag. 148)."
+    },
+    {
+      "name": "Dazzle Dazzle ModBall",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 6,
+      "price": 10,
+      "folder": "Munizioni",
+      "desc": "Come una Munizione Flashbang (CPRED pag. 346) ma colpisce solo il bersaglio principale. Incendia chi è già stato colpito da una Splashie ModBall.",
+      "system": {
+        "variety": "custom",
+        "type": "flashbang",
+        "amount": 1,
+        "overrides": {
+          "damage": {
+            "mode": "set",
+            "value": "0"
+          }
+        }
+      }
+    },
+    {
+      "name": "Mega Ouchie ModBall",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 6,
+      "price": 20,
+      "folder": "Munizioni",
+      "desc": "Funziona come una Munizione a Biotossina (CPRED pag. 345).",
+      "system": {
+        "variety": "custom",
+        "type": "biotoxin",
+        "amount": 1
+      }
+    },
+    {
+      "name": "Ouchie ModBall",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 6,
+      "price": 10,
+      "folder": "Munizioni",
+      "desc": "Funziona come una Munizione Avvelenata (CPRED pag. 345).",
+      "system": {
+        "variety": "custom",
+        "type": "poison",
+        "amount": 1
+      }
+    },
+    {
+      "name": "Slippy ModBall",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 6,
+      "price": 5,
+      "folder": "Munizioni",
+      "desc": "Lubrificante, nessun danno. Chi è colpito ha +1 a Contorsionismo e alla Rissa per liberarsi da una presa. Sparata a terra copre 2×2 m: chi ci sta o la attraversa supera Atletica VD 13 o cade Prono (CPRED pag. 169). Effetti non cumulativi; si toglie con 5 minuti d'acqua o si asciuga in 1 ora.",
+      "system": {
+        "variety": "custom",
+        "type": "special",
+        "amount": 1,
+        "overrides": {
+          "damage": {
+            "mode": "set",
+            "value": "0"
+          }
+        }
+      }
+    },
+    {
+      "name": "Splashie ModBall",
+      "base": "core_ammo/Medium Pistol (Basic)",
+      "page": 6,
+      "price": 5,
+      "folder": "Munizioni",
+      "desc": "Vernice colorata molto infiammabile, nessun danno. Chi è colpito prende fuoco a contatto con qualsiasi fiamma: 2 danni diretti ai PF a fine di ogni suo Turno finché qualcuno non usa un'Azione per spegnerlo. Non cumulativo; si toglie con 5 minuti d'acqua.",
+      "system": {
+        "variety": "custom",
+        "type": "special",
+        "amount": 1,
+        "overrides": {
+          "damage": {
+            "mode": "set",
+            "value": "0"
+          }
+        }
+      }
+    },
+    {
+      "name": "Hello Cutie Sparkle-ize",
+      "type": "cyberware",
+      "page": 6,
+      "price": 250,
+      "brand": "Sanroo",
+      "folder": "Cyberware",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Cyberware.svg",
+      "desc": "Opzione per Cyberocchio, richiede 2 Slot: una torcia elettrica (CPRED pag. 355) nell'occhio.\n\nSe accoppiata, con un'Azione (senza Prova) costringe un bersaglio entro 25 m con occhi organici o cibernetici a superare Resistere a Tortura/Droghe VD 15, o subisce gli effetti della Ferita Critica Occhio Danneggiato per 1 minuto. Antiriflesso o protezioni simili annullano l'effetto.",
+      "system": {
+        "type": "cyberEye",
+        "installLocation": "clinic",
+        "humanityLoss": {
+          "static": 3,
+          "roll": "1d6"
+        },
+        "isFoundational": false,
+        "size": 2
+      }
+    },
+    {
+      "name": "Húsafell Maglietta Idraulica",
+      "type": "gear",
+      "page": 7,
+      "price": 1000,
+      "brand": "Húsafell",
+      "folder": "Equipaggiamento",
+      "img": "systems/cyberpunk-red-core/icons/compendium/default/Default_Gear.svg",
+      "desc": "Esoscheletro idraulico leggero e impermeabile per il busto. Indossata, aumenta il FIS di 2 fino a un massimo di 10. Non cambia PF né Tiro della Morte e non si somma ad altri effetti sul FIS (Laccio Osseo-Muscolare, Telai Lineari…). Applica il bonus a mano sulla scheda."
+    }
+  ]
+}

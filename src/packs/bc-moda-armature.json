@@ -1,0 +1,222 @@
+{
+  "label": "Black Chrome — Moda e Armature",
+  "group": "black-chrome",
+  "book": "Black Chrome",
+  "items": [
+    {
+      "name": "Armatura Corporativa",
+      "base": "black-chrome_armor/Executive Armor",
+      "page": 34,
+      "price": 1000,
+      "brand": "Torrell and Chiang",
+      "folder": "Armature",
+      "desc": "Corazza Leggera (PA 11) dall'aspetto Businesswear. Ogni giorno in cui non perde PA ne recupera 1."
+    },
+    {
+      "name": "Armatura Shock",
+      "base": "black-chrome_armor/Shock Armor",
+      "page": 29,
+      "price": 500,
+      "brand": "Gibson Battlegear",
+      "folder": "Armature",
+      "desc": "Kevlar® (PA 7) elettrificato: chi la tiene in Lotta deve superare Resistere a Tortura/Droghe VD 15 per mantenere la presa."
+    },
+    {
+      "name": "Armatura Tattica Smart",
+      "base": "black-chrome_armor/Tactical Smart Armor",
+      "page": 30,
+      "price": 1000,
+      "brand": "Gibson Battlegear",
+      "folder": "Armature",
+      "desc": "Corazza Media (PA 12) completa, Testa e Corpo, con Occhiali Intelligenti integrati (da aggiungere a mano). -2 a RIF, DES e VEL."
+    },
+    {
+      "name": "Casco da Motociclista MechaMan",
+      "base": "black-chrome_armor/MechaMan Motorcycle Helmet",
+      "page": 37,
+      "price": 5000,
+      "brand": "Tokyo Dynamics",
+      "folder": "Armature",
+      "desc": "Casco con Occhiali Intelligenti integrati con Chyron e Bassa Luminosità/Infrarosso/UV (da aggiungere a mano)."
+    },
+    {
+      "name": "Corporate Island",
+      "base": "black-chrome_armor/Corporate Island",
+      "page": 35,
+      "price": 500,
+      "brand": "Nu-Tek",
+      "folder": "Armature",
+      "desc": "Corazza Leggera (PA 11) dall'aspetto Businesswear."
+    },
+    {
+      "name": "Giacca da Combattimento Dirk",
+      "base": "black-chrome_armor/Dirk Combat Jacket",
+      "page": 28,
+      "price": 500,
+      "brand": "Zhukova International",
+      "folder": "Armature",
+      "desc": "Corazza Leggera (PA 11) in stile Leisurewear; nasconde due caricatori senza bisogno di Prove."
+    },
+    {
+      "name": "Giacca Laser Light Street",
+      "base": "black-chrome_armor/Laser Light Street Jacket",
+      "page": 31,
+      "price": 500,
+      "brand": "Laser Light",
+      "folder": "Armature",
+      "desc": "Corazza Leggera (PA 11) in stile Urban Flash; indossata conta come un Tatuaggio Luminoso."
+    },
+    {
+      "name": "Linea Montage Variable",
+      "base": "black-chrome_armor/Montage Variable Clothing Line",
+      "page": 32,
+      "price": 500,
+      "brand": "Montage",
+      "folder": "Armature",
+      "desc": "Corazza Leggera (PA 11) che con un'Azione passa tra lo stile Generic Chic e Gang Colors. Include un colore o motivo a scelta; altri si scaricano sull'Agent a 20 E$ l'uno."
+    },
+    {
+      "name": "Lotos Netsuit",
+      "base": "black-chrome_armor/Lotos Netsuit",
+      "page": 31,
+      "price": 5000,
+      "brand": "Lotos Designs",
+      "folder": "Armature",
+      "desc": "Tuta Bodyweight (PA 13) con uno Slot Hardware in più per il cyberdeck (perso se ci si toglie la tuta). Include un Cyberdeck di Qualità Eccellente (da aggiungere a mano). -2 a RIF, DES e VEL."
+    },
+    {
+      "name": "Masetto AirRider",
+      "base": "black-chrome_armor/Masetto AirRider",
+      "page": 33,
+      "price": 100,
+      "brand": "Masetto Tech Clothing",
+      "folder": "Armature",
+      "desc": "Kevlar® (PA 7) che in caso d'incidente si gonfia ed evita il Colpo di Frusta, finché la Bombola di CO2 è piena (da aggiungere a mano)."
+    },
+    {
+      "name": "Bombola di CO2",
+      "base": "black-chrome_gear/CO2 Tank",
+      "page": 33,
+      "price": 20,
+      "brand": "Masetto Tech Clothing",
+      "folder": "Armature",
+      "desc": "Ricarica per la Masetto AirRider; va sostituita dopo ogni uso."
+    },
+    {
+      "name": "Masetto Holo-Wear",
+      "base": "black-chrome_clothing/Masetto Holo-Wear",
+      "page": 35,
+      "price": 1000,
+      "brand": "Masetto Tech Clothing",
+      "folder": "Moda",
+      "desc": "Abiti olografici: con un'Azione cambiano stile (gli stili si comprano e scaricano). Un EMP li spegne per un minuto."
+    },
+    {
+      "name": "Trench SkidRow",
+      "base": "black-chrome_armor/Skid Row Trench",
+      "page": 33,
+      "price": 100,
+      "brand": "SkidRow LTD",
+      "folder": "Armature",
+      "desc": "Antischegge (Corpo, PA 13) che sembra un trench, in cambio di meno protezione. -4 a RIF, DES e VEL."
+    },
+    {
+      "name": "Tuta Fire Brand Bunker",
+      "base": "black-chrome_armor/Fire Brand Bunker Gear",
+      "page": 29,
+      "price": 1000,
+      "brand": "Fire Brand",
+      "folder": "Armature",
+      "desc": "Antischegge (PA 15) ignifuga, Testa e Corpo, con maschera antigas e 30 minuti d'aria che si ricaricano in un'ora. -4 a RIF, DES e VEL."
+    },
+    {
+      "name": "Tuta da Motociclista Street Viper",
+      "base": "black-chrome_armor/Street Viper Riding Suit",
+      "page": 36,
+      "price": 100,
+      "brand": "Zonda",
+      "folder": "Armature",
+      "desc": "Kevlar® (PA 7) con due Armi da Mischia Medie integrate (da aggiungere a mano), sempre considerate sfoderate finché la si indossa."
+    },
+    {
+      "name": "Kit Mimic (Asia Pop)",
+      "base": "black-chrome_armor/Mimic Clothing (Asia Pop)",
+      "page": 33,
+      "price": 200,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Asia Pop; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Bag Lady Chic)",
+      "base": "black-chrome_armor/Mimic Clothing (Bag Lady Chic)",
+      "page": 33,
+      "price": 120,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Bag Lady Chic; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Bohemian)",
+      "base": "black-chrome_armor/Mimic Clothing (Bohemian)",
+      "page": 33,
+      "price": 150,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Bohemian; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Businesswear)",
+      "base": "black-chrome_armor/Mimic Clothing (Businesswear)",
+      "page": 33,
+      "price": 600,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Businesswear; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Gang Colors)",
+      "base": "black-chrome_armor/Mimic Clothing (Gang Colors)",
+      "page": 33,
+      "price": 150,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Gang Colors; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Generic Chic)",
+      "base": "black-chrome_armor/Mimic Clothing (Generic Chic)",
+      "page": 33,
+      "price": 150,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Generic Chic; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (High Fashion)",
+      "base": "black-chrome_armor/Mimic Clothing (High Fashion)",
+      "page": 33,
+      "price": 1100,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo High Fashion; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Leisurewear)",
+      "base": "black-chrome_armor/Mimic Clothing (Leisurewear)",
+      "page": 33,
+      "price": 200,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Leisurewear; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Nomad Leathers)",
+      "base": "black-chrome_armor/Mimic Clothing (Nomad Leathers)",
+      "page": 33,
+      "price": 200,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Nomad Leathers; il prezzo comprende il capo."
+    },
+    {
+      "name": "Kit Mimic (Urban Flash)",
+      "base": "black-chrome_armor/Mimic Clothing (Urban Flash)",
+      "page": 33,
+      "price": 200,
+      "folder": "Kit Mimic",
+      "desc": "Corazza Leggera (PA 11) ottenuta applicando un Kit Mimic (100 E$) a un capo Urban Flash; il prezzo comprende il capo."
+    }
+  ]
+}

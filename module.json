@@ -1,0 +1,348 @@
+{
+  "id": "cprx-compendi",
+  "title": "Compendi Extra: compendi in italiano per Cyberpunk RED",
+  "description": "Compendi in italiano da usare con Cyberpunk RED: oggetti del Manuale Base tradotti, supplementi e DLC, Journal con riassunti delle regole e tabelle casuali. Riassunti con i numeri di pagina: servono i manuali. Compendi Extra is unofficial content provided under the Homebrew Content Policy of R. Talsorian Games and is not approved or endorsed by RTG. This content references materials that are the property of R. Talsorian Games and its licensees. This is an unofficial fan work and is not approved/endorsed by CD PROJEKT RED.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "Volpe"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "languages": [],
+  "packs": [
+    {
+      "name": "cprx-regole",
+      "label": "Regole e Riferimenti",
+      "type": "JournalEntry",
+      "path": "packs/cprx-regole",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-tabelle",
+      "label": "Tabelle (Manuale Base)",
+      "type": "RollTable",
+      "path": "packs/cprx-base-tabelle",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-tabelle",
+      "label": "Tabelle Casuali",
+      "type": "RollTable",
+      "path": "packs/cprx-tabelle",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-armi",
+      "label": "Armi",
+      "type": "Item",
+      "path": "packs/cprx-armi",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-munizioni",
+      "label": "Munizioni ed Esplosivi",
+      "type": "Item",
+      "path": "packs/cprx-munizioni",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-armature",
+      "label": "Armature e Abbigliamento",
+      "type": "Item",
+      "path": "packs/cprx-armature",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-cyberware",
+      "label": "Cyberware",
+      "type": "Item",
+      "path": "packs/cprx-cyberware",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-equipaggiamento",
+      "label": "Equipaggiamento",
+      "type": "Item",
+      "path": "packs/cprx-equipaggiamento",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-upgrade",
+      "label": "Upgrade, Accessori e App",
+      "type": "Item",
+      "path": "packs/cprx-upgrade",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-veicoli",
+      "label": "Veicoli e Droni",
+      "type": "Item",
+      "path": "packs/cprx-veicoli",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-netrunning",
+      "label": "Cyberdeck e Netrunning",
+      "type": "Item",
+      "path": "packs/cprx-netrunning",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-elflines",
+      "label": "Elflines Online",
+      "type": "Item",
+      "path": "packs/cprx-elflines",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-armi",
+      "label": "Armi (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-armi",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-munizioni",
+      "label": "Munizioni ed Esplosivi (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-munizioni",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-armature",
+      "label": "Armature e Abbigliamento (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-armature",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-cyberware",
+      "label": "Cyberware (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-cyberware",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-equipaggiamento",
+      "label": "Equipaggiamento (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-equipaggiamento",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-upgrade",
+      "label": "Upgrade, Accessori e App (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-upgrade",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-veicoli",
+      "label": "Veicoli e Droni (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-veicoli",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-netrunning",
+      "label": "Cyberdeck e Netrunning (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-netrunning",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "cprx-base-ferite",
+      "label": "Ferite Critiche (Manuale Base)",
+      "type": "Item",
+      "path": "packs/cprx-base-ferite",
+      "system": "cyberpunk-red-core",
+      "banner": "systems/cyberpunk-red-core/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Compendi Extra: Oggetti",
+      "sorting": "m",
+      "color": "#a3000a",
+      "packs": [
+        "cprx-armi",
+        "cprx-munizioni",
+        "cprx-armature",
+        "cprx-cyberware",
+        "cprx-equipaggiamento",
+        "cprx-upgrade",
+        "cprx-veicoli",
+        "cprx-netrunning",
+        "cprx-elflines"
+      ]
+    },
+    {
+      "name": "Compendi Extra: Regole e Tabelle",
+      "sorting": "m",
+      "color": "#a3000a",
+      "packs": [
+        "cprx-regole",
+        "cprx-tabelle"
+      ]
+    },
+    {
+      "name": "Compendi Extra: Manuale Base",
+      "sorting": "m",
+      "color": "#a3000a",
+      "packs": [
+        "cprx-base-tabelle",
+        "cprx-base-armi",
+        "cprx-base-munizioni",
+        "cprx-base-armature",
+        "cprx-base-cyberware",
+        "cprx-base-equipaggiamento",
+        "cprx-base-upgrade",
+        "cprx-base-veicoli",
+        "cprx-base-netrunning",
+        "cprx-base-ferite"
+      ]
+    }
+  ],
+  "socket": false,
+  "url": "https://github.com/ItzLaVolpe17/cprx-compendi",
+  "manifest": "https://github.com/ItzLaVolpe17/cprx-compendi/releases/latest/download/module.json",
+  "download": "https://github.com/ItzLaVolpe17/cprx-compendi/releases/download/v0.2.0/module.zip"
+}
